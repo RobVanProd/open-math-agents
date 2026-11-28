@@ -1,0 +1,7 @@
+'A229484SourceFidelity.intervalCondition_pos' depends on axioms: [propext, Quot.sound]
+'A229484SourceFidelity.central_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A229484SourceFidelity.paperPairs_eq_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A229484SourceFidelity.infinitude_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A229484SourceFidelity.strictPairs_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A229484SourceFidelity.paperPairs_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A229484SourceFidelity.infinitude_iff_exact_statement' depends on axioms: [propext]
