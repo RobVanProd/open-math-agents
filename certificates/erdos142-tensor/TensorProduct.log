@@ -1,0 +1,5 @@
+'Erdos142Tensor.constant_of_midpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Tensor.digitProduct_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Tensor.maxCard_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Tensor.seed4_product_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Tensor.thirty_six_le_maxCard_four_113' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,31 @@
+{
+  "source": "TensorProduct.lean",
+  "sha256": "6aaadcb1d8a8b435818402cde6927190a891eb39eeb63667c98d01d35c0fa69e",
+  "exit_code": 0,
+  "elapsed_seconds": 5.207,
+  "checked_at_utc": "2026-11-28T21:33:27.351530+00:00",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "working_directory": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "environment": {
+    "ELAN_HOME": "/workspace/scratch/309835e6ff83/lean-home",
+    "LEAN_NUM_THREADS": "2"
+  },
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round7/tensor/TensorProduct.lean"
+  ],
+  "axiom_audit_lines": [
+    "'Erdos142Tensor.constant_of_midpoints' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Tensor.digitProduct_spec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Tensor.maxCard_product' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Tensor.seed4_product_spec' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Tensor.thirty_six_le_maxCard_four_113' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "warnings": [],
+  "scope": "Same-length finite no-carry product and explicit witness; no improved asymptotic or record claim."
+}

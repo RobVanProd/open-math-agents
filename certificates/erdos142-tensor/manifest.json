@@ -1,0 +1,42 @@
+{
+  "package": "certificates/erdos142-tensor",
+  "created_at_utc": "2026-11-28T21:42:11.134461+00:00",
+  "scope": "Classical finite product helper; no priority, numerical-record, asymptotic-improvement, or full-conjecture claim",
+  "files": [
+    {
+      "path": "TensorProduct.lean",
+      "sha256": "6aaadcb1d8a8b435818402cde6927190a891eb39eeb63667c98d01d35c0fa69e",
+      "bytes": 14734
+    },
+    {
+      "path": "TensorProduct.log",
+      "sha256": "5134841fbfe4292d6c521f71ce61736deefc5d662946ef65e8f8bd5b6d0d1fdc",
+      "bytes": 486
+    },
+    {
+      "path": "TensorProduct.verification.json",
+      "sha256": "53ba68a5348725f7aff1de70bf11b2d8b9ce43484694f2f522117513fd1cc93e",
+      "bytes": 1451
+    },
+    {
+      "path": "README.md",
+      "sha256": "a3ec7daadb678dec3b37b60ec294dab70068b412d3e391364247df138ddbfce2",
+      "bytes": 7754
+    },
+    {
+      "path": "AUDIT.md",
+      "sha256": "522933cc9f9fd2cfc4e606509c9d8d94e59bb7bdd24c02f022f2846fedd3d032",
+      "bytes": 5912
+    },
+    {
+      "path": "MathematicalPlan.md",
+      "sha256": "7af9ce59d7d1cb4adad0a93b66e4d5ef85f829a16a34384b645592f6a3c828ce",
+      "bytes": 6065
+    },
+    {
+      "path": "seed-example-check.json",
+      "sha256": "b29e2db45876c46e48bed7a134ec9ba79f1ea62c65c1d723ab876006574004bc",
+      "bytes": 629
+    }
+  ]
+}
