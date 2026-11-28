@@ -1,0 +1,37 @@
+{
+  "status": "accepted locally against exact pending statement; upstream submission awaits unchanged statement human review and merge",
+  "statement_pr": "https://github.com/lefttosolve2/open-math-agents/pull/36359",
+  "proof_sha256": "48e4e1dbbeca2e0836a62a9b81f1d8a278e88c467dd00884e311564838dec8d3",
+  "statement_sha256": "98c56d45190ac48622cd09c999b9ecc20f0b61fdeab4918c06a84e2b01bed2be",
+  "standalone_certificate_sha256": "5de886b5488ff386e0213cd2a8523882c782582199a90931228faa80e5adfc9a",
+  "cwd": "/workspace/scratch/309835e6ff83/round4/oma",
+  "command": "ELAN_HOME=/workspace/scratch/309835e6ff83/lean-home LEAN_NUM_THREADS=2 OMA_FC=/workspace/scratch/309835e6ff83/round4/checker-fc PATH=/workspace/scratch/309835e6ff83/lean-home/bin:$PATH bash tools/check.sh proofs/oeis-a331491.lean logs/verdict-proof-oeis-a331491.json",
+  "exit_code": 0,
+  "root_guard": "example : type_of% @_root_.OMA.S_oeis_a331491.main := _root_.OMA.solution",
+  "verdict": {
+    "file": "proofs/oeis-a331491.lean",
+    "type": "proof",
+    "problem": "oeis-a331491",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_oeis_a331491",
+    "errors": [],
+    "target": "type_of% @OMA.S_oeis_a331491.main",
+    "decl": "OMA.S_oeis_a331491.main",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "checker_files": {
+    "tools/check.sh": {
+      "git_blob_sha": "153e81c812be3307f7a27185e81ea72f19cf4123",
+      "matches_official_manifest": true
+    },
+    "tools/lint.py": {
+      "git_blob_sha": "9cbf7260b79979acd2da398fcd4cdfae895e1a30",
+      "matches_official_manifest": true
+    }
+  }
+}

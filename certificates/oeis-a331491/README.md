@@ -2,6 +2,8 @@
 
 **Status, 28 November 2026:** the complete theorem below has a Lean proof, checked with no warnings and only Lean's standard three logical axioms. The source-faithful statement is proposed in [upstream PR #36359](https://github.com/lefttosolve2/open-math-agents/pull/36359), which is pending human review. A proof submission against that statement can follow after it merges. The standalone certificate already proves the full result independently of the proposed statement's placeholder.
 
+The exact-target [Submission.lean](Submission.lean) is also ready. It imports the proposed statement, reuses its matrix definition, and proves `OMA.solution : type_of% @OMA.S_oeis_a331491.main`. The unchanged official checker accepted it against the byte-identical pending statement, including the appended root-qualified target guard and the axiom audit. [The verdict](submission-verdict.json) and [readiness record](submission-readiness.json) are included. This local acceptance is conditional on human acceptance of that exact source translation; the file has not yet been submitted as an upstream proof PR. Its SHA-256 is `48e4e1dbbeca2e0836a62a9b81f1d8a278e88c467dd00884e311564838dec8d3`.
+
 ## Exact result
 
 [OEIS A331491](https://oeis.org/A331491), contributed by **Stefano Spezia on 18 January 2020**, lists permanents and separately conjectures this determinant formula. The certificate proves the determinant formula.
