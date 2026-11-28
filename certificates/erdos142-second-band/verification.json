@@ -1,0 +1,28 @@
+{
+  "source": "SecondBand.lean",
+  "sha256": "ff2f66ae8e188b00c6ab575cfd656c9766b9a1af3e4f64b6c608e3cd63a00784",
+  "verified_on": "2026-11-28",
+  "exit_code": 0,
+  "warnings": 0,
+  "tool_reported_wall_time_seconds": 3.504432237,
+  "working_directory": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "command": [
+    "env",
+    "ELAN_HOME=/workspace/scratch/309835e6ff83/lean-home",
+    "LEAN_NUM_THREADS=2",
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "/workspace/scratch/309835e6ff83/round4/erdos142-band/SecondBand.lean"
+  ],
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "stdout": "'Erdos142SecondBand.pair_erase_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142SecondBand.r_second_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142SecondBand.maximizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verification_kind": "Local Lean kernel check of a finite helper; not an upstream catalog proof or asymptotic solution."
+}
