@@ -8,6 +8,13 @@ import Mathlib.GroupTheory.SpecificGroups.Dihedral
 An extraspecial group of order 32 used to disprove Math.SE question 1696714.
 The group is a Heisenberg group with two x-coordinates, two y-coordinates,
 and one central coordinate over the field with two elements.
+
+The negative answer is known from the original discussion: Derek Holt gave
+order-72 counterexamples on 14 March 2016, and bfhaha reported order-32
+counterexamples on 15 March 2016. This file supplies a formal verification
+of an explicit order-32 construction and makes no claim of new mathematics.
+Sources: https://math.stackexchange.com/questions/1696714#comment3463079_1696714
+and https://math.stackexchange.com/questions/1696714#comment3465779_1696714
 -/
 
 namespace MSE1696714
