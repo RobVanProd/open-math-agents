@@ -1,0 +1,48 @@
+{
+  "source_sha256": "ff2f66ae8e188b00c6ab575cfd656c9766b9a1af3e4f64b6c608e3cd63a00784",
+  "verification_sha_matches": true,
+  "log_matches_recorded_stdout": true,
+  "recorded_exit_code": 0,
+  "helper_comparisons": {
+    "apFree_iff": {
+      "source": "mucoucah R3",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "exists_maximizer": {
+      "source": "mucoucah R3",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "card_le_r": {
+      "source": "mucoucah R3",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "missing_term": {
+      "source": "prior CriticalInterval",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "card_le_of_missing": {
+      "source": "prior CriticalInterval",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "card_le_of_two_missing": {
+      "source": "prior CriticalInterval",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "deleted_point": {
+      "source": "prior CriticalInterval",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    },
+    "pair_erase_card": {
+      "source": "prior CriticalInterval",
+      "normalized_proof_body_equal": true,
+      "source_found": true
+    }
+  }
+}

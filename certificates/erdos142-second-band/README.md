@@ -64,3 +64,5 @@ This is a finite structural helper. It gives no new fixed-$k$ asymptotic bound a
 In a checkout of that pinned Formal Conjectures environment with AP.Basic and its dependencies built, run `lake env lean /absolute/path/to/SecondBand.lean`. The file ends with the three axiom audit commands.
 
 Separate diagnostic enumeration checked 32,760 pairs over 91 intervals for $3\le k\le15$, plus all 8,000 subsets in the six intervals with $3\le k\le5$. Those computations support the mathematical audit; the Lean proof applies to every parameter in the stated range and does not depend on the enumeration.
+
+An [independent audit](audit/AUDIT.md) reviewed the complete source, theorem types, endpoints, and copied-helper attribution. Its separate optimizer visited all 4,706,112 subsets in the 21 intervals for $3\le k\le8$ and recovered exactly the predicted maxima and all maximizers. The [checker](audit/check_band.py), [results](audit/results.json), and [source comparison](audit/source-audit.json) are included for reproduction. This audit did not repeat the Lean build; it checked the frozen source hash against the recorded kernel run.

@@ -1,0 +1,1288 @@
+{
+  "max_k": 8,
+  "band_case_count": 21,
+  "band_subsets_visited": 4706112,
+  "band_subsets_tested_for_APs": 19220,
+  "all_band_checks_passed": true,
+  "elapsed_seconds": 0.149,
+  "cases": [
+    {
+      "k": 3,
+      "N": 6,
+      "r_exact": 4,
+      "claimed_r": 4,
+      "subsets_visited": 64,
+      "subsets_tested_for_APs": 39,
+      "progression_count": 6,
+      "maximizer_count": 4,
+      "predicted_count": 4,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        3,
+        6
+      ],
+      "all_maximizer_holes": [
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "N": 8,
+      "r_exact": 6,
+      "claimed_r": 6,
+      "subsets_visited": 256,
+      "subsets_tested_for_APs": 95,
+      "progression_count": 7,
+      "maximizer_count": 4,
+      "predicted_count": 4,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        3,
+        6
+      ],
+      "all_maximizer_holes": [
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "N": 9,
+      "r_exact": 7,
+      "claimed_r": 7,
+      "subsets_visited": 512,
+      "subsets_tested_for_APs": 165,
+      "progression_count": 9,
+      "maximizer_count": 2,
+      "predicted_count": 2,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        3,
+        6
+      ],
+      "all_maximizer_holes": [
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "N": 10,
+      "r_exact": 8,
+      "claimed_r": 8,
+      "subsets_visited": 1024,
+      "subsets_tested_for_APs": 142,
+      "progression_count": 8,
+      "maximizer_count": 9,
+      "predicted_count": 9,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          5,
+          10
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "N": 11,
+      "r_exact": 9,
+      "claimed_r": 9,
+      "subsets_visited": 2048,
+      "subsets_tested_for_APs": 228,
+      "progression_count": 10,
+      "maximizer_count": 6,
+      "predicted_count": 6,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          5,
+          10
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "N": 12,
+      "r_exact": 10,
+      "claimed_r": 10,
+      "subsets_visited": 4096,
+      "subsets_tested_for_APs": 370,
+      "progression_count": 12,
+      "maximizer_count": 4,
+      "predicted_count": 4,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          5,
+          10
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "N": 12,
+      "r_exact": 10,
+      "claimed_r": 10,
+      "subsets_visited": 4096,
+      "subsets_tested_for_APs": 274,
+      "progression_count": 9,
+      "maximizer_count": 9,
+      "predicted_count": 9,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "N": 13,
+      "r_exact": 11,
+      "claimed_r": 11,
+      "subsets_visited": 8192,
+      "subsets_tested_for_APs": 443,
+      "progression_count": 11,
+      "maximizer_count": 6,
+      "predicted_count": 6,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "N": 14,
+      "r_exact": 12,
+      "claimed_r": 12,
+      "subsets_visited": 16384,
+      "subsets_tested_for_APs": 691,
+      "progression_count": 13,
+      "maximizer_count": 4,
+      "predicted_count": 4,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "N": 15,
+      "r_exact": 13,
+      "claimed_r": 13,
+      "subsets_visited": 32768,
+      "subsets_tested_for_APs": 1031,
+      "progression_count": 15,
+      "maximizer_count": 2,
+      "predicted_count": 2,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        5,
+        10
+      ],
+      "all_maximizer_holes": [
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          10
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "N": 14,
+      "r_exact": 12,
+      "claimed_r": 12,
+      "subsets_visited": 16384,
+      "subsets_tested_for_APs": 345,
+      "progression_count": 10,
+      "maximizer_count": 16,
+      "predicted_count": 16,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "N": 15,
+      "r_exact": 13,
+      "claimed_r": 13,
+      "subsets_visited": 32768,
+      "subsets_tested_for_APs": 514,
+      "progression_count": 12,
+      "maximizer_count": 12,
+      "predicted_count": 12,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "N": 16,
+      "r_exact": 14,
+      "claimed_r": 14,
+      "subsets_visited": 65536,
+      "subsets_tested_for_APs": 789,
+      "progression_count": 14,
+      "maximizer_count": 9,
+      "predicted_count": 9,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          3,
+          10
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "N": 17,
+      "r_exact": 15,
+      "claimed_r": 15,
+      "subsets_visited": 131072,
+      "subsets_tested_for_APs": 1185,
+      "progression_count": 16,
+      "maximizer_count": 6,
+      "predicted_count": 6,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "N": 18,
+      "r_exact": 16,
+      "claimed_r": 16,
+      "subsets_visited": 262144,
+      "subsets_tested_for_APs": 1718,
+      "progression_count": 18,
+      "maximizer_count": 4,
+      "predicted_count": 4,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 16,
+      "r_exact": 14,
+      "claimed_r": 14,
+      "subsets_visited": 65536,
+      "subsets_tested_for_APs": 585,
+      "progression_count": 11,
+      "maximizer_count": 16,
+      "predicted_count": 16,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 17,
+      "r_exact": 15,
+      "claimed_r": 15,
+      "subsets_visited": 131072,
+      "subsets_tested_for_APs": 897,
+      "progression_count": 13,
+      "maximizer_count": 12,
+      "predicted_count": 12,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          3,
+          10
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 18,
+      "r_exact": 16,
+      "claimed_r": 16,
+      "subsets_visited": 262144,
+      "subsets_tested_for_APs": 1346,
+      "progression_count": 15,
+      "maximizer_count": 9,
+      "predicted_count": 9,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          4,
+          11
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 19,
+      "r_exact": 17,
+      "claimed_r": 17,
+      "subsets_visited": 524288,
+      "subsets_tested_for_APs": 1949,
+      "progression_count": 17,
+      "maximizer_count": 6,
+      "predicted_count": 6,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          5,
+          12
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 20,
+      "r_exact": 18,
+      "claimed_r": 18,
+      "subsets_visited": 1048576,
+      "subsets_tested_for_APs": 2724,
+      "progression_count": 19,
+      "maximizer_count": 4,
+      "predicted_count": 4,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          6,
+          13
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 21,
+      "r_exact": 19,
+      "claimed_r": 19,
+      "subsets_visited": 2097152,
+      "subsets_tested_for_APs": 3690,
+      "progression_count": 21,
+      "maximizer_count": 2,
+      "predicted_count": 2,
+      "classification_exact": true,
+      "two_hole_criterion_exact": true,
+      "unpredicted_maximizers_holes": [],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [],
+      "uniform_witness_holes": [
+        7,
+        14
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15
+        ],
+        [
+          7,
+          14
+        ]
+      ]
+    }
+  ],
+  "outside_band_examples": [
+    {
+      "k": 3,
+      "N": 5,
+      "r_exact": 4,
+      "claimed_r": 3,
+      "subsets_visited": 32,
+      "subsets_tested_for_APs": 23,
+      "progression_count": 4,
+      "maximizer_count": 1,
+      "predicted_count": 4,
+      "classification_exact": false,
+      "two_hole_criterion_exact": false,
+      "unpredicted_maximizers_holes": [
+        [
+          3
+        ]
+      ],
+      "predicted_nonmaximizers_holes": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_criterion_failures": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "k": 3,
+      "N": 7,
+      "r_exact": 4,
+      "claimed_r": 5,
+      "subsets_visited": 128,
+      "subsets_tested_for_APs": 81,
+      "progression_count": 9,
+      "maximizer_count": 10,
+      "predicted_count": 2,
+      "classification_exact": false,
+      "two_hole_criterion_exact": false,
+      "unpredicted_maximizers_holes": [
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "predicted_nonmaximizers_holes": [
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "pair_criterion_failures": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "N": 7,
+      "r_exact": 5,
+      "claimed_r": 5,
+      "subsets_visited": 128,
+      "subsets_tested_for_APs": 54,
+      "progression_count": 5,
+      "maximizer_count": 9,
+      "predicted_count": 6,
+      "classification_exact": false,
+      "two_hole_criterion_exact": false,
+      "unpredicted_maximizers_holes": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "predicted_nonmaximizers_holes": [],
+      "pair_criterion_failures": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "N": 16,
+      "r_exact": 13,
+      "claimed_r": 14,
+      "subsets_visited": 65536,
+      "subsets_tested_for_APs": 1607,
+      "progression_count": 18,
+      "maximizer_count": 26,
+      "predicted_count": 1,
+      "classification_exact": false,
+      "two_hole_criterion_exact": false,
+      "unpredicted_maximizers_holes": [
+        [
+          6,
+          11,
+          16
+        ],
+        [
+          5,
+          10,
+          16
+        ],
+        [
+          5,
+          10,
+          15
+        ],
+        [
+          5,
+          10,
+          14
+        ],
+        [
+          4,
+          9,
+          14
+        ],
+        [
+          6,
+          11,
+          13
+        ],
+        [
+          5,
+          10,
+          13
+        ],
+        [
+          6,
+          9,
+          13
+        ]
+      ],
+      "predicted_nonmaximizers_holes": [
+        [
+          6,
+          11
+        ]
+      ],
+      "pair_criterion_failures": [
+        [
+          6,
+          11
+        ]
+      ]
+    }
+  ]
+}
