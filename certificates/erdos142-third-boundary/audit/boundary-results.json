@@ -1,0 +1,646 @@
+{
+  "all_checks_passed": true,
+  "cases": [
+    {
+      "k": 3,
+      "N": 7,
+      "k_mod_6": 3,
+      "maximum": 4,
+      "predicted_maximum": 4,
+      "maximizer_count": 10,
+      "AP_free_two_hole_sets": 0,
+      "AP_free_three_hole_sets": 10,
+      "subsets_visited": 128,
+      "subsets_AP_tested": 81,
+      "progression_count": 9,
+      "uniform_witness_holes": [
+        1,
+        3,
+        6
+      ],
+      "all_maximizer_holes": [
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "k": 4,
+      "N": 10,
+      "k_mod_6": 4,
+      "maximum": 8,
+      "predicted_maximum": 8,
+      "maximizer_count": 1,
+      "AP_free_two_hole_sets": 1,
+      "AP_free_three_hole_sets": 16,
+      "subsets_visited": 1024,
+      "subsets_AP_tested": 272,
+      "progression_count": 12,
+      "uniform_witness_holes": [
+        4,
+        7
+      ],
+      "all_maximizer_holes": [
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "k": 5,
+      "N": 13,
+      "k_mod_6": 5,
+      "maximum": 11,
+      "predicted_maximum": 11,
+      "maximizer_count": 2,
+      "AP_free_two_hole_sets": 2,
+      "AP_free_three_hole_sets": 32,
+      "subsets_visited": 8192,
+      "subsets_AP_tested": 579,
+      "progression_count": 15,
+      "uniform_witness_holes": [
+        4,
+        9
+      ],
+      "all_maximizer_holes": [
+        [
+          5,
+          10
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    {
+      "k": 6,
+      "N": 16,
+      "k_mod_6": 0,
+      "maximum": 13,
+      "predicted_maximum": 13,
+      "maximizer_count": 26,
+      "AP_free_two_hole_sets": 0,
+      "AP_free_three_hole_sets": 26,
+      "subsets_visited": 65536,
+      "subsets_AP_tested": 1607,
+      "progression_count": 18,
+      "uniform_witness_holes": [
+        1,
+        6,
+        11
+      ],
+      "all_maximizer_holes": [
+        [
+          6,
+          11,
+          16
+        ],
+        [
+          5,
+          10,
+          16
+        ],
+        [
+          5,
+          10,
+          15
+        ],
+        [
+          5,
+          10,
+          14
+        ],
+        [
+          4,
+          9,
+          14
+        ],
+        [
+          6,
+          11,
+          13
+        ],
+        [
+          5,
+          10,
+          13
+        ],
+        [
+          6,
+          9,
+          13
+        ],
+        [
+          5,
+          8,
+          13
+        ],
+        [
+          3,
+          8,
+          13
+        ],
+        [
+          6,
+          7,
+          13
+        ],
+        [
+          5,
+          10,
+          12
+        ],
+        [
+          4,
+          9,
+          12
+        ],
+        [
+          6,
+          7,
+          12
+        ],
+        [
+          5,
+          7,
+          12
+        ],
+        [
+          4,
+          7,
+          12
+        ],
+        [
+          3,
+          7,
+          12
+        ],
+        [
+          2,
+          7,
+          12
+        ],
+        [
+          1,
+          7,
+          12
+        ],
+        [
+          6,
+          10,
+          11
+        ],
+        [
+          5,
+          10,
+          11
+        ],
+        [
+          4,
+          10,
+          11
+        ],
+        [
+          4,
+          8,
+          11
+        ],
+        [
+          6,
+          7,
+          11
+        ],
+        [
+          4,
+          6,
+          11
+        ],
+        [
+          1,
+          6,
+          11
+        ]
+      ]
+    },
+    {
+      "k": 7,
+      "N": 19,
+      "k_mod_6": 1,
+      "maximum": 17,
+      "predicted_maximum": 17,
+      "maximizer_count": 2,
+      "AP_free_two_hole_sets": 2,
+      "AP_free_three_hole_sets": 69,
+      "subsets_visited": 524288,
+      "subsets_AP_tested": 2405,
+      "progression_count": 21,
+      "uniform_witness_holes": [
+        6,
+        13
+      ],
+      "all_maximizer_holes": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          13
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "N": 22,
+      "k_mod_6": 2,
+      "maximum": 19,
+      "predicted_maximum": 19,
+      "maximizer_count": 64,
+      "AP_free_two_hole_sets": 0,
+      "AP_free_three_hole_sets": 64,
+      "subsets_visited": 4194304,
+      "subsets_AP_tested": 5252,
+      "progression_count": 24,
+      "uniform_witness_holes": [
+        1,
+        8,
+        15
+      ],
+      "all_maximizer_holes": [
+        [
+          8,
+          15,
+          22
+        ],
+        [
+          7,
+          14,
+          22
+        ],
+        [
+          7,
+          14,
+          21
+        ],
+        [
+          8,
+          13,
+          21
+        ],
+        [
+          7,
+          14,
+          20
+        ],
+        [
+          8,
+          13,
+          20
+        ],
+        [
+          6,
+          13,
+          20
+        ],
+        [
+          7,
+          12,
+          20
+        ],
+        [
+          8,
+          15,
+          19
+        ],
+        [
+          7,
+          14,
+          19
+        ],
+        [
+          8,
+          13,
+          19
+        ],
+        [
+          7,
+          12,
+          19
+        ],
+        [
+          5,
+          12,
+          19
+        ],
+        [
+          8,
+          11,
+          19
+        ],
+        [
+          7,
+          14,
+          18
+        ],
+        [
+          8,
+          13,
+          18
+        ],
+        [
+          6,
+          13,
+          18
+        ],
+        [
+          7,
+          12,
+          18
+        ],
+        [
+          4,
+          11,
+          18
+        ],
+        [
+          7,
+          10,
+          18
+        ],
+        [
+          7,
+          14,
+          17
+        ],
+        [
+          8,
+          13,
+          17
+        ],
+        [
+          7,
+          12,
+          17
+        ],
+        [
+          7,
+          10,
+          17
+        ],
+        [
+          5,
+          10,
+          17
+        ],
+        [
+          3,
+          10,
+          17
+        ],
+        [
+          8,
+          15,
+          16
+        ],
+        [
+          7,
+          15,
+          16
+        ],
+        [
+          7,
+          14,
+          16
+        ],
+        [
+          8,
+          13,
+          16
+        ],
+        [
+          7,
+          13,
+          16
+        ],
+        [
+          6,
+          13,
+          16
+        ],
+        [
+          5,
+          13,
+          16
+        ],
+        [
+          7,
+          12,
+          16
+        ],
+        [
+          8,
+          11,
+          16
+        ],
+        [
+          7,
+          11,
+          16
+        ],
+        [
+          6,
+          11,
+          16
+        ],
+        [
+          5,
+          11,
+          16
+        ],
+        [
+          4,
+          11,
+          16
+        ],
+        [
+          3,
+          11,
+          16
+        ],
+        [
+          7,
+          10,
+          16
+        ],
+        [
+          8,
+          9,
+          16
+        ],
+        [
+          7,
+          9,
+          16
+        ],
+        [
+          6,
+          9,
+          16
+        ],
+        [
+          5,
+          9,
+          16
+        ],
+        [
+          4,
+          9,
+          16
+        ],
+        [
+          3,
+          9,
+          16
+        ],
+        [
+          2,
+          9,
+          16
+        ],
+        [
+          1,
+          9,
+          16
+        ],
+        [
+          7,
+          8,
+          16
+        ],
+        [
+          7,
+          14,
+          15
+        ],
+        [
+          8,
+          13,
+          15
+        ],
+        [
+          7,
+          12,
+          15
+        ],
+        [
+          4,
+          12,
+          15
+        ],
+        [
+          8,
+          10,
+          15
+        ],
+        [
+          7,
+          10,
+          15
+        ],
+        [
+          6,
+          10,
+          15
+        ],
+        [
+          5,
+          10,
+          15
+        ],
+        [
+          4,
+          10,
+          15
+        ],
+        [
+          3,
+          10,
+          15
+        ],
+        [
+          2,
+          10,
+          15
+        ],
+        [
+          7,
+          8,
+          15
+        ],
+        [
+          4,
+          8,
+          15
+        ],
+        [
+          1,
+          8,
+          15
+        ]
+      ]
+    }
+  ],
+  "subsets_visited": 4793472,
+  "subsets_AP_tested": 10196,
+  "largest_power_set": 4194304,
+  "elapsed_seconds": 0.133
+}

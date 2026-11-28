@@ -1,0 +1,74 @@
+{
+  "reviewed_on": "2026-11-28",
+  "source": "ThirdBoundary.lean",
+  "source_sha256": "ac69bc4e1d564e8ed0e7a2a2c7fb303b54587358cb2f96a480bcace34d679ece",
+  "recorded_complete_file_kernel_exit": 0,
+  "recorded_complete_file_warnings": 0,
+  "evidence": [
+    "../verification.json",
+    "../lean-check.log"
+  ],
+  "independent_reviewer_reran_lean": false,
+  "formal_conjectures_commit_observed": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit_observed": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "canonical_source_files_unchanged": [
+    "FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean",
+    "FormalConjectures/ErdosProblems/142.lean"
+  ],
+  "canonical_maximum": "Set.IsAPOfLengthFree.maxCard",
+  "erdos142_r_is_same_abbreviation": true,
+  "main_type_contains": [
+    "forall k >= 3",
+    "forall S : Finset Nat",
+    "S subset [1, 3*k-2]",
+    "S is k-AP-free",
+    "S.card equals canonical maxCard",
+    "iff explicit two-hole pattern or bad residue and explicit three-hole conditions"
+  ],
+  "three_hole_helper_sha256": "791c6471c542d636f1e8816c176ac3385922fd9ee22e68e139774932681f38be",
+  "three_hole_namespace_block_exact_byte_match": true,
+  "second_band_sha256": "ff2f66ae8e188b00c6ab575cfd656c9766b9a1af3e4f64b6c608e3cd63a00784",
+  "copied_helper_proof_bodies_match_second_band": {
+    "apFree_iff": true,
+    "exists_maximizer": true,
+    "card_le_r": true,
+    "missing_term": true,
+    "card_le_of_missing": true,
+    "card_le_of_two_missing": true,
+    "deleted_point": true,
+    "pair_erase_card": true,
+    "band_card_le": true
+  },
+  "helper_credits_present": true,
+  "axiom_audit_declarations": [
+    "Erdos142ThirdBoundary.boundary_step",
+    "Erdos142ThirdBoundary.triple_erase_free_iff",
+    "Erdos142ThirdBoundary.pair_erase_free_iff",
+    "Erdos142ThirdBoundary.pair_pattern_iff",
+    "Erdos142ThirdBoundary.three_hole_witness",
+    "Erdos142ThirdBoundary.r_third_boundary",
+    "Erdos142ThirdBoundary.good_maximizer_iff",
+    "Erdos142ThirdBoundary.bad_maximizer_iff",
+    "Erdos142ThirdBoundary.maximizer_iff"
+  ],
+  "each_recorded_axiom_set": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "independent_exhaustive_results": "boundary-results.json",
+  "all_finite_checks_passed": true,
+  "tested_k": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "subsets_visited": 4793472,
+  "largest_power_set": 4194304,
+  "prior_work_conclusion": "The size threshold is known. No exact full three-hole classification was found in the bounded reviewed sources; no novelty claim.",
+  "paper_source_caution": "The printed closing r=3 residue summary in arXiv math/0507019v1 page 11 conflicts with the Section 3 main theorem. The audit uses cases I, II and IV(i) of the main theorem.",
+  "scope": "Finite all-extremizer classification at N=3*k-2. No fixed-k asymptotic conclusion."
+}

@@ -1,0 +1,40 @@
+{
+  "source": "ThirdBoundary.lean",
+  "sha256": "ac69bc4e1d564e8ed0e7a2a2c7fb303b54587358cb2f96a480bcace34d679ece",
+  "verified_on": "2026-11-28",
+  "exit_code": 0,
+  "warnings": 0,
+  "working_directory": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "command": [
+    "env",
+    "ELAN_HOME=/workspace/scratch/309835e6ff83/lean-home",
+    "LEAN_NUM_THREADS=2",
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "/workspace/scratch/309835e6ff83/round5/erdos142-third-boundary/ThirdBoundary.lean"
+  ],
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axiom_audit_declarations": [
+    "Erdos142ThirdBoundary.boundary_step",
+    "Erdos142ThirdBoundary.triple_erase_free_iff",
+    "Erdos142ThirdBoundary.pair_erase_free_iff",
+    "Erdos142ThirdBoundary.pair_pattern_iff",
+    "Erdos142ThirdBoundary.three_hole_witness",
+    "Erdos142ThirdBoundary.r_third_boundary",
+    "Erdos142ThirdBoundary.good_maximizer_iff",
+    "Erdos142ThirdBoundary.bad_maximizer_iff",
+    "Erdos142ThirdBoundary.maximizer_iff"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "stdout": "'Erdos142ThirdBoundary.boundary_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.triple_erase_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.pair_erase_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.pair_pattern_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.three_hole_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.r_third_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.good_maximizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.bad_maximizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.maximizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "helper_source_sha256": "791c6471c542d636f1e8816c176ac3385922fd9ee22e68e139774932681f38be",
+  "prior_second_band_sha256": "ff2f66ae8e188b00c6ab575cfd656c9766b9a1af3e4f64b6c608e3cd63a00784",
+  "verification_kind": "Local Lean kernel check of a finite all-extremizer classification. Not an upstream catalog solution or an asymptotic claim."
+}

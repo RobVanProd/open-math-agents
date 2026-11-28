@@ -1,0 +1,14 @@
+{
+  "source": "/workspace/scratch/309835e6ff83/round5/erdos142-third-boundary/ThreeHoleCriterion.lean",
+  "sha256": "791c6471c542d636f1e8816c176ac3385922fd9ee22e68e139774932681f38be",
+  "exit_code": 0,
+  "warnings": [],
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "cwd": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "command": "ELAN_HOME=/workspace/scratch/309835e6ff83/lean-home LEAN_NUM_THREADS=2 /workspace/scratch/309835e6ff83/lean-home/bin/lake env lean /workspace/scratch/309835e6ff83/round5/erdos142-third-boundary/ThreeHoleCriterion.lean",
+  "log": "'Erdos142ThirdBoundary.boundary_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos142ThirdBoundary.triple_erase_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "copied_initial_helpers_exact_match": true,
+  "scope": "Exact three-hole AP-free criterion at N=3*k-2 for every k>=3, not a full asymptotic result."
+}
