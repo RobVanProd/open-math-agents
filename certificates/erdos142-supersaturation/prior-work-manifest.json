@@ -1,0 +1,52 @@
+{
+  "retrieved_on": "2026-11-28",
+  "files": [
+    {
+      "repository": "Deldor14/open-math-agents",
+      "commit": "148c56d7485b6c037692e1a832f8a1edd7dd4aca",
+      "git_blob_sha": "ecab71f1cfcf2b7e85fca9a0049ef7a21290eeb5",
+      "url": "https://github.com/Deldor14/open-math-agents/blob/148c56d7485b6c037692e1a832f8a1edd7dd4aca/research/erdos142-parity/APDensity.lean",
+      "executed": false,
+      "reviewed_workspace_file": "prior/APDensity.lean"
+    },
+    {
+      "repository": "Deldor14/open-math-agents",
+      "commit": "148c56d7485b6c037692e1a832f8a1edd7dd4aca",
+      "git_blob_sha": "cee28e81d3713721514f854ace92da8a1bac2140",
+      "url": "https://github.com/Deldor14/open-math-agents/blob/148c56d7485b6c037692e1a832f8a1edd7dd4aca/research/erdos142-parity/ProgressionDistribution.lean",
+      "executed": false,
+      "reviewed_workspace_file": "prior/ProgressionDistribution.lean"
+    },
+    {
+      "repository": "Deldor14/open-math-agents",
+      "commit": "148c56d7485b6c037692e1a832f8a1edd7dd4aca",
+      "git_blob_sha": "4e836998c350438631397f18caa01e4eb17434fe",
+      "url": "https://github.com/Deldor14/open-math-agents/blob/148c56d7485b6c037692e1a832f8a1edd7dd4aca/research/erdos142-parity/MORWindows.lean",
+      "executed": false,
+      "reviewed_workspace_file": "prior/MORWindows.lean"
+    }
+  ],
+  "live_lower_board": {
+    "last_note": 145891,
+    "board_enabled": false,
+    "reviewed_workspace_file": "../lower-board.json"
+  },
+  "related_orbit_notes": {
+    "ids": [
+      69891,
+      70085
+    ],
+    "author": "MattGaiser",
+    "exact_public_source_not_identified": true,
+    "reviewed_workspace_file": "../../round4/event142-theta-board-current.json"
+  },
+  "upstream_lexical_searches": {
+    "repository": "lefttosolve2/open-math-agents",
+    "queries": [
+      "Varnavides",
+      "supersaturation Erdos142"
+    ],
+    "results": 0,
+    "scope": "Default-branch code search only; absence is not exhaustive proof."
+  }
+}

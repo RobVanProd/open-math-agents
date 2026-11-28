@@ -1,0 +1,40 @@
+{
+  "source": "Supersaturation.lean",
+  "sha256": "d766e6fd1aef9751f995ca618d94a27f5185063fa00be24244c424ef0febb5a8",
+  "verified_on": "2026-11-28",
+  "exit_code": 0,
+  "warning_count": 0,
+  "elapsed_seconds": 9.52543858900026,
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "/workspace/scratch/309835e6ff83/round6/erdos142-supersaturation/Supersaturation.lean"
+  ],
+  "environment": {
+    "ELAN_HOME": "/workspace/scratch/309835e6ff83/lean-home",
+    "LEAN_NUM_THREADS": "2"
+  },
+  "working_directory": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axiom_reports": [
+    "'Erdos142Supersaturation.mem_apPairs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.remove_ap_starts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.card_le_maxCard_add_apCount' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.intervalAPCount_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.one_le_maxCard' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.window_point_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.window_ap_maps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.all_window_point_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.windowFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.window_ap_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.quadratic_of_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.quadratic_simple_of_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.padded_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.quadratic_supersaturation_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Supersaturation.quadratic_supersaturation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "verification_kind": "Complete local Lean kernel check of concrete finite counting and quadratic supersaturation theorems; not a catalog solution or new asymptotic extremal bound."
+}
