@@ -1,0 +1,76 @@
+{
+  "status": "Complete canonical file checked with warnings as errors: exit0; all41 requested transitive axiom reports standard-only.",
+  "source": "Supplier65537.lean",
+  "sha256": "25cf664453165c85ec1fe734b8e0035a722d6377cd935baa4b0f7dbc45da21c6",
+  "line_count": 640,
+  "theorems_to_audit": [
+    "Erdos1052UnitaryProduct.mem_udiv",
+    "Erdos1052UnitaryProduct.self_mem_udiv",
+    "Erdos1052UnitaryProduct.proper_eq_erase",
+    "Erdos1052UnitaryProduct.sum_udiv_eq_sum_proper_add",
+    "Erdos1052UnitaryProduct.sum_udiv_of_isUnitaryPerfect",
+    "Erdos1052UnitaryProduct.factorization_of_mem_udiv",
+    "Erdos1052UnitaryProduct.ppart_ne_zero",
+    "Erdos1052UnitaryProduct.factorization_ppart",
+    "Erdos1052UnitaryProduct.primeFactors_ppart",
+    "Erdos1052UnitaryProduct.ppart_mem_udiv",
+    "Erdos1052UnitaryProduct.eq_ppart_of_mem_udiv",
+    "Erdos1052UnitaryProduct.sum_udiv_eq_prod",
+    "Erdos1052UnitaryProduct.prod_eq_two_mul",
+    "Erdos1052SeedValuation.prime_65537",
+    "Erdos1052SeedValuation.valuation_65536_odd_power",
+    "Erdos1052SeedValuation.valuation_65537_of_mod32",
+    "Erdos1052SupplierBalance.component_prime_divides",
+    "Erdos1052SupplierBalance.valuation_balance",
+    "Erdos1052SupplierBalance.self_valuation_zero",
+    "Erdos1052SupplierBalance.seed_and_odd_suppliers",
+    "Erdos1052SupplierBalance.supplier_deficit",
+    "Erdos1052SupplierBalance.no_second_five_of_product",
+    "Erdos1052SupplierBalance.component_divisor_at_odd_multiple",
+    "Erdos1052SupplierBalance.sixteen_dvd_exponent65537",
+    "Erdos1052SupplierBalance.supplier_residue65537",
+    "Erdos1052SourceAudit.predecessor_divisibility_counterexample",
+    "Erdos1052SourceAudit.exponent_increase_counterexample",
+    "Erdos1052SourceAudit.component_two_valuation_not_monotone",
+    "Erdos1052SourceAudit.odd_exponent_refinement_divides",
+    "Erdos1052SourceAudit.odd_exponent_refinement_valuation",
+    "Erdos1052Supplier.fermat16_prime_divides",
+    "Erdos1052Supplier.fermat16_supplier_balance",
+    "Erdos1052Supplier.fermat16_supplier_debt_of_exponent",
+    "Erdos1052Supplier.fermat16_supplier_residue_of_exponent",
+    "Erdos1052Supplier.no_fermat_factor_below_cutoff",
+    "Erdos1052Supplier.small_prime_square_excluded",
+    "Erdos1052Supplier.nineteen_factorization_one",
+    "Erdos1052Supplier.fermat16_supplier_debt_of_restrictions",
+    "Erdos1052Supplier.fermat16_supplier_debt_below_cutoff",
+    "Erdos1052Supplier.fermat16_supplier_debt_of_branch",
+    "Erdos1052Supplier.predecessor_failure_in_unitary_perfect"
+  ],
+  "components": [
+    {
+      "path": "round7/unitary/CanonicalProduct.lean",
+      "sha256": "777b5f7ad388922d6fd3400d1b6b9a84d7d5fb781d71811351ebc1c215d0f10f"
+    },
+    {
+      "path": "round7/unitary/SeedValuation.lean",
+      "sha256": "31195dddfe319eb538fb337d85a81eceda9b6c8a09c8e1528306c458203c5001"
+    },
+    {
+      "path": "round7/scout1052/SupplierBalance.lean",
+      "sha256": "d534c8b87156dfd78251d92e8e0da471c1379b6c1b69f6c2cd31b1600223d8b5"
+    },
+    {
+      "path": "round7/scout1052/FermatExponent.lean.part",
+      "sha256": "287c2890f48a79a2ea2e151e399e3385dc4edcdcaeacb4c4f30190e217df19e0"
+    },
+    {
+      "path": "round7/unitary/SourceAudit.lean",
+      "sha256": "d42229df12187cd6d519ec0956f770c45686698fd09b229185980937aa14eea1"
+    },
+    {
+      "path": "round7/unitary/CanonicalEndpoints.lean.part",
+      "sha256": "cafc263f929231a7fc66b1c05c0f8cd201142e8f2d0cb1358710f4c43d6274d8"
+    }
+  ],
+  "normalization": "Collect imports at top; convert component module docstrings to regular comments; move axiom requests to final audit block."
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "Read-only bounded source and overlap audit; no assertion of exhaustive absence of prior work.",
+  "retrieved_utc": "2026-11-28",
+  "sources": [
+    {
+      "id": "canonical-product",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "7c0b1c9626710132362a9b7afcd903cc802b2e47",
+      "path": "reductions/Erdos1052.erdos_1052.R1.lean",
+      "blob": "10c01c7ff558c9e08596993653aaa0a764ad4189",
+      "local": "base_R1.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/7c0b1c9626710132362a9b7afcd903cc802b2e47/reductions/Erdos1052.erdos_1052.R1.lean"
+    },
+    {
+      "id": "copied-product-and-path-api",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "7c0b1c9626710132362a9b7afcd903cc802b2e47",
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean",
+      "blob": "9a775dfe13dc1cb9b6a25ce9198272af8b55f882",
+      "local": "base_unitary.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/7c0b1c9626710132362a9b7afcd903cc802b2e47/reductions/Erdos1052.erdos_1052.R1.H2.R1.lean"
+    },
+    {
+      "id": "generic-demand-prior-work",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "7c0b1c9626710132362a9b7afcd903cc802b2e47",
+      "path": "reductions/Erdos1052.erdos_1052.R2.H2.R3.lean",
+      "blob": "7fc5099b20ea3a74c2466af598408c86f12e038c",
+      "local": "valuation_reduction.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/7c0b1c9626710132362a9b7afcd903cc802b2e47/reductions/Erdos1052.erdos_1052.R2.H2.R3.lean"
+    },
+    {
+      "id": "thin-branch-sixteen",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "7c0b1c9626710132362a9b7afcd903cc802b2e47",
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean",
+      "blob": "52b41272fc289aabb2bf3f117cd4954d1bcd1c36",
+      "local": "fermat_exponent.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/7c0b1c9626710132362a9b7afcd903cc802b2e47/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean"
+    },
+    {
+      "id": "thick-split",
+      "repository": "lefttosolve2/open-math-agents",
+      "commit": "636b017ddb48593f33467627b76ae261ed8cb966",
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.lean",
+      "blob": "cbb6f8148f9d1c2b68a384d17ee6615bf8e3eaf3",
+      "local": "thick_split.lean",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/636b017ddb48593f33467627b76ae261ed8cb966/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.lean"
+    },
+    {
+      "id": "PR38938",
+      "repository": "Mapika/open-math-agents",
+      "commit": "df167cfb83e19fb0fd7bb78eaf7d1ef09ad63578",
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.lean",
+      "blob": "f97a9d45d87beba37c20c7ffae12448a1b731115",
+      "local": "pr38938.lean",
+      "state": "closed",
+      "merged": true,
+      "url": "https://github.com/Mapika/open-math-agents/blob/df167cfb83e19fb0fd7bb78eaf7d1ef09ad63578/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.lean"
+    },
+    {
+      "id": "PR40260",
+      "repository": "mfmiami/open-math-agents",
+      "commit": "645ee0ea690f21ead79bd0c6ea4f5675be5e770f",
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R1.lean",
+      "blob": "1d23024bdd58defbc179c77dcc02716b58f09d19",
+      "local": "pr40260.lean",
+      "state": "open",
+      "merged": false,
+      "url": "https://github.com/mfmiami/open-math-agents/blob/645ee0ea690f21ead79bd0c6ea4f5675be5e770f/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R1.lean"
+    },
+    {
+      "id": "PR40535",
+      "repository": "RubberDuckDebug316/open-math-agents",
+      "commit": "4ec0911ca8b399b75c994b07cff1e2535b33ff07",
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean",
+      "blob": "4cff1be25674af478ac0561c82886fdf4689b47f",
+      "local": "pr40535.lean",
+      "state": "open",
+      "merged": false,
+      "url": "https://github.com/RubberDuckDebug316/open-math-agents/blob/4ec0911ca8b399b75c994b07cff1e2535b33ff07/reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.lean"
+    }
+  ],
+  "paper": {
+    "url": "https://arxiv.org/html/2605.20475v2",
+    "version": "v2,2026-05-24",
+    "reuse_status": "The inspected Proposition1 and Lemma2 proofs contain the specific arithmetic inference failures recorded in the certificate. This is not a refutation of their full statements."
+  }
+}

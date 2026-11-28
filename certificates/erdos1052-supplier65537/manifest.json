@@ -1,0 +1,42 @@
+{
+  "package": "certificates/erdos1052-supplier65537",
+  "created_at_utc": "2026-11-28T21:50:03.392344+00:00",
+  "scope": "Canonical supplier-valuation identity, genuine branch constraint, strict cutoff and arithmetic proof-step counterexamples. Partial helper; no full H1, finiteness, or priority claim.",
+  "files": [
+    {
+      "path": "Supplier65537.lean",
+      "sha256": "25cf664453165c85ec1fe734b8e0035a722d6377cd935baa4b0f7dbc45da21c6",
+      "bytes": 30917
+    },
+    {
+      "path": "Supplier65537.log",
+      "sha256": "69d5212f026a0caad3bd52de9e130991e1d4e838acb2ca9f8072214cac21e5f9",
+      "bytes": 4440
+    },
+    {
+      "path": "verification.json",
+      "sha256": "362ea4540cfa43afcea54b9423458ab15a214bcfe0e16e5841ae4d2e1511bdb8",
+      "bytes": 8034
+    },
+    {
+      "path": "README.md",
+      "sha256": "f0f3d0aa4c654e779fe013ebaad66fced5f8d00f00f12f377bc971462b940c89",
+      "bytes": 8946
+    },
+    {
+      "path": "AUDIT.md",
+      "sha256": "7d4d47b7f75db329c0f09f3ea2ad1f1b565b96802ed38d0a304963463b7e684b",
+      "bytes": 6198
+    },
+    {
+      "path": "source-provenance.json",
+      "sha256": "0ae86e480d710a3a1807e5ecf82cefd6603bca044e4ae6c1ed438671092b7aaf",
+      "bytes": 4627
+    },
+    {
+      "path": "assembly.json",
+      "sha256": "625e8bc5cf5e4123dacbd313f30904ce48ec58e8b3223021ec5d646d69d64eea",
+      "bytes": 3616
+    }
+  ]
+}
