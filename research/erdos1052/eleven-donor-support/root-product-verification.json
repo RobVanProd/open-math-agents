@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-11-29T04:07:40.506160+00:00",
+  "finished_at": "2026-11-29T04:07:49.813671+00:00",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/CheckRootProduct.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 9.308,
+  "maxrss_kib": 6935720,
+  "source_sha256": "bf9c56401f30ab1a1730b5f860970724fbb24a89e1a8cb2e8526819337437c44",
+  "source_bytes": 10587,
+  "checked_source_sha256": "ff350c2f381402e6e2d664f74cde2f675fe3f1b14249c33689c8cfd5b1cdc8d2",
+  "axiom_reports": [
+    "'E11Forest.prod_le_prod_filter_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.prod_le_mandatory_mul_optional' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.mersenne_small_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.mersenne_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.root_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.root_product_bound_no_mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": []
+}

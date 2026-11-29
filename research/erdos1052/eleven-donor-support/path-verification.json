@@ -1,0 +1,28 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/CheckPathBound.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 5.833,
+  "maxrss_kib": 6775660,
+  "source_sha256": "a9a2980a39a69329c0d10058b22d19dab86208b34761598b15e3c0a0a9b32573",
+  "source_bytes": 9483,
+  "checked_source_sha256": "eb2db6c86fcdc7daa1368cb9671583c70d4d63aff25f6372349948c310847873",
+  "axiom_reports": [
+    "'E11Forest.weighted_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.weighted_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.weighted_product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.abundance_mul_pow_le_weighted_product' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.abundance_mul_pow_le_roots' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.abundance_le_root_product_div_pow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.abundance_eq_product_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.nat_ratio_le_abundance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": []
+}

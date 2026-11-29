@@ -1,0 +1,58 @@
+{
+  "source_sha256": "ad875e100cb1abd7204c280685045cb1e169eb5e697641712fdca890d992870d",
+  "source_bytes": 70557,
+  "components": [
+    {
+      "name": "DivisibilityFacts.lean",
+      "sha256": "979b93a80bba03f6ead4867126f499752dc1e94e3bb15ac3f7bc561cbff475f3"
+    },
+    {
+      "name": "PathBound.lean",
+      "sha256": "a9a2980a39a69329c0d10058b22d19dab86208b34761598b15e3c0a0a9b32573"
+    },
+    {
+      "name": "Predecessor.lean",
+      "sha256": "d6e10e92f8e3ef58cb86e16e82457990eea590264c67b8d502cb6841b5a4a922"
+    },
+    {
+      "name": "DefaultPotential.lean",
+      "sha256": "0f86ed8f0e8d04ff2ebd0cb9d57bbc94d6c627d02da82b4da3267d9aa206d743"
+    },
+    {
+      "name": "BudgetCore.lean",
+      "sha256": "d047335bf8ec1d6d75cf3256d6a534db290941862ac98c93dcfb181c56bf14d6"
+    },
+    {
+      "name": "EdgeCertificate.lean",
+      "sha256": "f09d1be554d8b19c8d2737718366d307f84117b94798bdd1f6e906ea1df9fe3c"
+    },
+    {
+      "name": "ContextBuild.lean",
+      "sha256": "bcaa687ee4107a5a79c766813d282c6089e25900f3f4d620c15de5e905470db6"
+    },
+    {
+      "name": "PotentialCertificate.lean",
+      "sha256": "b91ea77c13f75cec70b309ee7dfa08b81494c366c42029003f47ab8cfbaeb80d"
+    },
+    {
+      "name": "ForestUpper.lean",
+      "sha256": "a2ed82a19863c8b82b2c97dd48de02714defc52dabc6c832fd0071ba45e96c8b"
+    },
+    {
+      "name": "RootProduct.lean",
+      "sha256": "bf9c56401f30ab1a1730b5f860970724fbb24a89e1a8cb2e8526819337437c44"
+    },
+    {
+      "name": "ThreeRoots.lean",
+      "sha256": "90a70158e41c43ebbc64c398fe8384e34a367194b7c690b94c9e560e4b7441c9"
+    },
+    {
+      "name": "CertificateFinish.lean",
+      "sha256": "4e538e11519e28d9a5d5840dc53b75b17d78f1928da9a37e8d44a1d8741ecf69"
+    },
+    {
+      "name": "CaseGoal.lean",
+      "sha256": "4ec8c19e6f15066450bb96987c6139da8c9b393d161eea02ad17eb82e3f13c1a"
+    }
+  ]
+}

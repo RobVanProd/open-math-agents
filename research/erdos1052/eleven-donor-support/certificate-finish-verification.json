@@ -1,0 +1,60 @@
+{
+  "started_at": "2026-11-29T04:15:34.108171+00:00",
+  "finished_at": "2026-11-29T04:15:46.661853+00:00",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/CheckCertificateFinish.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 12.554,
+  "maxrss_kib": 7131264,
+  "source_sha256": "4e538e11519e28d9a5d5840dc53b75b17d78f1928da9a37e8d44a1d8741ecf69",
+  "source_bytes": 4442,
+  "checked_source_sha256": "58674d0b48481435c7258d80f17101462798cccac577aebe857d30f6cad4fc3b",
+  "source_parts": [
+    {
+      "file": "DivisibilityFacts.lean",
+      "sha256": "979b93a80bba03f6ead4867126f499752dc1e94e3bb15ac3f7bc561cbff475f3"
+    },
+    {
+      "file": "Predecessor.lean",
+      "sha256": "d6e10e92f8e3ef58cb86e16e82457990eea590264c67b8d502cb6841b5a4a922"
+    },
+    {
+      "file": "PathBound.lean",
+      "sha256": "a9a2980a39a69329c0d10058b22d19dab86208b34761598b15e3c0a0a9b32573"
+    },
+    {
+      "file": "DefaultPotential.lean",
+      "sha256": "0f86ed8f0e8d04ff2ebd0cb9d57bbc94d6c627d02da82b4da3267d9aa206d743"
+    },
+    {
+      "file": "ForestUpper.lean",
+      "sha256": "a2ed82a19863c8b82b2c97dd48de02714defc52dabc6c832fd0071ba45e96c8b"
+    },
+    {
+      "file": "RootProduct.lean",
+      "sha256": "bf9c56401f30ab1a1730b5f860970724fbb24a89e1a8cb2e8526819337437c44"
+    },
+    {
+      "file": "CertificateFinish.lean",
+      "sha256": "4e538e11519e28d9a5d5840dc53b75b17d78f1928da9a37e8d44a1d8741ecf69"
+    }
+  ],
+  "assembly": "Imports unified; component module docstrings after the first become regular comments.",
+  "axiom_reports": [
+    "'E11Forest.forest_upper_of_facts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.forest_upper_of_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.mandatory_three_roots_subset' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.three_root_le_one_of_finite_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.certificate_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true
+}

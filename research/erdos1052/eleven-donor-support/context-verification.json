@@ -1,0 +1,45 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/ContextBuildCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 10.594652,
+  "maxrss_kib": 6712420,
+  "source_sha256": "bcaa687ee4107a5a79c766813d282c6089e25900f3f4d620c15de5e905470db6",
+  "source_bytes": 3725,
+  "checked_source_sha256": "8cbd3a476d0b72b118fbdcdf1220007c408620de29aabc807db191a1135a1e6f",
+  "source_parts": [
+    {
+      "file": "DivisibilityFacts.lean",
+      "sha256": "979b93a80bba03f6ead4867126f499752dc1e94e3bb15ac3f7bc561cbff475f3"
+    },
+    {
+      "file": "BudgetCore.lean",
+      "sha256": "d047335bf8ec1d6d75cf3256d6a534db290941862ac98c93dcfb181c56bf14d6"
+    },
+    {
+      "file": "EdgeCertificate.lean",
+      "sha256": "f09d1be554d8b19c8d2737718366d307f84117b94798bdd1f6e906ea1df9fe3c"
+    },
+    {
+      "file": "ContextBuild.lean",
+      "sha256": "bcaa687ee4107a5a79c766813d282c6089e25900f3f4d620c15de5e905470db6"
+    }
+  ],
+  "axiom_reports": [
+    "'E11Forest.case_context_of_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.context_extend_absent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.absence_dag_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true,
+  "scope": "Divisibility-derived certificate contexts and sequential absence-DAG soundness."
+}

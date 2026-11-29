@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/PotentialCertificateCheck.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 9.605076643001667,
+  "source_sha256": "b91ea77c13f75cec70b309ee7dfa08b81494c366c42029003f47ab8cfbaeb80d",
+  "source_bytes": 2258,
+  "axiom_reports": [
+    "'E11Forest.v3_eq_of_mul' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.potential_step_from_cut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.potential_step_default' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.smooth_of_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": []
+}

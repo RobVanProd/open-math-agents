@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-11-29T04:10:19.639580+00:00",
+  "finished_at": "2026-11-29T04:10:25.370417+00:00",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/CheckBudgetCore.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 5.731,
+  "maxrss_kib": 6691272,
+  "source_sha256": "d047335bf8ec1d6d75cf3256d6a534db290941862ac98c93dcfb181c56bf14d6",
+  "source_bytes": 4932,
+  "checked_source_sha256": "70f37bf2335a0d45d7bc1ae20d92ba82ac7aa754c5e49e58dc5dca8eaba546b2",
+  "source_parts": [
+    {
+      "file": "DivisibilityFacts.lean",
+      "sha256": "979b93a80bba03f6ead4867126f499752dc1e94e3bb15ac3f7bc561cbff475f3"
+    },
+    {
+      "file": "BudgetCore.lean",
+      "sha256": "d047335bf8ec1d6d75cf3256d6a534db290941862ac98c93dcfb181c56bf14d6"
+    }
+  ],
+  "axiom_reports": [
+    "'E11Forest.outside_core_sum_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.outside_core_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.outside_core_valuation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.outside_core_valuation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.outside_core_three_pow_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.absent_prime_not_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.owned_prime_not_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true
+}

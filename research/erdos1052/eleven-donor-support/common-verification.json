@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/E11Common.olean",
+    "/workspace/scratch/309835e6ff83/event142_formal_env/E11Common.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 22.939,
+  "maxrss_kib": 7088316,
+  "source_sha256": "ad875e100cb1abd7204c280685045cb1e169eb5e697641712fdca890d992870d",
+  "source_bytes": 70557,
+  "olean_created": true
+}

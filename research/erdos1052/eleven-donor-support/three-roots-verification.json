@@ -1,0 +1,46 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/ThreeRootsCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 12.820796,
+  "maxrss_kib": 6781668,
+  "source_sha256": "90a70158e41c43ebbc64c398fe8384e34a367194b7c690b94c9e560e4b7441c9",
+  "source_bytes": 4919,
+  "checked_source_sha256": "5ed353e0810d7a236be3d58c0c8ed689f0747aab1e031a19d9fae3220b5756bc",
+  "source_parts": [
+    {
+      "file": "Predecessor.lean",
+      "sha256": "d6e10e92f8e3ef58cb86e16e82457990eea590264c67b8d502cb6841b5a4a922"
+    },
+    {
+      "file": "PathBound.lean",
+      "sha256": "a9a2980a39a69329c0d10058b22d19dab86208b34761598b15e3c0a0a9b32573"
+    },
+    {
+      "file": "DefaultPotential.lean",
+      "sha256": "0f86ed8f0e8d04ff2ebd0cb9d57bbc94d6c627d02da82b4da3267d9aa206d743"
+    },
+    {
+      "file": "ThreeRoots.lean",
+      "sha256": "90a70158e41c43ebbc64c398fe8384e34a367194b7c690b94c9e560e4b7441c9"
+    }
+  ],
+  "axiom_reports": [
+    "'E11Forest.three_root_small_classification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.three_valuation_108' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.three_root_default_124_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.three_root_default_199_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true,
+  "scope": "Three-smooth successor root bounds for rho=124/125 and rho=199/200."
+}

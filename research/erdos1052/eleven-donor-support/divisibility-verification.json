@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/DivisibilityFactsCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 6.148783,
+  "maxrss_kib": 6761808,
+  "source_sha256": "979b93a80bba03f6ead4867126f499752dc1e94e3bb15ac3f7bc561cbff475f3",
+  "source_bytes": 6432,
+  "checked_source_sha256": "442e12b92d963bc2658ab1a1929a65e16b23a842142edfefab84584a1c8f5b99",
+  "axiom_reports": [
+    "'E11Forest.prime_product_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.residual_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.divisor_valuation_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.outside_prime_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.supplier_closed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.suppliers_card_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.supplier_unique' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.supplier_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.three_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true,
+  "scope": "Prime-support closure, supplier uniqueness/squarefreeness, and total three-valuation budget from divisibility alone."
+}

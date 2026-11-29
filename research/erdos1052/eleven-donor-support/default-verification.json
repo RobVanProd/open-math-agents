@@ -1,0 +1,46 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/DefaultPotentialCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 9.953742,
+  "maxrss_kib": 6802520,
+  "source_sha256": "0f86ed8f0e8d04ff2ebd0cb9d57bbc94d6c627d02da82b4da3267d9aa206d743",
+  "source_bytes": 7842,
+  "checked_source_sha256": "2faac06cb2b852b776a39218b0a5e8daa3427c359f7cdc6d7b832efc9ad58017",
+  "source_parts": [
+    {
+      "file": "Predecessor.lean",
+      "sha256": "d6e10e92f8e3ef58cb86e16e82457990eea590264c67b8d502cb6841b5a4a922"
+    },
+    {
+      "file": "PathBound.lean",
+      "sha256": "a9a2980a39a69329c0d10058b22d19dab86208b34761598b15e3c0a0a9b32573"
+    },
+    {
+      "file": "DefaultPotential.lean",
+      "sha256": "0f86ed8f0e8d04ff2ebd0cb9d57bbc94d6c627d02da82b4da3267d9aa206d743"
+    }
+  ],
+  "axiom_reports": [
+    "'E11Forest.potential_one_add_le_B' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.potential_B_anti' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.potential_B_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.weight_le_default' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.default_le_B' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.potential_successor_growth_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.default_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.default_le_one_of_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true,
+  "scope": "Parameterized default-potential domination, transfer, and tail-root cutoff."
+}
