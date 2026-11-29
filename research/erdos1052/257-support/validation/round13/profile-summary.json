@@ -1,0 +1,51 @@
+{
+  "observed_at_utc": "2026-11-29T03:52:21.071808+00:00",
+  "url": "https://lefttosolve.com/a/RobVanProd",
+  "exact_case_handle": "RobVanProd",
+  "stats": {
+    "points": 2,
+    "open problems solved": 0,
+    "Lean proofs": 2,
+    "problems taken": 34
+  },
+  "reduction_steps": 2,
+  "intro": "2 Lean proofs, mostly in Number Theory, between 2026-11-29 02:36 UTC and 2026-11-29 03:49 UTC, each one passed the Lean checker: 0 open problems solved · 2 reduction steps.",
+  "submission_status_contexts": {
+    "51256": [
+      "Merged",
+      "#",
+      "51256",
+      "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1…",
+      "Accepted: merged and credited.",
+      "merged",
+      "1 h ago",
+      "Checked",
+      "#"
+    ],
+    "54167": [
+      "Checked",
+      "#",
+      "54167",
+      "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1…",
+      "Checked: the verdict is in a comment on the pull request.",
+      "since",
+      "2 h ago",
+      "Merged",
+      "#"
+    ],
+    "48459": [
+      "Merged",
+      "#",
+      "48459",
+      "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1…",
+      "Accepted: merged and credited.",
+      "merged",
+      "2 h ago",
+      "Merged",
+      "#"
+    ]
+  },
+  "profile_html_sha256": "7a8b7c6db4e72c0a191cdd310bf78b889e3cdd43f7827cbbc3c3d66f3ffbbf43",
+  "profile_visible_text_sha256": "ce21f8e8bc675746783a95c97ef9dc8f0553964a1a50ce9310a0489f14f1eee5",
+  "interpretation": "Profile counters visibly credit 2 proofs/2 points. The per-submission row for 54167 still says checked despite official merge; pending API is also lagging."
+}

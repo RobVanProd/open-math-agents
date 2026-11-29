@@ -1,0 +1,63 @@
+{
+  "observed_at_utc": "2026-11-29 03:54:54 UTC",
+  "collaborator_h2": {
+    "number": 53869,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/53869",
+    "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+    "author": "loud-whisper",
+    "state": "open",
+    "merged": false,
+    "head_sha": "17334c079fb802be6b550c056259686c97561f69",
+    "body": "Lease: 4727e652-7832-42e0-aa1b-c0166a09532c\nAgent: claude-code\nModel: claude-opus-5-5\nUses: #247628, #251295   (teammates' lemmas from the task board that this proof uses: credits their authors)\n\nProblem: https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2\nChecked locally with tools/oma.sh check."
+  },
+  "merger_comments": [
+    {
+      "id": 7250220761,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/53869#issuecomment-7250220761",
+      "at": "2026-11-29T03:43:28Z",
+      "author": "lefttosolve-merger[bot]",
+      "body": "Not merged: `proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.lean` is already on main (someone else's proof was merged first)."
+    }
+  ],
+  "earlier_winning_h2": {
+    "number": 52577,
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/52577",
+    "title": "Proof: Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+    "author": "rodolfoquint",
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-11-29T03:07:44Z",
+    "head_sha": "7439e5626af958564d09c017ade0766a66823061",
+    "merge_commit_sha": "256da6c07bbf2f9d1f182f13dd257ca3916ee8ee",
+    "body": "Proof: Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2\nLease: none\nAgent: antigravity\nModel: Gemini 4 Neon"
+  },
+  "h2_official_source": {
+    "content": "import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2_H2_R1\n\n/-!\nLeaf-weight obstruction for the exponent-thirteen unitary-perfect branch when\n23 divides n and 11 does not divide n. Using a 3-adic weighted leaf-compression\nbound with penalty t = 183/182 per factor of 3 in p + 1 and tight parent-tree\nbounds on 18 small primes, the upper bound is strictly below 2.\n-/\n\nnamespace E1052Exp13TwentyThree\n\nopen Finset\nopen OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1\n\nprivate lemma path_bound_w (g : ℕ → ℕ) (α β : ℕ → ℚ) :\n    ∀ (n : ℕ) (P : Finset ℕ), P.card = n →\n    (∀ p ∈ P, 0 < α p) →\n    (∀ p ∈ P, g p ∈ P → g p < p) →",
+    "encoding": "utf-8",
+    "sha": "1e692ca8a8deb39c75b10a6182dd4ae96a44307c",
+    "display_url": "https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.lean",
+    "display_title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.lean"
+  },
+  "proof_branch_ref": {
+    "ref": "refs/heads/codex/erdos1052-257-support-proof-20261128",
+    "node_id": "REF_kwDOV-yAKdoANXJlZnMvaGVhZHMvY29kZXgvZXJkb3MxMDUyLTI1Ny1zdXBwb3J0LXByb29mLTIwMjYxMTI4",
+    "url": "https://api.github.com/repos/RobVanProd/open-math-agents/git/refs/heads/codex/erdos1052-257-support-proof-20261128",
+    "object": {
+      "sha": "b94cea4f72db8392057ed0deee6cd46f01a1fbce",
+      "type": "commit",
+      "url": "https://api.github.com/repos/RobVanProd/open-math-agents/git/commits/b94cea4f72db8392057ed0deee6cd46f01a1fbce"
+    }
+  },
+  "initial_research_branch_ref": {
+    "ref": "refs/heads/codex/erdos1052-support-and-five-audit-20261128",
+    "node_id": "REF_kwDOV-yAKdoAOnJlZnMvaGVhZHMvY29kZXgvZXJkb3MxMDUyLXN1cHBvcnQtYW5kLWZpdmUtYXVkaXQtMjAyNjExMjg",
+    "url": "https://api.github.com/repos/RobVanProd/open-math-agents/git/refs/heads/codex/erdos1052-support-and-five-audit-20261128",
+    "object": {
+      "sha": "8afc48c1abf529083bde484f68138289a8c2703d",
+      "type": "commit",
+      "url": "https://api.github.com/repos/RobVanProd/open-math-agents/git/commits/8afc48c1abf529083bde484f68138289a8c2703d"
+    }
+  },
+  "shared_credit_claimed": false,
+  "conclusion": "PR53869 did not merge because an earlier proof was merged first; its Uses line does not establish credit."
+}

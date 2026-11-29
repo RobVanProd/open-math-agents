@@ -1,0 +1,67 @@
+{
+  "prepared_at": "2026-11-29T03:55:13.337124+00:00",
+  "repository": "RobVanProd/open-math-agents",
+  "branch": "codex/erdos1052-support-and-five-audit-20261128",
+  "base_commit": "8afc48c1abf529083bde484f68138289a8c2703d",
+  "base_tree": "6507d9430deb6bffe7fae587e4b1e591316673ce",
+  "scope": "Evidence checkpoint only: official54167 merge, observed profile credit, and H2 handoff verdict.",
+  "files": [
+    {
+      "local": "validation-README.md",
+      "path": "research/erdos1052/257-support/validation/README.md",
+      "bytes": 5800,
+      "sha256": "6d70c6f1321b838fcad4315cf5c3424a54e80783c79a56a0c7931b2dfcd3e48b",
+      "git_blob_sha1": "5572e01a3276d96d98b5fd1d4d293f944fd03ced"
+    },
+    {
+      "local": "official-54167-merge.json",
+      "path": "research/erdos1052/257-support/validation/round13/official-54167-merge.json",
+      "bytes": 1300,
+      "sha256": "11dde5737ad218f344ae2ed67fe330d53295ba8302c4881057cce418686b965e",
+      "git_blob_sha1": "b6b2df511ce9707e7044c3796fd798c489e9ac62"
+    },
+    {
+      "local": "profile-summary.json",
+      "path": "research/erdos1052/257-support/validation/round13/profile-summary.json",
+      "bytes": 1615,
+      "sha256": "f9d953fee194ac8878c8eba5df88d958d245f6d9af8af3c946bd96add174a1d6",
+      "git_blob_sha1": "4c43a80e97934677a9dca7923df978312eaf0b29"
+    },
+    {
+      "local": "pending.json",
+      "path": "research/erdos1052/257-support/validation/round13/pending.json",
+      "bytes": 2765,
+      "sha256": "d08fdaf36107f108d74d8213586f9a5b67a4d44dc8deb469112b317973a2af93",
+      "git_blob_sha1": "704c5a41ffd0a4248cd0c3379d2aca18e04e8fd3"
+    },
+    {
+      "local": "github-evidence.json",
+      "path": "research/erdos1052/257-support/validation/round13/github-evidence.json",
+      "bytes": 4125,
+      "sha256": "b11c98ce2f1ff03f0209c99151f87ba5d719964a3762bdd1789b99a4a6e9798f",
+      "git_blob_sha1": "36c62242fd6ffb2c01ea91dd4dd4489dec9de376"
+    },
+    {
+      "local": "REPORT.md",
+      "path": "research/erdos1052/257-support/validation/round13/REPORT.md",
+      "bytes": 3112,
+      "sha256": "dac2adf3b22f6e5bcf20c91dad6698bb07ac23b484c8e755fcc0d5de2aa56c98",
+      "git_blob_sha1": "6a93394971bbb2c1b76b9cdb7e05ecbaf11bb0b2"
+    },
+    {
+      "local": "support-parent-h2-board.json",
+      "path": "research/erdos1052/257-support/validation/round13/support-parent-h2-board.json",
+      "bytes": 239,
+      "sha256": "4e0c49a0950d9f443ecf06693bbe91442e81b94609b30117cc7e6d1d7ae94646",
+      "git_blob_sha1": "4fb86ead052f26282b6aef207dcd707034f4e5c8"
+    },
+    {
+      "local": "support-parent-board.json",
+      "path": "research/erdos1052/257-support/validation/round13/support-parent-board.json",
+      "bytes": 236,
+      "sha256": "4c8b38c89ee3f8955e30e946f77d2543431ef3547026970b27755b820bbfefea",
+      "git_blob_sha1": "ef61f56f6390d4a9a761347746e6c92331bf4dde"
+    }
+  ],
+  "manifest_self_hash_omitted": true
+}

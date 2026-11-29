@@ -1,0 +1,23 @@
+{
+  "observed_at_utc": "2026-11-29 03:54:54 UTC",
+  "source_api": "https://api.github.com/repos/lefttosolve2/open-math-agents/pulls/54167",
+  "number": 54167,
+  "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H1",
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/54167",
+  "author": "RobVanProd",
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-11-29T03:49:06Z",
+  "created_at": "2026-11-29T02:14:00Z",
+  "closed_at": "2026-11-29T03:49:06Z",
+  "head_sha": "b94cea4f72db8392057ed0deee6cd46f01a1fbce",
+  "merge_commit_sha": "ca1c37abcde8fc1e5336d92155e0f636176ce998",
+  "expected_frozen_head": "b94cea4f72db8392057ed0deee6cd46f01a1fbce",
+  "head_unchanged": true,
+  "proof_blob": "f27611b0d6d559d4116b1a29171847c1009f3199",
+  "proof_sha256": "225ab353565e94086fe208e6c3600852682a723b62ca0d167608682d495bdad6",
+  "proof_bytes": 209932,
+  "immutable_proof_url": "https://github.com/lefttosolve2/open-math-agents/blob/ca1c37abcde8fc1e5336d92155e0f636176ce998/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H1.lean",
+  "original_official_acceptance_receipt": "../official-54167-acceptance.json",
+  "result_scope": "Registered H1 support-classification proof. Remaining uniform exponent-bound H2 is not proved."
+}

@@ -6,6 +6,16 @@ Parent reduction: https://github.com/lefttosolve2/open-math-agents/pull/48459 (m
 
 The official proof branch is `codex/erdos1052-257-support-proof-20261128`, commit `b94cea4f72db8392057ed0deee6cd46f01a1fbce`. It changes exactly one new proof file. This research branch preserves separate validation evidence and does not change that submission.
 
+## Confirmed merge and profile credit — 03:52 UTC
+
+Official PR [#54167](https://github.com/lefttosolve2/open-math-agents/pull/54167) merged at **2026-11-29 03:49:06 UTC**, authored by RobVanProd, with its frozen head `b94cea4f72db8392057ed0deee6cd46f01a1fbce` unchanged. The exact-case profile now visibly displays **2 points, 2 Lean proofs, and 2 reduction steps**, with zero full open problems solved. This is observed profile credit, not a prediction from a successful check.
+
+The pending API (its own `asOf`: 03:50:21 UTC) and the profile's submission-status row still label #54167 `checked`; the official merge and updated profile counters are independently confirmed. No additional point is inferred from those lagging rows.
+
+Collaborator H2 PR [#53869](https://github.com/lefttosolve2/open-math-agents/pull/53869), which declares `Uses: #247628, #251295`, remains open but received the merger's **Not merged** verdict at 03:43:28 UTC: another proof had already reached main. The winning proof was [#52577](https://github.com/lefttosolve2/open-math-agents/pull/52577), by rodolfoquint, merged at 03:07:44 UTC. No shared credit is claimed from #53869.
+
+The remaining H2 child of our parent #48459 and the parent board both returned empty teams and no notes at this read; no concrete new helper request was present. See `round13/REPORT.md` and the compact timestamped receipts. The older observations below remain as historical records.
+
 ## Result and scope
 
 The registered H1 classifies the prime support of the 13-absent unitary-perfect branch whose sole repeated odd prime is 257. With binary exponent at least 64 and the other exact registered hypotheses, it lifts the 257 exponent to a multiple of 1024, forces 19, 31 and 223, and gives either the 607 family with 3967 or 4111, or the 991 family with 1783 and 4111. The remaining uniform exponent bound H2 is still open.
