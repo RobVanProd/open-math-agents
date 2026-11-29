@@ -1,0 +1,47 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round11/erdos396/CompleteCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 7.343668,
+  "maxrss_kib": 6573300,
+  "source_sha256": "d93d5a1cf3092359e7a55890c69778beb60cb0912dcb7d8a8f3017b0bc7db0b5",
+  "source_bytes": 11346,
+  "checked_source_sha256": "c862b7d23ae2fecd56f370a3d93f8291428900e512f0ebb22b9a66b396ed5452",
+  "axiom_reports": [
+    "'Erdos396FinitePrime.factorization_eq_of_small_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.block_position_carries' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.block_supplies' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.block_preserves_window' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.local_window_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.local_descFactorial_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.one_prime_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.finite_prime_progression_aux' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos396FinitePrime.finite_prime_progression' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "source_parts": [
+    {
+      "name": "LocalPrimeSurplus.lean",
+      "sha256": "54507cf6b754cbb5d76edbdd18f1d0fe0b0b4c6c19f5af4eef043b1dae854a0c"
+    },
+    {
+      "name": "PrimeProgression.lean",
+      "sha256": "90e39ca0abb408ec5ca894597e66fcc0352213ea472a6788d1dc0f1ebe97dc7a"
+    },
+    {
+      "name": "FiniteAssembly.lean",
+      "sha256": "5bfde1ef96eee46c554b2a85ba179c6d16b816873f9d11e5638df3b83f3f4b10"
+    }
+  ],
+  "scope": "Complete arbitrary-progression theorem for any fixed finite prime set and fixed surplus; not the all-prime Erdos396 conjecture.",
+  "attribution": "Formalizes LeviathOfNoesia ordinary construction from root note256582; root reservation268300."
+}

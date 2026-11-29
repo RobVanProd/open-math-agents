@@ -1,0 +1,14 @@
+{
+  "completed_at": "2026-11-29T03:17:03.813387+00:00",
+  "snapshot_retrieved_at": "2026-11-29T03:14:32.543783+00:00",
+  "snapshot_url": "https://lefttosolve.com/api/problems/Erdos396.erdos_396",
+  "registered_steps": 209,
+  "solved_steps": 51,
+  "selected_targets": 9,
+  "canonical_reduction_files": 7,
+  "all_selected_interfaces_match": true,
+  "eligible_unproved_direct_targets": [],
+  "conclusion": "None found in bounded pass; helper controls fixed finite primes, while nearby open interfaces require all-prime or density estimates. Closest finite-prime registered construction R2.H1 was merged in PR41251.",
+  "compiler_run": false,
+  "lease_or_remote_mutation": false
+}

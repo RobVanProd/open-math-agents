@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/41251",
+  "number": 41251,
+  "title": "Erdos396.erdos_396.R2.H1",
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-11-28T22:30:56Z",
+  "author": "SulkBash",
+  "head": "35d69f87bc30a00656a7ce3c1bf672a3dd44263c",
+  "merge_commit_sha": "7f560863e1a061d6d6cf6f731ed0b58fa52d82b6",
+  "proof_file": "proofs/Erdos396.erdos_396.R2.H1.lean",
+  "proof_blob": "8936f4767d2047cac6602cd5d08b7e960a1d07b9"
+}

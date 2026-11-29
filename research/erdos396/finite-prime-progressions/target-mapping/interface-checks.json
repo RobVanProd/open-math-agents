@@ -1,0 +1,65 @@
+[
+  {
+    "id": "Erdos396.erdos_396.R2.H1",
+    "definition": "H1",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ k B : ℕ, 2 ≤ B → k < B → ∃ M : ℕ, k + 1 < M ∧\n    (∀ p : ℕ, p.Prime → p ∣ M → p ≤ B) ∧\n    ∀ t p : ℕ, p.Prime → p ≤ B →\n      let n := M * (t + 1) - 1\n      (n.descFactorial (k+1)).factorization p ≤ n.centralBinom.factorization p\n\n/-- Find sufficiently many endpoints where each large prime occurs at\nleast once in the coefficient; multiplicities need not be checked. -/",
+    "source_sha256": "e5bf807c157684101e918f41a4918ef0e6bb3d2f136e38522c937051eeeca0e9"
+  },
+  {
+    "id": "Erdos396.erdos_396.R1.H2.R1.H3.R3.H2.R1.H1",
+    "definition": "H1",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ L d : ℕ, 0 < d →\n    ∃ M : ℕ, ∀ p ∈ Finset.range (L + 1), p.Prime → p ≠ 2 → ∀ N ≥ M,\n      d * (L + 1) * ((Finset.range N).filter (fun a =>\n        (a + L).centralBinom.factorization p < ((a + L).descFactorial L).factorization p)).card < N\n\n/-- H2: the dyadic density bound.  For p = 2 (whenever 2 <= L) the set of a < N whose central-binomial\nmultiplicity at 2 falls below the descending-factorial multiplicity has size < N/(d(L+1)) for large N. -/",
+    "source_sha256": "25b8807c56b9e0ebda9a223c52112bded6ea555d1a3835c55087da3d459e1167"
+  },
+  {
+    "id": "Erdos396.erdos_396.R1.H2.R1.H3.R3.H2.R1.H2",
+    "definition": "H2",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ L d : ℕ, 0 < d → 2 ≤ L →\n    ∃ M : ℕ, ∀ N ≥ M,\n      d * (L + 1) * ((Finset.range N).filter (fun a =>\n        (a + L).centralBinom.factorization 2 < ((a + L).descFactorial L).factorization 2)).card < N\n\n/-- Elementary assembly: per-prime bounds each holding 1/(L+1) of the budget union-bound together. -/",
+    "source_sha256": "25b8807c56b9e0ebda9a223c52112bded6ea555d1a3835c55087da3d459e1167"
+  },
+  {
+    "id": "Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R1.H2",
+    "definition": "H2",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ k : ℕ, ∃ B n : ℕ, k < n ∧ ∃ L : ℕ → ℕ,\n    (∀ p : ℕ, p.Prime → p ≤ B →\n      p ^ L p ∣ n + 1 ∧ ∑ i ∈ range (k + 1), padicValNat p (n - i) ≤ L p) ∧\n    (∀ p : ℕ, p.Prime → B < p → p ≤ n →\n      ∑ i ∈ range (k + 1), padicValNat p (n - i) ≤\n        ((Ico 1 (2 * n + 1)).filter fun j => p ^ j ≤ 2 * (n % p ^ j)).card)",
+    "source_sha256": "ed0b6eab11c04b16d295d1e1a417fdf5062f793052d9d9bee7eca1c36f2e5a90"
+  },
+  {
+    "id": "Erdos396.erdos_396.R3.H2.R3.H2.R1.H2",
+    "definition": "H2",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ k : ℕ, ∃ n : ℕ, k < n ∧ ∀ p : ℕ, p.Prime →\n    ∑ i ∈ range (k + 1), padicValNat p (n - i) ≤ (Nat.centralBinom n).factorization p",
+    "source_sha256": "9a135988fc30fad4653c200d791f998263a22c637c9ca2621d8695c76132a8d0"
+  },
+  {
+    "id": "Erdos396.erdos_396.R2.H2",
+    "definition": "H2",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ k : ℕ, ∃ B : ℕ, 2 ≤ B ∧ k < B ∧ ∀ M : ℕ, k + 1 < M →\n    (∀ p : ℕ, p.Prime → p ∣ M → p ≤ B) →\n    ∃ T : ℕ, ∃ G : Finset ℕ, G ⊆ range T ∧\n      (k+1) * (T / B + Nat.sqrt (M*T) + 1) < G.card ∧\n      ∀ t ∈ G, ∀ p : ℕ, p.Prime → B < p →\n        let n := M * (t+1) - 1\n        p ∣ n.descFactorial (k+1) → p ∣ n.centralBinom\n\n/-- One congruence can hit at most once in each full block of length q. -/",
+    "source_sha256": "e5bf807c157684101e918f41a4918ef0e6bb3d2f136e38522c937051eeeca0e9"
+  },
+  {
+    "id": "Erdos396.erdos_396.R1.H2.R1.H2.R1.H2",
+    "definition": "H2",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∃ t : ℕ,\n    let M := 2431 * Nat.factorial 18\n    let n := M * (t+1) - 1\n    ∀ i ∈ range 18, let q := M / (i+1) * (t+1) - 1\n                     ∀ p ∈ q.primeFactors, q.factorization p ≤\n                       ((Ico 1 (Nat.log p (n+n) + 1)).filter fun a =>\n                         p ^ a ≤ n % p ^ a + n % p ^ a).card\n\n/-- The multiplier 2431 = 11·13·17 provides the extra copy of each prime\noccurring just once in 18!. The primorial up to 18 is 510510. -/",
+    "source_sha256": "f71da6897b963b2e4468bab3d10c7a87fc63ad7721e3c272d900373efcd3312b"
+  },
+  {
+    "id": "Erdos396.erdos_396.R1.H2.R1.H3.R2.H1",
+    "definition": "H1",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ k : ℕ, 17 ≤ k →\n    (∃ n : ℕ, n.descFactorial (k+1) ∣ n.centralBinom) →\n    ∃ n : ℕ, k+2 ≤ n ∧ ((k+2).factorial *\n        ∏ p ∈ (Finset.Ioc ((k+2)/2) (k+2)).filter Nat.Prime, p) ∣ n+1 ∧\n      ∀ p : ℕ, p.Prime → k+2 < p →\n        (n.descFactorial (k+2)).factorization p ≤ n.centralBinom.factorization p\n\n/-- The smaller alignment still makes the quotient by the window factorial\ncoprime to that factorial. This depends on the finite window alone. -/",
+    "source_sha256": "c0e5abf2cc956e043746d788d66ef54cb0a0df5d595aa0654a4c8898347daf95"
+  },
+  {
+    "id": "Erdos396.erdos_396.R1.H2.R1.H3.R3.H1",
+    "definition": "H1",
+    "api_matches_canonical_prefix": true,
+    "canonical_text": "∀ k : ℕ, 17 ≤ k →\n    (∃ n : ℕ, n.descFactorial (k+1) ∣ n.centralBinom) →\n    ∃ d : ℕ, 0 < d ∧ ∀ M : ℕ, ∃ N ≥ M, N ≤ d *\n      ((Finset.range N).filter fun a => ∀ i ∈ Finset.range (k+2),\n        a+i+1 ∣ (a+i+1).centralBinom).card\n\n/-- For each fixed length the obstruction at primes up to the window length\nhas asymptotic density zero, with no restriction on the starting index. -/",
+    "source_sha256": "1c422316383329df09c09cfbb6336828e84057f450c4455a4ff2029227f2c1ed"
+  }
+]
