@@ -1640,9 +1640,8 @@ def avoid223 : Finset ℕ := {3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 4
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid223_spec : ∀ r ∈ avoid223, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r ≤ 2222 ∧ (r < 223 ∨ r ∉ core607 ∨ r ∈ (∅ : Finset ℕ)) := by
-  intro r hr
-  simp only [avoid223, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num [core607]
+  simp only [avoid223, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core607]
 
 private lemma guard223_block0 : ({3, 5, 7, 11, 13, 17, 19, 23, 29, 31} : Finset ℕ) ⊆ avoid223 := by
   decide +kernel
@@ -1704,6 +1703,8 @@ private lemma classify223_block4 : ∀ u : Fin 38,
     256 + (u : ℕ) ∈ ({2, 4, 8, 16, 32, 64, 128, 256} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify223 : ∀ t : Fin 294, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid223, ¬ r ∣ 223 * (t : ℕ)) →
     ¬ 223 * 223 ∣ 223 * (t : ℕ) →
@@ -1760,9 +1761,8 @@ def avoid31 : Finset ℕ := {3, 5, 7, 11, 13, 17, 19, 23, 29, 37, 41, 43, 47, 53
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid31_spec : ∀ r ∈ avoid31, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r ≤ 2222 ∧ (r < 31 ∨ r ∉ core607 ∨ r ∈ (∅ : Finset ℕ)) := by
-  intro r hr
-  simp only [avoid31, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num [core607]
+  simp only [avoid31, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core607]
 
 private lemma guard31_block0 : ({3, 5, 7, 11, 13, 17, 19, 23, 29} : Finset ℕ) ⊆ avoid31 := by
   decide +kernel
@@ -2100,6 +2100,8 @@ private lemma classify31_block27 : ∀ u : Fin 38,
     1728 + (u : ℕ) ∈ ({2, 4, 8, 16, 32, 64, 128, 256, 446, 512, 514, 892, 1024, 1028, 1214} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify31 : ∀ t : Fin 1766, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid31, ¬ r ∣ 31 * (t : ℕ)) →
     ¬ 31 * 31 ∣ 31 * (t : ℕ) →
@@ -2294,9 +2296,8 @@ def avoid607 : Finset ℕ := {3, 5, 7, 11, 13, 17, 19, 23, 29, 31}
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid607_spec : ∀ r ∈ avoid607, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 607 := by
-  intro r hr
-  simp only [avoid607, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num [core607]
+  simp only [avoid607, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core607]
 
 private lemma guard607_block0 : ({3, 5, 7, 11, 13, 17, 19, 23, 29, 31} : Finset ℕ) ⊆ avoid607 := by
   decide +kernel
@@ -2310,6 +2311,8 @@ private lemma classify607_block0 : ∀ u : Fin 64,
     0 + (u : ℕ) ∈ ({2, 4, 8, 16, 32} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify607 : ∀ t : Fin 64, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid607, ¬ r ∣ 607 * (t : ℕ)) →
     ¬ 607 * 607 ∣ 607 * (t : ℕ) →
@@ -2342,9 +2345,8 @@ def avoid19423 : Finset ℕ := {3}
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid19423_spec : ∀ r ∈ avoid19423, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 19423 := by
-  intro r hr
-  simp only [avoid19423, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl <;> norm_num [core607]
+  simp only [avoid19423, Finset.mem_singleton, forall_eq]
+  norm_num [core607]
 
 private lemma guard19423_block0 : ({3} : Finset ℕ) ⊆ avoid19423 := by
   decide +kernel
@@ -2358,6 +2360,8 @@ private lemma classify19423_block0 : ∀ u : Fin 8,
     0 + (u : ℕ) ∈ ({2, 4} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify19423 : ∀ t : Fin 8, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid19423, ¬ r ∣ 19423 * (t : ℕ)) →
     ¬ 19423 * 19423 ∣ 19423 * (t : ℕ) →
@@ -2389,9 +2393,8 @@ def avoid37633 : Finset ℕ := {3}
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid37633_spec : ∀ r ∈ avoid37633, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 37633 := by
-  intro r hr
-  simp only [avoid37633, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl <;> norm_num [core607]
+  simp only [avoid37633, Finset.mem_singleton, forall_eq]
+  norm_num [core607]
 
 private lemma guard37633_block0 : (∅ : Finset ℕ) ⊆ avoid37633 := by
   decide +kernel
@@ -2405,6 +2408,8 @@ private lemma classify37633_block0 : ∀ u : Fin 6,
     0 + (u : ℕ) ∈ ({2, 4} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify37633 : ∀ t : Fin 6, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid37633, ¬ r ∣ 37633 * (t : ℕ)) →
     ¬ 37633 * 37633 ∣ 37633 * (t : ℕ) →
@@ -2724,9 +2729,8 @@ def avoid991_19 : Finset ℕ := {3, 5, 7, 11, 13, 17, 23, 29, 31, 37, 41, 43, 47
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid991_19_spec : ∀ r ∈ avoid991_19, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r ≤ 919 ∧ (r < 19 ∨ r ∉ core991 ∨ r ∈ ({31} : Finset ℕ)) := by
-  intro r hr
-  simp only [avoid991_19, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num [core991]
+  simp only [avoid991_19, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core991]
 
 private lemma guard991_19_block0 : ({3, 5, 7, 11, 13, 17, 23, 29, 31} : Finset ℕ) ⊆ avoid991_19 := by
   decide +kernel
@@ -3052,6 +3056,8 @@ private lemma classify991_19_block26 : ∀ u : Fin 61,
     1664 + (u : ℕ) ∈ ({2, 4, 8, 16, 32, 64, 128, 256, 446, 512, 514, 892, 1024, 1028} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify991_19 : ∀ t : Fin 1725, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid991_19, ¬ r ∣ 19 * (t : ℕ)) →
     ¬ 19 * 19 ∣ 19 * (t : ℕ) →
@@ -3240,9 +3246,8 @@ def avoid991_223 : Finset ℕ := {3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 4
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid991_223_spec : ∀ r ∈ avoid991_223, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r ≤ 919 ∧ (r < 223 ∨ r ∉ core991 ∨ r ∈ (∅ : Finset ℕ)) := by
-  intro r hr
-  simp only [avoid991_223, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num [core991]
+  simp only [avoid991_223, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core991]
 
 private lemma guard991_223_block0 : ({3, 5, 7, 11, 13, 17, 19, 23, 29, 31} : Finset ℕ) ⊆ avoid991_223 := by
   decide +kernel
@@ -3424,6 +3429,8 @@ private lemma classify991_223_block14 : ∀ u : Fin 1,
     896 + (u : ℕ) ∈ ({2, 4, 8, 16, 32, 64, 128, 256, 512, 514} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify991_223 : ∀ t : Fin 897, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid991_223, ¬ r ∣ 223 * (t : ℕ)) →
     ¬ 223 * 223 ∣ 223 * (t : ℕ) →
@@ -3540,9 +3547,8 @@ def avoid991_991 : Finset ℕ := {3, 5, 7}
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid991_991_spec : ∀ r ∈ avoid991_991, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 991 := by
-  intro r hr
-  simp only [avoid991_991, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl <;> norm_num [core991]
+  simp only [avoid991_991, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core991]
 
 private lemma guard991_991_block0 : ({3, 5, 7} : Finset ℕ) ⊆ avoid991_991 := by
   decide +kernel
@@ -3556,6 +3562,8 @@ private lemma classify991_991_block0 : ∀ u : Fin 16,
     0 + (u : ℕ) ∈ ({2, 4, 8} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify991_991 : ∀ t : Fin 16, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid991_991, ¬ r ∣ 991 * (t : ℕ)) →
     ¬ 991 * 991 ∣ 991 * (t : ℕ) →
@@ -3588,9 +3596,8 @@ def avoid991_19531 : Finset ℕ := {3, 5}
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid991_19531_spec : ∀ r ∈ avoid991_19531, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 19531 := by
-  intro r hr
-  simp only [avoid991_19531, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl <;> norm_num [core991]
+  simp only [avoid991_19531, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core991]
 
 private lemma guard991_19531_block0 : ({3, 5} : Finset ℕ) ⊆ avoid991_19531 := by
   decide +kernel
@@ -3604,6 +3611,8 @@ private lemma classify991_19531_block0 : ∀ u : Fin 11,
     0 + (u : ℕ) ∈ ({2, 4, 8} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify991_19531 : ∀ t : Fin 11, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid991_19531, ¬ r ∣ 19531 * (t : ℕ)) →
     ¬ 19531 * 19531 ∣ 19531 * (t : ℕ) →
@@ -3635,9 +3644,8 @@ def avoid991_7927 : Finset ℕ := {3, 5, 7, 11}
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid991_7927_spec : ∀ r ∈ avoid991_7927, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 7927 := by
-  intro r hr
-  simp only [avoid991_7927, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl <;> norm_num [core991]
+  simp only [avoid991_7927, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core991]
 
 private lemma guard991_7927_block0 : ({3, 5, 7, 11} : Finset ℕ) ⊆ avoid991_7927 := by
   decide +kernel
@@ -3651,6 +3659,8 @@ private lemma classify991_7927_block0 : ∀ u : Fin 26,
     0 + (u : ℕ) ∈ ({2, 4, 8, 16} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify991_7927 : ∀ t : Fin 26, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid991_7927, ¬ r ∣ 7927 * (t : ℕ)) →
     ¬ 7927 * 7927 ∣ 7927 * (t : ℕ) →
@@ -3682,9 +3692,8 @@ def avoid991_1783 : Finset ℕ := {3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 
 set_option maxRecDepth 16384 in
 set_option maxHeartbeats 3000000 in
 lemma avoid991_1783_spec : ∀ r ∈ avoid991_1783, r.Prime ∧ r ≠ 2 ∧ r ≠ 257 ∧ r < 1783 := by
-  intro r hr
-  simp only [avoid991_1783, Finset.mem_insert, Finset.mem_singleton] at hr
-  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num [core991]
+  simp only [avoid991_1783, Finset.forall_mem_insert, Finset.mem_singleton, forall_eq]
+  norm_num [core991]
 
 private lemma guard991_1783_block0 : ({3, 5, 7, 11, 13, 17, 19, 23, 29, 31} : Finset ℕ) ⊆ avoid991_1783 := by
   decide +kernel
@@ -3710,6 +3719,8 @@ private lemma classify991_1783_block1 : ∀ u : Fin 49,
     64 + (u : ℕ) ∈ ({2, 4, 8, 16, 32, 64} : Finset ℕ) := by
   decide +kernel
 
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 3000000 in
 private lemma classify991_1783 : ∀ t : Fin 113, (t : ℕ) % 2 = 0 →
     (∀ r ∈ avoid991_1783, ¬ r ∣ 1783 * (t : ℕ)) →
     ¬ 1783 * 1783 ∣ 1783 * (t : ℕ) →
@@ -4085,12 +4096,14 @@ end OMA.Rob257Support
 open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1
 open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1
 
+set_option maxHeartbeats 3000000 in
 theorem OMA.solution :
     OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H3_R2_H2_R2.H1 := by
   classical
   intro n h hS he32 hm16 h3 h5 h7 h13 halt hm64
   obtain ⟨h19, h31, h223, hlift, hcases⟩ :=
-    OMA.Rob257Support.Base.forced_support h hS (Or.inl (by omega)) h3 h5 h7 h13 halt
+    OMA.Rob257Support.Base.forced_support h hS
+      (Or.inl ((by decide : 24 ≤ 64).trans hm64)) h3 h5 h7 h13 halt
   refine ⟨Nat.mod_eq_zero_of_dvd (hlift (Nat.dvd_of_mod_eq_zero he32)),
     h19, h31, h223, ?_⟩
   have hn := h.2.ne'
@@ -4098,7 +4111,8 @@ theorem OMA.solution :
   have hzsq := ((hS 257).mpr rfl).2.2
   have he2 : 2 ≤ n.factorization 257 :=
     (hz.pow_dvd_iff_le_factorization hn).mp hzsq
-  have he : 32 ≤ n.factorization 257 := by omega
+  have he : 32 ≤ n.factorization 257 :=
+    Nat.le_of_dvd ((by decide : 0 < 2).trans_le he2) (Nat.dvd_of_mod_eq_zero he32)
   have hzmem : 257 ∈ n.primeFactors :=
     Nat.mem_primeFactors.mpr ⟨hz, (dvd_pow_self 257 two_ne_zero).trans hzsq, hn⟩
   have hs : ∀ p ∈ n.primeFactors, p ≠ 2 → p ≠ 257 → n.factorization p = 1 := by
@@ -4107,7 +4121,8 @@ theorem OMA.solution :
     have hpos := hprime.factorization_pos_of_dvd hn (Nat.dvd_of_mem_primeFactors hp)
     by_contra hbad
     exact hpz ((hS p).mp
-      ⟨hprime, hp2, (hprime.pow_dvd_iff_le_factorization hn).mpr (by omega)⟩)
+      ⟨hprime, hp2, (hprime.pow_dvd_iff_le_factorization hn).mpr
+        ((Nat.two_le_iff _).mpr ⟨Nat.ne_of_gt hpos, hbad⟩)⟩)
   obtain ⟨hP, E⟩ := kernel_balance_one h hzmem (by decide) hs
   rw [Nat.factorization_def n Nat.prime_two] at E
   let P := (n.primeFactors.erase 2).filter (fun r => ¬ r ∈ ({257} : Finset ℕ))
