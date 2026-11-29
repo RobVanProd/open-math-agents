@@ -1,0 +1,55 @@
+{
+  "status": "passed-independent-check-with-comment-only-finalization",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+  "proof_sha256": "6bb170ae10ae46b1d8778be6ced56696007d6e773181f807c38b15d028249b37",
+  "harness_sha256": "9522b85a1e432dac9e23caa1266cc376ff42c8dc6bd2f09d098c410fbaecefde",
+  "checked_proof_sha256": "6e78941ec42d172a9b7f4975e2ec3772d20059ee2f484c16fd564cdd3a3ccafb",
+  "checked_harness_sha256": "cc56b1cc664cef8fd140e9de0a6a8d30fd876e2a0e90eff5461a4cb9e7d3d481",
+  "exit_code": 0,
+  "elapsed_seconds": 128.338,
+  "max_rss_kib": 5179348,
+  "diagnostics": [],
+  "axiom_reports": [
+    {
+      "name": "OMA.RobSaturated13Transport.insert_twenty_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "OMA.RobSaturated13Reuse.ChainBudget.path_bound_with_leaf_cost",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "OMA.RobSaturated13Reuse.ChainCertificate.saturated_without_eleven",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "OMA.RobSaturated13Check.checkedSolution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "all_axioms_standard": true,
+  "post_check_change": "Only replace inherited -- uses note #223549 with explicit prior-parent provenance and current -- uses note #247628. Exact replacement asserted for both final files.",
+  "checked_run_record": "independent-check-attempt1-verification.json",
+  "checked_log": "independent-check-attempt1.log",
+  "canonical_target_import_checked": false,
+  "harness_import": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1",
+  "harness_literal_target_git_blob": "c097cbc40af522611a9070e7ac8e7dc70b0226f6",
+  "proof_bodies_identical_after_comment_finalization": true,
+  "remote_mutations": false
+}

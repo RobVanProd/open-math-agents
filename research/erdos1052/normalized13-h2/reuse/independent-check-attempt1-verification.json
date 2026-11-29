@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "source": "/workspace/scratch/309835e6ff83/round9/normalized13-h2/reuse/IndependentCheck.lean",
+  "source_sha256": "cc56b1cc664cef8fd140e9de0a6a8d30fd876e2a0e90eff5461a4cb9e7d3d481",
+  "source_sha256_after": "cc56b1cc664cef8fd140e9de0a6a8d30fd876e2a0e90eff5461a4cb9e7d3d481",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "-DmaxErrors=1",
+    "/workspace/scratch/309835e6ff83/round9/normalized13-h2/reuse/IndependentCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "exit_code": 0,
+  "elapsed_seconds": 128.338,
+  "wall_cap_seconds": 300,
+  "memory_cap_mib": 7168,
+  "lean_num_threads": 1,
+  "warnings_as_errors": true,
+  "timed_out": false,
+  "max_rss_kib": 5179348,
+  "expected_axiom_reports": 4,
+  "axiom_reports_count": 4,
+  "axiom_reports": [
+    "'OMA.RobSaturated13Transport.insert_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.RobSaturated13Reuse.ChainBudget.path_bound_with_leaf_cost' depends on axioms: [propext,",
+    "'OMA.RobSaturated13Reuse.ChainCertificate.saturated_without_eleven' depends on axioms: [propext,",
+    "'OMA.RobSaturated13Check.checkedSolution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "log": "/workspace/scratch/309835e6ff83/round9/normalized13-h2/reuse/independent-check-attempt1.log"
+}

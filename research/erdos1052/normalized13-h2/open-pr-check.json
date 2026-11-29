@@ -1,0 +1,13 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+  "read_only": true,
+  "checked_at": "2026-11-29 01:05–01:07 UTC",
+  "query": "\"Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2\" in:title",
+  "exact_open_matches": [],
+  "returned_titles": [
+    {
+      "title": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/50420"
+    }
+  ]
+}

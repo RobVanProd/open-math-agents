@@ -1,0 +1,120 @@
+{
+  "purpose": "Checked certificate reuse for the exponent-13 normalized H2; separately retained unformalized fixed-price feasibility notes",
+  "files": [
+    {
+      "path": "NewMergedParentProof.lean",
+      "bytes": 44123,
+      "sha256": "e1fc3e332c7da6119c20ac585b25811bcf07b4a857be360d6d9c2a98fc4b9815"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4893,
+      "sha256": "45f12ce244c4b5a333da819e997a54963699e7b9a7d7eced130b6278f737d190"
+    },
+    {
+      "path": "selected-result.json",
+      "bytes": 7810,
+      "sha256": "4840b84fe664f0b16ef86ad8156ecabd47dd71d5e568fd8227433d5db86910e7"
+    },
+    {
+      "path": "compact_prices.py",
+      "bytes": 2170,
+      "sha256": "c175faee04aef81dc4987f86c58033bc5215b8fb4385da383820b05d3095a68f"
+    },
+    {
+      "path": "dual_prices.py",
+      "bytes": 2916,
+      "sha256": "992f6dd93980781ad058c5cece4b41c4c0286332c940d239c3cd7c6e49e5b1a5"
+    },
+    {
+      "path": "explore.py",
+      "bytes": 4564,
+      "sha256": "5ee11ea7bf41ca9c478f202c3229688929da4482d2984f7a09c9fc4e2441f28a"
+    },
+    {
+      "path": "merged-parent-transport-audit.md",
+      "bytes": 4773,
+      "sha256": "c40873b232f16ce0de968b322d540808a36aa2324d31dd8a720fa5d826711d69"
+    },
+    {
+      "path": "path-interface-audit.md",
+      "bytes": 7213,
+      "sha256": "29af4bb8da73deda07a5265ae2712b00e4ea28cec7f21f1f693bb07a7f2a91ca"
+    },
+    {
+      "path": "open-pr-check.json",
+      "bytes": 470,
+      "sha256": "477ea45476b2383f065792c87e4dc3f6fe0acfc36768f0b928c6c8ef4a1d615e"
+    },
+    {
+      "path": "reuse/Proof.lean",
+      "bytes": 46954,
+      "sha256": "6bb170ae10ae46b1d8778be6ced56696007d6e773181f807c38b15d028249b37"
+    },
+    {
+      "path": "reuse/IndependentCheck.lean",
+      "bytes": 48498,
+      "sha256": "9522b85a1e432dac9e23caa1266cc376ff42c8dc6bd2f09d098c410fbaecefde"
+    },
+    {
+      "path": "reuse/CheckedProof.lean",
+      "bytes": 46898,
+      "sha256": "6e78941ec42d172a9b7f4975e2ec3772d20059ee2f484c16fd564cdd3a3ccafb"
+    },
+    {
+      "path": "reuse/CheckedHarness.lean",
+      "bytes": 48442,
+      "sha256": "cc56b1cc664cef8fd140e9de0a6a8d30fd876e2a0e90eff5461a4cb9e7d3d481"
+    },
+    {
+      "path": "reuse/CanonicalTarget.lean",
+      "bytes": 2311,
+      "sha256": "5a2ec30d9cb0b80d8659dce4753760ab1dede8e74e2d872a080a41c6bc6fe355"
+    },
+    {
+      "path": "reuse/prepare.py",
+      "bytes": 9301,
+      "sha256": "2134150b722ccd41bac20142316ea03d8c566193e87feffe573d9fc72f25a035"
+    },
+    {
+      "path": "reuse/run_check.py",
+      "bytes": 2455,
+      "sha256": "b84f45fc88e74c4d47f177718d47a02e7b2bf972f8911a03c481f0348e1a0696"
+    },
+    {
+      "path": "reuse/source-manifest.json",
+      "bytes": 2553,
+      "sha256": "058ef6cb72e16f8e5194779c7244de045731552537a328347b9a46e279b26b80"
+    },
+    {
+      "path": "reuse/final-verification.json",
+      "bytes": 1983,
+      "sha256": "0dc9a6762f29cce282c400418de0ba2812a42cdc2bc6f3eab30b611ee7543dbc"
+    },
+    {
+      "path": "reuse/independent-check-attempt1.log",
+      "bytes": 464,
+      "sha256": "b34129fbd8b202fac610e60ac9ac105113ba398483b8f2b1c2bd557d63c6ee74"
+    },
+    {
+      "path": "reuse/independent-check-attempt1-verification.json",
+      "bytes": 1488,
+      "sha256": "7982bd39fd344bfd2b8ef6970c17e842144e620b50e7916b2e84436c3d065e51"
+    },
+    {
+      "path": "reuse/official-lint-result.json",
+      "bytes": 523,
+      "sha256": "c90256bbb92a8faacde798dabd5cb9a01e48a25c3d96c2ba5b8cd15c6ecdd13a"
+    },
+    {
+      "path": "reuse/root-review.json",
+      "bytes": 590,
+      "sha256": "3510436582ef48df13537549b7cdd45968f16934922a0a42e69cbd90487b3040"
+    },
+    {
+      "path": "reuse/README.md",
+      "bytes": 3835,
+      "sha256": "84293147510f1339ffd658e63c87e7af7d82e0178aea7c20bfdae69ac3c458f8"
+    }
+  ]
+}

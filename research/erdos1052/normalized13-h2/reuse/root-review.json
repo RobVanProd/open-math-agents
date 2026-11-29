@@ -1,0 +1,12 @@
+{
+  "reviewer": "root",
+  "complete_transport_and_H2_wrapper_reviewed": true,
+  "complete_preparation_script_reviewed": true,
+  "complete_axiom_reports_reviewed": true,
+  "literal_target_blob": "c097cbc40af522611a9070e7ac8e7dc70b0226f6",
+  "official_static_linter": "PASS",
+  "canonical_import_check": "pending official CI",
+  "proof_sha256": "6bb170ae10ae46b1d8778be6ced56696007d6e773181f807c38b15d028249b37",
+  "post_check_math_changes": false,
+  "generator_portability_change": "CanonicalTarget.lean included beside prepare.py and read by that path; proof and harness bytes unchanged"
+}

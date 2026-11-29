@@ -1,0 +1,8 @@
+'OMA.RobSaturated13Transport.insert_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RobSaturated13Reuse.ChainBudget.path_bound_with_leaf_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.RobSaturated13Reuse.ChainCertificate.saturated_without_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.RobSaturated13Check.checkedSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
