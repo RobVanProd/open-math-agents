@@ -1,0 +1,15 @@
+{
+  "repository": "RobVanProd/open-math-agents",
+  "branch": "codex/erdos1052-support-and-five-audit-20261128",
+  "commit": "37d4c038000b2371ff7fc63bccac71a1e664ea0e",
+  "tree": "f82498a41eb66f9fe4b9bd3dc2e6fb37cacaf0a5",
+  "original_official_proof_branch": "codex/erdos1052-257-support-proof-20261128",
+  "original_official_proof_head": "b94cea4f72db8392057ed0deee6cd46f01a1fbce",
+  "verified_harness_blob": "73541abbe8c3a09bfc339620e637da3215d412d0",
+  "verified_replay_blob": "464fb38f35f200feefc8d14dcd82fc4d30fa692e",
+  "reference_blob": "7d22def6ed34ed10ab35577a31ec7d3981d1c52c",
+  "source_files": 22,
+  "checker_note": 261556,
+  "checker_lease_released": true
+}
+

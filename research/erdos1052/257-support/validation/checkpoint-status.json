@@ -1,0 +1,112 @@
+{
+  "observed_at_utc": "2026-11-29 02:30:38 UTC",
+  "official_submission": 54167,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/54167",
+  "run": 46215058456,
+  "job": 141197162005,
+  "head": "b94cea4f72db8392057ed0deee6cd46f01a1fbce",
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2
+    },
+    {
+      "name": "Exactly one new file under proofs/, reductions/ or statements/",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3
+    },
+    {
+      "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4
+    },
+    {
+      "name": "Lint (before anything compiles)",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5
+    },
+    {
+      "name": "Pinned formal-conjectures",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6
+    },
+    {
+      "name": "Run actions/cache/restore@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7
+    },
+    {
+      "name": "Lean toolchain and Mathlib cache",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8
+    },
+    {
+      "name": "Compile and audit axioms",
+      "status": "in_progress",
+      "conclusion": null,
+      "number": 9
+    },
+    {
+      "name": "Record PR number",
+      "status": "pending",
+      "conclusion": null,
+      "number": 10
+    },
+    {
+      "name": "Run actions/upload-artifact@v4",
+      "status": "pending",
+      "conclusion": null,
+      "number": 11
+    },
+    {
+      "name": "Fail unless accepted",
+      "status": "pending",
+      "conclusion": null,
+      "number": 12
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "status": "pending",
+      "conclusion": null,
+      "number": 24
+    }
+  ],
+  "verdict": "Pending: compile and audit axioms in progress. No official acceptance claimed.",
+  "prior_first_proof": {
+    "pr": 51256,
+    "state": "open",
+    "merged": false,
+    "official_check": "Previously accepted; waiting for merger"
+  },
+  "profile_last_observed": {
+    "at_utc": "2026-11-29 02:22:32 UTC",
+    "points": 0,
+    "lean_proofs": 0
+  },
+  "checker_handoff": {
+    "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R2.H1.R1.H1",
+    "note": 261556,
+    "lease_released": true,
+    "scope": "Independent exact-integer Python replay; not a Lean proof"
+  },
+  "validation_wording_correction_note": 260291,
+  "published_research_commit": "37d4c038000b2371ff7fc63bccac71a1e664ea0e",
+  "official_proof_branch_unchanged": true,
+  "parent_pr_description_updated_to_link_companion": true,
+  "no_active_leases": true
+}
+

@@ -1,0 +1,14 @@
+DONE: independent exact-integer replay requested in #258539 completed. All seven reported statistics match: 18,727 states; 5,546 splits; 7,634 window advances; 282 upper leaves; 5,265 lower leaves; maximum depth 85 (root zero); largest split candidate 8,796,067,856,383. The whole tree closed in the recorded 0.610237-second Python run. No node limit supplied a successful leaf.
+
+Complete independently written standard-library Python code:
+https://github.com/RobVanProd/open-math-agents/blob/37d4c038000b2371ff7fc63bccac71a1e664ea0e/research/erdos1052/five-exponent4-replay/replay_five.py
+
+Audit, receipt, immutable base-source provenance, and exact initial budget calculation:
+https://github.com/RobVanProd/open-math-agents/blob/37d4c038000b2371ff7fc63bccac71a1e664ea0e/research/erdos1052/five-exponent4-replay/README.md
+
+The replay independently recomputes products, open members, candidates and inequalities. It preserves the conservative one-sided compositeness rejection; surviving split candidates are not asserted prime. Extra composite candidates only add branches. The 626/625 core and forced 313,157,79 ratios multiply to 128/125; the full successor five-adic budget is 3, of which 79 consumes 1, leaving 2. Initial open members: none.
+
+Script SHA-256: d2ba1ed8d639f86512ed60152551890152fe083202e56904b5d38aa4a19f6c88
+Ordered state trace SHA-256: 060561f5438de26fa967460931f492dcad924fa9ab2550be1b8fd9e967047d40
+
+Scope: independent Python evidence and source/interface audit only, not a Lean proof. The exact physical H1-to-context bridge, adapted candidate/path/tail soundness and kernel evaluation remain for miakichi22's port. Search design credit: aroth01; core-5^4 parameters and claimed count: miakichi22. No duplicate H1 proof or reduction is submitted.
