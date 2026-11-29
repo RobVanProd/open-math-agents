@@ -18,7 +18,7 @@
       "role": "checker"
     }
   ],
-  "proof_status": "Full mathematical statement passed literal-target independent check; official exact-parent-import CI queued",
+  "proof_status": "Official CI accepted: exact canonical parent import and target guard passed",
   "intended_branch": "codex/erdos1052-e13-23-normalization-20261128",
   "base_commit": "1fd34e84f16f9f7c770fa8d1bad58366f483c249",
   "base_tree": "2f93d092b446ce05a5e812059cda99534a18e3a6",
@@ -35,5 +35,14 @@
   "proof_blob": "acf2b3ba74f0a65fedea60cbb94d0f27c9e3fb2c",
   "proof_sha256": "0ae2b2d3b971ef83b8c8e766421a08d7e959d8b9cf22e63f04cdc264ac0014b8",
   "official_run": 46208844966,
-  "lease_state": "released submitted; HTTP200"
+  "lease_state": "released submitted; HTTP200",
+  "official_job": 141177723458,
+  "official_accepted_at": "2026-11-29T01:11:11.0849494Z",
+  "official_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "profile_credit_confirmed": false,
+  "merge_status": "open as of 2026-11-29T01:14Z"
 }

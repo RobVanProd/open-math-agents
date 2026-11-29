@@ -68,3 +68,8 @@ official import gate. Local independent success is not official acceptance.
 The first check failed only because an extra `omega` followed a rewrite that
 had already closed a goal. Its log is preserved; the second run verifies the
 corrected complete source. No compiler process from candidate_audit remains.
+
+
+## Official CI result
+
+PR [#51256](https://github.com/lefttosolve2/open-math-agents/pull/51256), authored by RobVanProd, passed the official checker at 2026-11-29T01:11:11.0849494Z. Run 46208844966, job 141177723458, verdict artifact 15289620603. Exact canonical parent import, registered target, kernel check, and axiom audit all passed. The accepted axiom set is limited to propext, Classical.choice, and Quot.sound. See official-acceptance.json and official-job.log. This supersedes the earlier pending-exact-import limitation. The PR was still open at 01:14Z; no merged/profile-credit claim is made.

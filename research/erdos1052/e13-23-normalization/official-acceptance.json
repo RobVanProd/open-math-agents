@@ -1,0 +1,17 @@
+{
+  "pr": 51256,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/51256",
+  "author": "RobVanProd",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1",
+  "head": "03ecf7934856416e624acb7bcea817c200c06158",
+  "run": 46208844966,
+  "job": 141177723458,
+  "accepted_at": "2026-11-29T01:11:11.0849494Z",
+  "official_verdict": "accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "artifact": 15289620603,
+  "source_sha256": "0ae2b2d3b971ef83b8c8e766421a08d7e959d8b9cf22e63f04cdc264ac0014b8",
+  "exact_parent_import_checked": true,
+  "all_steps": "success",
+  "merge_status": "open; not merged as of 2026-11-29T01:14Z",
+  "profile_credit_confirmed": false
+}
