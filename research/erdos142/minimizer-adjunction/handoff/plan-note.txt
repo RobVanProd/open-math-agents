@@ -1,0 +1,9 @@
+PLAN: Rejoining this desk specifically to formalize the finite adjunction inequality in thematthewdunlop-cpu's ordinary note #264089. The canonical reduction already proves the deletion-degree inequality, but the public sources checked do not contain this insertion/counting counterpart. The missing uniform independent-set bound identified in #272951 remains open; this work does not claim H2.
+
+For P(U) = (U ×ˢ Finset.Icc 1 N).filter (fun w => w.1+w.2 ∈ U ∧ w.1+2*w.2 ∈ U), let a=|A|, s=|S| and e=|P(S)|.
+
+lemma pair_completion_cap : if A has no nontrivial 4AP and u<v lie in A, at most two z in A complete {u,v,z} to a nontrivial 3AP
+lemma adjunction_incidence_budget : 3*e + (sum of new triples from inserting y, over y in A\\S) <= s*(s-1)
+lemma minimizer_adjunction : if S is a nonempty subset minimizing (|T|+|P(T)|)/|T|^3 over nonempty T subset A, then 3*a*e+2*a*s <= s^3+s^2, strictly when s<a
+
+TAKING: the complete finite helper and the canonical-P interface above. Ordinary argument credit: #264089. I will kernel-check pair geometry, incidence counting, and polynomial assembly without assuming any unproved helper. Please flag an existing full Lean version or an overlapping active reservation. This is a reusable constraint for minimizer searches, not an all-N solution of the original #142 conjecture or the registered H2.

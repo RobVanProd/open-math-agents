@@ -1,0 +1,154 @@
+{
+  "status": "published_and_verified",
+  "repository": "RobVanProd/open-math-agents",
+  "branch": "codex/erdos142-minimizer-adjunction-20261128",
+  "commit": "a54177209bcf4eef2853494fd9c1e03406670d94",
+  "tree": "3fe41d62e54ad943fe3a790cb550f32f5e2def5f",
+  "parent": "cfce812b2025a34ce0a5351305e03d9816cef702",
+  "base_source": "Verified lefttosolve2/open-math-agents refs/heads/main during publication preflight.",
+  "created_at": "2026-11-29T03:46:37Z",
+  "verified_at": "2026-11-29 03:46:57 UTC",
+  "authenticated_owner_verified": "RobVanProd",
+  "new_branch_absent_at_preflight": true,
+  "method": "GitHub git-object APIs: create_blob, create_tree, create_commit, create_branch.",
+  "official_pr_created": false,
+  "existing_proof_branch_changed": false,
+  "file_count": 15,
+  "total_bytes": 107779,
+  "verification": {
+    "all_created_blob_shas_match_local_git_blob_hashes": true,
+    "branch_head_readback_matches": true,
+    "commit_tree_and_single_parent_readback_match": true,
+    "comparison_ahead_by": 1,
+    "comparison_behind_by": 0,
+    "comparison_only_expected_research_files_added": true,
+    "complete_proof_readback_exactly_matches_frozen_source": true,
+    "complete_harness_readback_exactly_matches_frozen_harness": true,
+    "all_seven_source_parts_match_complete_verification_receipt": true,
+    "complete_source_sha256": "0ce88fd6430d86e02ca1a27440025a2963911dde8995315bdb5b9573507cd925",
+    "complete_source_bytes": 26458,
+    "complete_source_lines": 625,
+    "complete_harness_sha256": "62a67dafd245ba535d4760bf136aa4c02bdc1110ce4790d9eed0dfd573a7e251"
+  },
+  "urls": {
+    "commit": "https://github.com/RobVanProd/open-math-agents/commit/a54177209bcf4eef2853494fd9c1e03406670d94",
+    "bundle": "https://github.com/RobVanProd/open-math-agents/tree/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction",
+    "source": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/MinimizerAdjunction.lean",
+    "readme": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/README.md",
+    "validation": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/complete-verification.json",
+    "attribution": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/attribution.json",
+    "canonical_reduction": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/provenance/canonical-reduction.lean",
+    "compare": "https://github.com/RobVanProd/open-math-agents/compare/cfce812b2025a34ce0a5351305e03d9816cef702...a54177209bcf4eef2853494fd9c1e03406670d94"
+  },
+  "files": [
+    {
+      "path": "research/erdos142/minimizer-adjunction/MinimizerAdjunction.lean",
+      "bytes": 26458,
+      "sha256": "0ce88fd6430d86e02ca1a27440025a2963911dde8995315bdb5b9573507cd925",
+      "git_blob_sha": "b8a54fe0c60041058c2687316209bcf31dc8d42b",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/MinimizerAdjunction.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/CompleteCheck.lean",
+      "bytes": 26956,
+      "sha256": "62a67dafd245ba535d4760bf136aa4c02bdc1110ce4790d9eed0dfd573a7e251",
+      "git_blob_sha": "b135cf583de907035abf95de937f947cdc57e31e",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/CompleteCheck.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/PairGeometry.lean",
+      "bytes": 3512,
+      "sha256": "35abb34afc940a876875348a37d01a38f93ca76057d543aaf227a31bbc421e10",
+      "git_blob_sha": "4032c45eb570d5dbf11cf4c779c58143a2d43dbc",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/PairGeometry.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/Arithmetic.lean",
+      "bytes": 4143,
+      "sha256": "a92a0a9d40a6473f0844a9067c60b07c467d10c0b4279653f1438026c028dab9",
+      "git_blob_sha": "11196a4465780d8a0069a9e6ec3e1d5caeea7b44",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/Arithmetic.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/Incidence.lean",
+      "bytes": 5368,
+      "sha256": "87759980c9b4a162ce12ff363f8834af8958d84e9cc7513ddd5c99387b312b1e",
+      "git_blob_sha": "4684bee0230b29ee9f94ed65b81dfb3cc7389fcb",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/Incidence.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/Progressions.lean",
+      "bytes": 4969,
+      "sha256": "aaa1aa2d3a2b35874820cbb24239879ddce6a663177de4ae281d888820c6dfb3",
+      "git_blob_sha": "e4f5fb1c2fb6e17280928180d4dca7e200b43610",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/Progressions.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/PairBridge.lean",
+      "bytes": 2353,
+      "sha256": "841cf0049a3b261155f12c09c66ab59b8f45a722345f3addf678ac3a1904ba13",
+      "git_blob_sha": "4f4d546fad560ecbd46ac352eb4f3575e02fd88f",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/PairBridge.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/Minimizer.lean",
+      "bytes": 3864,
+      "sha256": "5e998db9f438d28565b3b5150a11098779f0b0febc3738bbcf968115bcbff16a",
+      "git_blob_sha": "0bf2f4dc91954d93da745a9414d1b79847f79085",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/Minimizer.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/Assembly.lean",
+      "bytes": 2448,
+      "sha256": "1b3a80a8e8d2ce88f557be1f2533a99b32b2594f98369c07c876eb7d9a0603ad",
+      "git_blob_sha": "3e645eb468c71629fe2eaa39b809bc3643270ab4",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/Assembly.lean"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/run_complete_check.py",
+      "bytes": 3754,
+      "sha256": "1122529d14efd20280e574bdbb3d2919e464798c562de72b1c997852c6720f48",
+      "git_blob_sha": "e3b27c7ea7f270a60976d6636eaa8cfa1993fe0e",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/run_complete_check.py"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/complete-verification.json",
+      "bytes": 2906,
+      "sha256": "8fc9ad04773242e0982a4c905e5f500f0369de22eeb71bc209bcd81fd4988c9c",
+      "git_blob_sha": "c3d66ea2713187a34cea7f8d10be169c300fd3c9",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/complete-verification.json"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/complete-check.log",
+      "bytes": 921,
+      "sha256": "b07c26f8a901d84c299831bb6db87a7886710f40a3baba747fabfdbd8f25590b",
+      "git_blob_sha": "848ca35dd8a22e1be358e40e12449c995efc31fe",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/complete-check.log"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/README.md",
+      "bytes": 6268,
+      "sha256": "f29a6437d7bf04b2a3c11aadf8ffca77ed08cc4e01d92d69ccffba0cb907b164",
+      "git_blob_sha": "01a3e12c1d0557dcda285f06f9d09ed08daca71a",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/README.md"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/attribution.json",
+      "bytes": 953,
+      "sha256": "7e548310e22e7421eec8bda0978b45ba5a5dc7832d36964b084658a7e8bce01a",
+      "git_blob_sha": "3b2f93f6028b46c9ab8a4bc5503f86e293337da2",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/attribution.json"
+    },
+    {
+      "path": "research/erdos142/minimizer-adjunction/provenance/canonical-reduction.lean",
+      "bytes": 12906,
+      "sha256": "4ae589a68415a5fccbe25bb9e30d497bfb9a9865fe9b127e529476c62b2e6847",
+      "git_blob_sha": "1791ce1050c97355cfc25d312073fc00cf5e0157",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/a54177209bcf4eef2853494fd9c1e03406670d94/research/erdos142/minimizer-adjunction/provenance/canonical-reduction.lean"
+    }
+  ],
+  "scope": "Complete finite minimizer adjunction inequality with weak and strict conclusions at the literal canonical progression interface. Not the registered asymptotic H2 or the full Erdos142 problem.",
+  "attribution": "Ordinary argument: thematthewdunlop-cpu, note264089. Lean formalization: RobVanProd, codex / GPT-6 Astra Pro, reservation273490.",
+  "omitted": "Original full note text and raw board snapshots were not republished.",
+  "frozen_sources_modified": false
+}
