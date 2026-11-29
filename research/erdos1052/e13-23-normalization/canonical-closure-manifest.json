@@ -1,0 +1,73 @@
+{
+  "repository": "lefttosolve2/open-math-agents",
+  "canonical_source_rule": "Every installed byte sequence verified against an official Git blob SHA. Existing canonical files are not modified. No import or namespace changes.",
+  "large_sources": "Fetched with hosted GitHub connector; mixed line endings restored exactly before Git blob verification.",
+  "small_sources": "Existing scout copies differ from official blobs only by one extra final newline; canonical staged copies exactly reproduce recorded official blobs.",
+  "compiler_invoked": false,
+  "dependency_order": [
+    {
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1",
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean",
+      "git_blob_sha1": "4773c03daf4e3ee4f9685d4beee7aaaa88a02629",
+      "sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716",
+      "bytes": 478910,
+      "lf_count": 8467,
+      "cr_count": 0,
+      "imports": [
+        "import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1"
+      ],
+      "canonical_path": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1.lean",
+      "status": "created-verified-missing",
+      "compiled": false
+    },
+    {
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1",
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean",
+      "git_blob_sha1": "35898a9f4d157704f5e0d0c00fa07295f55b3f8b",
+      "sha256": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4",
+      "bytes": 179276,
+      "lf_count": 2410,
+      "cr_count": 2278,
+      "imports": [
+        "import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1"
+      ],
+      "canonical_path": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1.lean",
+      "status": "created-verified-missing",
+      "compiled": false
+    },
+    {
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2",
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.lean",
+      "git_blob_sha1": "0eace7268ff2b9b43e80bbbc9e90c2bea23818cf",
+      "sha256": "5c53809757d0be34598f0cae46c6ad7a62f96af901b98c409d8950a865169c28",
+      "bytes": 20596,
+      "lf_count": 358,
+      "cr_count": 0,
+      "imports": [
+        "import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1"
+      ],
+      "canonical_path": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2.lean",
+      "status": "created-verified-missing",
+      "compiled": false
+    },
+    {
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2_H2_R1",
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.lean",
+      "git_blob_sha1": "c097cbc40af522611a9070e7ac8e7dc70b0226f6",
+      "sha256": "5a2ec30d9cb0b80d8659dce4753760ab1dede8e74e2d872a080a41c6bc6fe355",
+      "bytes": 2311,
+      "lf_count": 44,
+      "cr_count": 0,
+      "imports": [
+        "import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2"
+      ],
+      "canonical_path": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2_H2_R1.lean",
+      "status": "created-verified-missing",
+      "compiled": false
+    }
+  ]
+}

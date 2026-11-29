@@ -1,0 +1,2 @@
+'OMA.RobThirteenTwentyThree.normalized_thirteen_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Candidate13Check.checkedSolution' depends on axioms: [propext, Classical.choice, Quot.sound]

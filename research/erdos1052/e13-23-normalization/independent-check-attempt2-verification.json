@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "source": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/IndependentCheck.lean",
+  "source_sha256": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e",
+  "source_sha256_after": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round9/scout-candidate13/IndependentCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "exit_code": 0,
+  "elapsed_seconds": 79.308,
+  "wall_cap_seconds": 360,
+  "memory_cap_mib": 7168,
+  "lean_num_threads": 1,
+  "warnings_as_errors": true,
+  "timed_out": false,
+  "max_rss_kib": 5393468,
+  "expected_axiom_reports": 2,
+  "axiom_reports_count": 2,
+  "axiom_reports": [
+    "'OMA.RobThirteenTwentyThree.normalized_thirteen_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Candidate13Check.checkedSolution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "log": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/independent-check-attempt2.log"
+}

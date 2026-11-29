@@ -1,0 +1,20 @@
+{
+  "status": "prepared-not-compiled",
+  "source_proof": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/Proof.lean",
+  "source_proof_sha256": "0ae2b2d3b971ef83b8c8e766421a08d7e959d8b9cf22e63f04cdc264ac0014b8",
+  "harness": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/IndependentCheck.lean",
+  "harness_sha256": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e",
+  "exact_h1_body_sha256": "b2b0b02cd183379bbfcb300ab1a7876b312dacd5695731128fb6ef2a76547702",
+  "official_target_git_blob_sha": "c097cbc40af522611a9070e7ac8e7dc70b0226f6",
+  "import": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1",
+  "transformations": [
+    "Replace the later reduction import with actual canonical ancestor3",
+    "Copy literal target H1 into fresh OMA.Candidate13Check namespace",
+    "Remap only the two target type references to that fresh namespace",
+    "Rename the check endpoint and append two axiom reports",
+    "Convert secondary module-doc markers to ordinary comments"
+  ],
+  "proof_bodies_unchanged": true,
+  "canonical_namespaces_stubbed_or_aliased": false,
+  "compiler_invoked": false
+}

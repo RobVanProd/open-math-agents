@@ -1,0 +1,71 @@
+{
+  "status": "Official proof PR51256 submitted; local mathematical check passed; exact official import CI queued",
+  "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/51256",
+  "files": [
+    {
+      "file": "Proof.lean",
+      "bytes": 7282,
+      "sha256": "0ae2b2d3b971ef83b8c8e766421a08d7e959d8b9cf22e63f04cdc264ac0014b8"
+    },
+    {
+      "file": "IndependentCheck.lean",
+      "bytes": 8137,
+      "sha256": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e"
+    },
+    {
+      "file": "HANDOFF.md",
+      "bytes": 3674,
+      "sha256": "82ca612455201b38e87dedfa0d1de279ec1acc98c700ae1ddffcacde0db5e478"
+    },
+    {
+      "file": "final-verification.json",
+      "bytes": 2346,
+      "sha256": "afb64ad6a3256ad97085166d4de634fdd7a6412fe03569c06c22ba96c356b003"
+    },
+    {
+      "file": "independent-check-attempt2.log",
+      "bytes": 219,
+      "sha256": "df4e7dd8c074179a0dc97d0e623e22dcc4f27ea20f98f21113e32313a22b263f"
+    },
+    {
+      "file": "independent-check-attempt2-verification.json",
+      "bytes": 1259,
+      "sha256": "53de1ea1f862ab7d3c764aaea2667291502dee4e38b428094219768467199a4d"
+    },
+    {
+      "file": "independent-check-preparation.json",
+      "bytes": 1132,
+      "sha256": "2eaaf3e5c1da7bef76a991ca799388e3198a4949659bf4f8f632810616edd9ff"
+    },
+    {
+      "file": "prepare_independent_check.py",
+      "bytes": 3077,
+      "sha256": "39f68da294197a666a3ce01a42029f6b0cfce7d65da398fa37a1cfc69cedc3e1"
+    },
+    {
+      "file": "run_independent_check.py",
+      "bytes": 2434,
+      "sha256": "c9737bf3be1d7cfdd7b1a13a6044cd62350cdec9271bd173885f101776748cbb"
+    },
+    {
+      "file": "canonical-closure-manifest.json",
+      "bytes": 4129,
+      "sha256": "6e3689e54cb641bf529fd76dabe1a6112bae17f2101ac1d8fb6a92206a9dc5e2"
+    },
+    {
+      "file": "official-lint-result.json",
+      "bytes": 523,
+      "sha256": "917cad898ed4c1d58ed6fee635b7ee96119d7278775a0c55215dd05d56004b11"
+    },
+    {
+      "file": "root-progress.json",
+      "bytes": 1430,
+      "sha256": "653beaed75cd486d4be4537d8ae7a563feb8a7f0bddbd9c383764c39563594c3"
+    },
+    {
+      "file": "canonical-sources/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.lean",
+      "bytes": 2311,
+      "sha256": "5a2ec30d9cb0b80d8659dce4753760ab1dede8e74e2d872a080a41c6bc6fe355"
+    }
+  ]
+}

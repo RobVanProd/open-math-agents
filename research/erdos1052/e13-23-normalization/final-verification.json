@@ -1,0 +1,51 @@
+{
+  "status": "complete literal-target independent kernel check passed; official target import gate pending",
+  "proof": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/Proof.lean",
+  "proof_sha256": "0ae2b2d3b971ef83b8c8e766421a08d7e959d8b9cf22e63f04cdc264ac0014b8",
+  "proof_lines": 140,
+  "canonical_target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H2_R2_H2_R1.H1",
+  "canonical_target_git_blob_sha1": "c097cbc40af522611a9070e7ac8e7dc70b0226f6",
+  "exact_h1_body_sha256": "b2b0b02cd183379bbfcb300ab1a7876b312dacd5695731128fb6ef2a76547702",
+  "harness_sha256": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e",
+  "proof_bodies_unchanged": true,
+  "canonical_namespaces_stubbed_or_aliased": false,
+  "canonical_target_import_checked_locally": false,
+  "check": {
+    "status": "passed",
+    "source": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/IndependentCheck.lean",
+    "source_sha256": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e",
+    "source_sha256_after": "e30b4cce06906904fa1ad59008aa933131e50b75f2090e042523476ca3857a9e",
+    "command": [
+      "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+      "env",
+      "lean",
+      "--threads=1",
+      "--memory=7168",
+      "-DwarningAsError=true",
+      "/workspace/scratch/309835e6ff83/round9/scout-candidate13/IndependentCheck.lean"
+    ],
+    "cwd": "/workspace/scratch/309835e6ff83/event142_formal_env",
+    "exit_code": 0,
+    "elapsed_seconds": 79.308,
+    "wall_cap_seconds": 360,
+    "memory_cap_mib": 7168,
+    "lean_num_threads": 1,
+    "warnings_as_errors": true,
+    "timed_out": false,
+    "max_rss_kib": 5393468,
+    "expected_axiom_reports": 2,
+    "axiom_reports_count": 2,
+    "axiom_reports": [
+      "'OMA.RobThirteenTwentyThree.normalized_thirteen_twenty_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'OMA.Candidate13Check.checkedSolution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "diagnostics": [],
+    "log": "/workspace/scratch/309835e6ff83/round9/scout-candidate13/independent-check-attempt2.log"
+  },
+  "attribution": {
+    "forced_subset_and_residual_construction": "npnelson",
+    "ancestor_commit": "b15582b0141a0c20b950cf0f7a624f7135a66b43",
+    "reduction_author": "sauronsoul-bit",
+    "reduction_pr": 46368
+  }
+}
