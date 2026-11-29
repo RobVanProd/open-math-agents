@@ -1,0 +1,697 @@
+{
+  "prepared_utc": "2026-11-29T04:59:31.394001+00:00",
+  "base_commit": "1a2d5284372a9d515b21dc01e8154d30e7e0991a",
+  "base_tree": "30bf2a5f94d6a5a143663677ea504f5816afa40f",
+  "prefix": "research/erdos1052/eleven-donor-support",
+  "overlay_only": true,
+  "preserve_untouched_base_files": true,
+  "source_sha256": "ae78b3f993b113922527e3b9c49bd0d014fd59a51041a8170dc3cb163dedd24d",
+  "full_lean_check_passed": true,
+  "files": [
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/Assemble.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/Assemble.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/Assemble.lean",
+      "bytes": 13840,
+      "sha256": "37966e72684f4bcb08f0adbe77237f577eca6dac59623d9c3fe2b812fcf0a8f2",
+      "git_blob_sha1": "3ceb6b39fa6b3c2a9bb517e5c9188278dff86d6c",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/Common.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/Common.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/Common.lean",
+      "bytes": 70557,
+      "sha256": "ad875e100cb1abd7204c280685045cb1e169eb5e697641712fdca890d992870d",
+      "git_blob_sha1": "bbfd32900e80d0b76519c74e22be880389141fc6",
+      "unchanged_from_base": true
+    },
+    {
+      "source_local_path": null,
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/README.md",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/README.md",
+      "bytes": 4873,
+      "sha256": "d89c062b59f36df07da397a34e974ed209bda9eb5c5ef33e03e97dd7469f73f8",
+      "git_blob_sha1": "56302d25f436ce44d0ed595fe10db485e58a7120",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/assemble-verification.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/assemble-verification.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/assemble-verification.json",
+      "bytes": 1380,
+      "sha256": "75627bba74058241176320a45946974b7fa852fb2daef854a516b6213dc5d373",
+      "git_blob_sha1": "dfde94395f0260d3935e811b29825b1a489c4fc8",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/build_submission.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/build_submission.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/build_submission.py",
+      "bytes": 5790,
+      "sha256": "e53c564530e1936ce9fd38a7f7cf13640e915cecaacfbde499f6a43ae51e9484",
+      "git_blob_sha1": "30a42d23f55c78b0408517e313c61a5cf6129dba",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/compile-queue.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/compile-queue.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/compile-queue.json",
+      "bytes": 2433,
+      "sha256": "805cf74a35c7bf8e72c4fd4630cb8acbb1439fbae85520a25dc9324713ae145f",
+      "git_blob_sha1": "b532132b6f77b6dbc6d24f246d24a820f8f91ac3",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/compile-sequential-8192-results.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/compile-sequential-8192-results.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/compile-sequential-8192-results.json",
+      "bytes": 27995,
+      "sha256": "54514710567bf5f3fe9164c548cf5c60ebc88a6b37f7d1e71a3648c3c27dfbe8",
+      "git_blob_sha1": "15e7dc089d4e27434ee784a2de63605e4da5a7fe",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/compile-summary.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/compile-summary.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/compile-summary.json",
+      "bytes": 2353,
+      "sha256": "91770683df6843c266a502b390f257d349e5ade4cb2e371d3bf209634fa8914d",
+      "git_blob_sha1": "b0c492926abf5c62a8a5353fab800fc2a2fa84ea",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/compile_canonical_sequential_8192.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/compile_canonical_sequential_8192.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/compile_canonical_sequential_8192.py",
+      "bytes": 2700,
+      "sha256": "e327e9a2c13f8a31585428b102a64ce779c3e9a654bf05c84fd8167c106869e7",
+      "git_blob_sha1": "72efad786af41f9402590e6877a936c8cea59655",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/source-manifest.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/source-manifest.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/source-manifest.json",
+      "bytes": 11581,
+      "sha256": "e031ccc50eefc1153f4019f475886c71efea352caf663ffec2ad32d6060c0fd1",
+      "git_blob_sha1": "0c9ab70e85907908e2e1b528e811aa04aa589b21",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/tools/check.sh",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/tools/check.sh",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/tools/check.sh",
+      "bytes": 6968,
+      "sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+      "git_blob_sha1": "321fb7631c85086e832f78b9c58a6f35fd3ed45a",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/canonical/tools/lint.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/canonical/tools/lint.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/canonical/tools/lint.py",
+      "bytes": 27639,
+      "sha256": "818fce7a9851c3a7c84dc4ddc5cbfc42216c0735459bdcf3a13be680cc6fdceb",
+      "git_blob_sha1": "0cab250eac14dcf8a55e3d019249673d8b0a91f7",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor29_missing_11.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor29_missing_11.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor29_missing_11.lean",
+      "bytes": 18902,
+      "sha256": "6172712cdbc75ecccfff59b8b981681f5af8915471020ccd6db2a8b7e186a8db",
+      "git_blob_sha1": "94f0c55a445d39b84b4cd897090fb1a57126cf03",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor29_missing_23.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor29_missing_23.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor29_missing_23.lean",
+      "bytes": 22858,
+      "sha256": "218b661cbdf9a63abc8e0e55929c0b0db18680601663187e4f2b86879076f103",
+      "git_blob_sha1": "9c6dabf9083722d6e1a79a8ee91611599b5d48c1",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor29_missing_31.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor29_missing_31.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor29_missing_31.lean",
+      "bytes": 21867,
+      "sha256": "991cf00d668be2ff81cad2abd87132d9dd3241c3e48369178fe4a9310498e641",
+      "git_blob_sha1": "7e443e26319197cc132aa9d6ade7346577cc953c",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor29_missing_43.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor29_missing_43.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor29_missing_43.lean",
+      "bytes": 21250,
+      "sha256": "19aaa253b89c10a6936527cdf79d2ceeb8348f30221fc316b0b9f55cc2dd1556",
+      "git_blob_sha1": "944317edda6d7fe39add4011f5d3f6b6d63763fb",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor29_missing_47.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor29_missing_47.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor29_missing_47.lean",
+      "bytes": 39623,
+      "sha256": "7ff9b36226301978b7ab14c7a345c2759d89c9d5b0356e93fe56477c38fa8606",
+      "git_blob_sha1": "30b3a4c1c58c3d1adb829c7a23133d98e262f1a3",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor29_missing_61.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor29_missing_61.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor29_missing_61.lean",
+      "bytes": 23708,
+      "sha256": "6d21b945cf1631c8c2b370456237bc663b6fcf84aaeff025415a71f15cf14f6a",
+      "git_blob_sha1": "f4762ce7231fda4f3076304adf290b8aeb7b0c54",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor_109.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor_109.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor_109.lean",
+      "bytes": 25106,
+      "sha256": "00311ee9fb9737854444c82431d4eb105040b09d2449a33cfa6ad0458bf20759",
+      "git_blob_sha1": "78286088fd22abe530ee2ed72548c947787cc9ee",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor_59.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor_59.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor_59.lean",
+      "bytes": 24960,
+      "sha256": "6770dfa430526ae5125d0a31244bf6da84024489dfe4cdf30f51ad742f60036c",
+      "git_blob_sha1": "88ee91a60aae16988a9326c31c7a210f6268e24e",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor_79.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor_79.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor_79.lean",
+      "bytes": 54440,
+      "sha256": "683f1ff7448c8739e728a7078b8e6119f4425d5398b408da5c474155ccaf1ca1",
+      "git_blob_sha1": "ea208b407920d3c33b54cb47f156422f51d21dc8",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor_89.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor_89.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor_89.lean",
+      "bytes": 23438,
+      "sha256": "ad5acc0912543b8649393ed77ac8d85eaeb593bcfacf623edb636b2c6a0583e9",
+      "git_blob_sha1": "636340b155b5b67c20696e9acd3b7f2244c1bac3",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_donor_ge127.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_donor_ge127.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_donor_ge127.lean",
+      "bytes": 23245,
+      "sha256": "eed41dcecaf0c1f14beae8e44cea007dec08a1c1a8818d483a8e2f72fafdcf32",
+      "git_blob_sha1": "b82e4d9f130382ff3acc9ac6a9054794d4853286",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_no5.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_no5.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_no5.lean",
+      "bytes": 21676,
+      "sha256": "95abde4f422da6120a868f01156d1b092675ab9f5e89c0f823a5225f4393d5f3",
+      "git_blob_sha1": "fcf7449be83ef9b094d0666fd77804b2434b91b4",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_no_donor.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_no_donor.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_no_donor.lean",
+      "bytes": 21866,
+      "sha256": "61bd067546da289861fefb36d18b36563db12fc0f26bd9771ab84799c6b2b2aa",
+      "git_blob_sha1": "d644084a15c8c7570ad78c5268c0aa0a48b662e3",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_seeded_missing_127.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_seeded_missing_127.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_seeded_missing_127.lean",
+      "bytes": 21724,
+      "sha256": "8826cfbc31f7dba307101b67b35b993e09a0efcfd4e7af968189a93c5a64a484",
+      "git_blob_sha1": "6ab73dfb2afc16d7fcb8fe880cf75920deba1fbd",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_seeded_missing_283.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_seeded_missing_283.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_seeded_missing_283.lean",
+      "bytes": 32281,
+      "sha256": "005b11bfefaa654aeb91ecfa5c3986a6c95e58300e94d963c97a547e1d8e4db6",
+      "git_blob_sha1": "88a7ac91edbe4e67484a33522b44cb5846e32f26",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_seeded_missing_367.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_seeded_missing_367.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_seeded_missing_367.lean",
+      "bytes": 34973,
+      "sha256": "e6d1bc730f27f8f6173873be3cc1230be6cfa80f6a03a6968a026a1604810d1a",
+      "git_blob_sha1": "8570029651584fc7c4d1b719fe734bd3039ee0e5",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/Case_seeded_missing_71.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/Case_seeded_missing_71.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/Case_seeded_missing_71.lean",
+      "bytes": 51118,
+      "sha256": "ceea37b440136d00b5a3e0956457940cd4a6168674ddba55fbdb0b8b4ae33c83",
+      "git_blob_sha1": "82ea0651e28c4c530f37c709766a0d251b8a2c37",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/LinearWitness.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/LinearWitness.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/LinearWitness.lean",
+      "bytes": 1930,
+      "sha256": "7532279884bd21f1d46750220542a74f0e3af5d606a476b293e83494a87eea69",
+      "git_blob_sha1": "964e6617424730060c0ee3161c32af52ea049fd9",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/generate_cases.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/generate_cases.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/generate_cases.py",
+      "bytes": 8598,
+      "sha256": "9cae18d27aa38b0fe983ae6f3ddeaa48985d4bc687eb87a0fa9d4798bc9934e3",
+      "git_blob_sha1": "d291874ace124c5286bf285a2b154fff0b34d148",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/cases/linear-freeze-manifest.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/cases/linear-freeze-manifest.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/cases/linear-freeze-manifest.json",
+      "bytes": 3683,
+      "sha256": "835ad71727dbc09a75030f827d3fe1afc6c62df06848e3e4a31abfde026148a6",
+      "git_blob_sha1": "cde6ef5eb2af36a76ff33ad9c44098d81befac59",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/check_case_finishes.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/check_case_finishes.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/check_case_finishes.py",
+      "bytes": 6728,
+      "sha256": "da99ed1fb9d7ef40f24d03f3698f6493a19734105426e4f7dced7796d7a39cf1",
+      "git_blob_sha1": "759b894311ec616c9d28459d5d1a61026fa198d3",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/check_submission.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/check_submission.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/check_submission.py",
+      "bytes": 2191,
+      "sha256": "2f5d28ee533f9223ebc3dfeece29112fda5be4c03bbcdec7d6daf72bc9fc3bf2",
+      "git_blob_sha1": "730e485494ccf2968b1854ffb204ada76c88ab39",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/common-manifest.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/common-manifest.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/common-manifest.json",
+      "bytes": 1851,
+      "sha256": "567b55dbe724e59eb2454aae0af64b051c931766d3be5ec3598903d2859c3397",
+      "git_blob_sha1": "1842bc771a5b77fc3ab5e61c92578e592b346393",
+      "unchanged_from_base": true
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/REPORT.md",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/REPORT.md",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/REPORT.md",
+      "bytes": 6239,
+      "sha256": "bc0959099ccaab91a7f5239370d56ad6582978a9c309a3ac1b843c3ee4a918ca",
+      "git_blob_sha1": "1a61a52140135c4a35087517cd73e9b37a0f3d52",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/audit_counterexample.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/audit_counterexample.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/audit_counterexample.py",
+      "bytes": 4950,
+      "sha256": "3b5207179662e15acb69bb32bab15cf0f24c8445e09af4393caa3ea2e8f64a2b",
+      "git_blob_sha1": "ccff75ef359d29fd25e062131ee70be3fd466dde",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/counterexample.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/counterexample.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/counterexample.json",
+      "bytes": 1416,
+      "sha256": "3202dc6fe9349fdef7d1c419ccde54eccf9d3b9f58bb1d0f0f5c1bcad09e77ad",
+      "git_blob_sha1": "660ea45133c405cd329f8a758676901e1dde997d",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/forcing_probes.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/forcing_probes.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/forcing_probes.json",
+      "bytes": 12409,
+      "sha256": "d40d056a64c8fc051c80e93bbfa7c66001f3c27f02597762a0c0fee10e2c19cc",
+      "git_blob_sha1": "a327a530e3b5a160de6c614132fa7239b277bb12",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/fullcore_initial.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/fullcore_initial.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/fullcore_initial.json",
+      "bytes": 6689,
+      "sha256": "08f2065674c4c486e1b77fdaded2d370b582ef1c1c30e864f7979301ff457dbe",
+      "git_blob_sha1": "366de81459a4496a2a64fee0228f866070b1e3d0",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/verification-receipt.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/verification-receipt.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/verification-receipt.json",
+      "bytes": 3009,
+      "sha256": "694d1c1ce8142d60253e9094320b2dc82e1a8e28ccc81dfea28cabae26be7e04",
+      "git_blob_sha1": "ae482c961965affb924cad8f6bc8b45bfa89a4a4",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/extension/verify_counterexample.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/extension/verify_counterexample.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/extension/verify_counterexample.py",
+      "bytes": 2133,
+      "sha256": "ed04c905bd58abb3cd5e6336742a6d9ac02cbed95a684983e708caaf92d866ed",
+      "git_blob_sha1": "8c0474031920c2d829c54fa4d088378102d9efae",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor29_missing_11.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor29_missing_11.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor29_missing_11.lean",
+      "bytes": 4388,
+      "sha256": "a58eadb52e0053d21a2576baa38ae374365c8b026b2a07dafacaf94deab01202",
+      "git_blob_sha1": "0e428a5b89a85ca2301fdcbd07273883d61595a4",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor29_missing_23.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor29_missing_23.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor29_missing_23.lean",
+      "bytes": 4388,
+      "sha256": "a4eb7ccc93df6a0b1932de3aff101d66374ae0362eecc7a7b9093d5adef89aa0",
+      "git_blob_sha1": "22a70fa22ef479ee2ba0ece22d009c82d5ce94a1",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor29_missing_31.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor29_missing_31.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor29_missing_31.lean",
+      "bytes": 4445,
+      "sha256": "a86b623df299876bb75586c5a0fae9ce6fe692d9347d6325ab8749371afc2c72",
+      "git_blob_sha1": "71dcb69508ec9147a2e1e7489c672e1d5ea3449b",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor29_missing_43.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor29_missing_43.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor29_missing_43.lean",
+      "bytes": 4445,
+      "sha256": "550846481730b4936f9f680e86808b4dac0ff0db67688c306ac989604750d1ad",
+      "git_blob_sha1": "f3343767086770db5d7a2b731d7f9279e375c937",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor29_missing_47.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor29_missing_47.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor29_missing_47.lean",
+      "bytes": 4388,
+      "sha256": "d2e6065d057ab0cdfdcda3e0e56f9dfc7ce341f5858ce21a2642d1378adea558",
+      "git_blob_sha1": "65a0f4128057e401b0224628dd0e9460a3af4164",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor29_missing_61.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor29_missing_61.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor29_missing_61.lean",
+      "bytes": 4445,
+      "sha256": "19e6a49e5894ed29e39563458b72684a0eb12c19b2d058b767839d4c34cac26e",
+      "git_blob_sha1": "c446298b0c5ec7ce39e040ce3d95a769e17f5822",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor_109.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor_109.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor_109.lean",
+      "bytes": 4462,
+      "sha256": "4d4d9f57e4ba64ac01871f706fedfdc2fdea332e34a4f7be689c026665d9713a",
+      "git_blob_sha1": "e41c21de712a78b9f321fd3bc0afbe9a2ee1072a",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor_59.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor_59.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor_59.lean",
+      "bytes": 4405,
+      "sha256": "2d889f165e3738dfe315204a50bfaea20eea6b684ee89bbf3733a9960b2808fa",
+      "git_blob_sha1": "0892e49de27231612ab3ca8702b5985ce3c2c6b6",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor_79.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor_79.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor_79.lean",
+      "bytes": 4405,
+      "sha256": "952d5b331d9fece31257f17bc9b15bfa8ab719075b154d9bf5245f31a4ac726e",
+      "git_blob_sha1": "d09375e52faa9d58e1afd87141ad8ba334b8a83c",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor_89.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor_89.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor_89.lean",
+      "bytes": 4405,
+      "sha256": "8cd88527335ac283c8182ebf2b34f0bde1499ebd3ebc36f1631a4a686d424dfc",
+      "git_blob_sha1": "8bbf5fd011899b9db7334a8ed493c1ce733b1c2f",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_donor_ge127.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_donor_ge127.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_donor_ge127.lean",
+      "bytes": 4417,
+      "sha256": "7e3db11d74d8f003ca07cc4c3c386db6e054cb0a2848167291f912b813cfb68d",
+      "git_blob_sha1": "01dc6a4b880ef169e88c0f0e962e3cd0e805abee",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_no5.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_no5.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_no5.lean",
+      "bytes": 4256,
+      "sha256": "4ae5d62c6a3e06f42701b970dd0cac666ca71b77e7e83429d9901c74d817e0c7",
+      "git_blob_sha1": "1602d938d55a2d16ceb102ebe49ce7fa17225d43",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_no_donor.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_no_donor.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_no_donor.lean",
+      "bytes": 4405,
+      "sha256": "3d2a319ae4db5021dfd88f37172fc5e712c8ab86eae76143c7eb3669592258ab",
+      "git_blob_sha1": "a911435dd160a5c0a435d3977cd9a9cb4815e01b",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_seeded_missing_127.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_seeded_missing_127.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_seeded_missing_127.lean",
+      "bytes": 4484,
+      "sha256": "6fb7ff2cc51b7fd6fc73c97a59692435c58eeed98b9319c40064dbde89964a36",
+      "git_blob_sha1": "0d4ec352c4fadc272051e2ae3afa585e6c66ac08",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_seeded_missing_283.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_seeded_missing_283.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_seeded_missing_283.lean",
+      "bytes": 4484,
+      "sha256": "3600d9a0fc19d6aec0b43481012353388827b675efd4c268722e2b5f487e1379",
+      "git_blob_sha1": "8cc44acb6b97a37ac7871dc0d8c078df16e28c92",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_seeded_missing_367.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_seeded_missing_367.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_seeded_missing_367.lean",
+      "bytes": 4484,
+      "sha256": "4fdf7e04c6e1a15d11ae21b9d961d4e17e398ef4ca64c6a3c797fd33d0e653de",
+      "git_blob_sha1": "b70998623c077ec6aec47c73afaa50792fad68b2",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/Case_seeded_missing_71.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/Case_seeded_missing_71.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/Case_seeded_missing_71.lean",
+      "bytes": 4543,
+      "sha256": "9cb738b3e448231c4c6e2201957589eacbf401ea51efcc9072c68d02d9e0c86f",
+      "git_blob_sha1": "fc93ae8c99dd6163f0a850f74ac58ac40b609cfb",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": null,
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/FINAL-STATUS.md",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/FINAL-STATUS.md",
+      "bytes": 638,
+      "sha256": "455651710a7c1a4c8b715523eeddd73339a82719b94dffcbd98d2f744bc2df09",
+      "git_blob_sha1": "30c26ee89ee3ba031510b47536d84c9c514b42f9",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/generation-manifest.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/generation-manifest.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/generation-manifest.json",
+      "bytes": 16154,
+      "sha256": "adb25183cbaed47446e90bee003beb1db213563fc1ef1d9d7d9af09cf651fe5c",
+      "git_blob_sha1": "36b8634a254100b489e047c3e108c0afaec338d2",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/independent-audit-crosscheck.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/independent-audit-crosscheck.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/independent-audit-crosscheck.json",
+      "bytes": 3165,
+      "sha256": "c400deed792a740c2cc26b422cca2e06be5dd64aa67dafea1dfd6456666da488",
+      "git_blob_sha1": "ccb23804fe9a8e653e9a8b657b40bf515d096827",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/finishes/verification-summary.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/finishes/verification-summary.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/finishes/verification-summary.json",
+      "bytes": 36857,
+      "sha256": "359662cfca7e15427e5e1d29fd9e30bc9b9cd88cf980c421aa41c3f2f2336dcd",
+      "git_blob_sha1": "adf5d93d6d45a35b5ee92dbd4122f182fa3a06c6",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/full-check.log",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/full-check.log",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/full-check.log",
+      "bytes": 74,
+      "sha256": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c",
+      "git_blob_sha1": "196cdd8bdd63854a0b9ad9d5c898d267eb994530",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/full-verification.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/full-verification.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/full-verification.json",
+      "bytes": 751,
+      "sha256": "76d5c334fe966774c60ef502274a61058dfba686f8b985372ad5f9767017d492",
+      "git_blob_sha1": "df8237552c6726ec49b38842a5a0ae96ebed018c",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/generate_case_finishes.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/generate_case_finishes.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/generate_case_finishes.py",
+      "bytes": 10298,
+      "sha256": "a679a81971da5d1d2703f2fa1799599b2d55d52ec21323fb2c855e9bc0289b88",
+      "git_blob_sha1": "5dc25cea1b2bad8e1c285b3a3098bc27a817431b",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/numeric/audit_certificates.py",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/numeric/audit_certificates.py",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/numeric/audit_certificates.py",
+      "bytes": 4974,
+      "sha256": "172f386b80336c5a3210d64ea6a043a16df8b451bdea9471ab752786ccfd8497",
+      "git_blob_sha1": "10a979cc1df617fd0ddd6fa531bc9e80fd05433c",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/numeric/certificate-sha256.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/numeric/certificate-sha256.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/numeric/certificate-sha256.json",
+      "bytes": 1664,
+      "sha256": "4ebf6713d31316cf5998f711064209ceda02def1afaf7d66450cc541345587b5",
+      "git_blob_sha1": "39bf71db33f99fde4b28d6b73da80067367170c4",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/numeric/independent-audit.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/numeric/independent-audit.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/numeric/independent-audit.json",
+      "bytes": 10339,
+      "sha256": "3fb7d895acbd057665917c3ca53ea52a5c16bc327a9f1840283700f18c18058e",
+      "git_blob_sha1": "e4f455e3dd5d384f18adbed8da1a5e77b222b8b1",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/official-lint/lint.stdout.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/official-lint/lint.stdout.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/official-lint/lint.stdout.json",
+      "bytes": 553,
+      "sha256": "2b6c749c15819b676c2c2a3f3f01f2a0ffd39b62700946aa77a91f0c10c41630",
+      "git_blob_sha1": "f8ecd66cb495a68ed0c7534c8a5e81b8f46f42cd",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/path-source-provenance.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/path-source-provenance.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/path-source-provenance.json",
+      "bytes": 864,
+      "sha256": "753b1d349db17a6065133b3620aea68c3cb4fbc7949b7b701518f266f6e2615d",
+      "git_blob_sha1": "f2b7367321d762e4797d1cf67069f6a91658f023",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1.lean",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1.lean",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1.lean",
+      "bytes": 511956,
+      "sha256": "ae78b3f993b113922527e3b9c49bd0d014fd59a51041a8170dc3cb163dedd24d",
+      "git_blob_sha1": "704c495abc216ba79b3fb7a617786db8dd16e7cf",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/static-verification.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/static-verification.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/static-verification.json",
+      "bytes": 938,
+      "sha256": "cf80f20ea5b33d34cf8444e5b4fbf36042df5582abc6a405b76950ffcb615001",
+      "git_blob_sha1": "04b411d64b464fee93fdb252f5448ceea5a3bd4c",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/status-refresh/REPORT.md",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/status-refresh/REPORT.md",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/status-refresh/REPORT.md",
+      "bytes": 2070,
+      "sha256": "07e1143d79669d893936a5a8f9a4ffa692b7209d39405908e5074acad2b9763c",
+      "git_blob_sha1": "b81bc2a0229d93ec78e72a331928cf6f4521a649",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/status-refresh/SUMMARY.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/status-refresh/SUMMARY.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/status-refresh/SUMMARY.json",
+      "bytes": 4050,
+      "sha256": "2c2378e64a97f6089f63e175179a7fafe81638517716ed8f285de61bf47e5fda",
+      "git_blob_sha1": "dcb6c72f8aec4e1ee8451887376012b39483ccce",
+      "unchanged_from_base": false
+    },
+    {
+      "source_local_path": "/workspace/scratch/309835e6ff83/round13/e11/submission-manifest.json",
+      "local_path": "/workspace/scratch/309835e6ff83/round13/e11/final-stage/submission-manifest.json",
+      "publication_relative_path": "research/erdos1052/eleven-donor-support/submission-manifest.json",
+      "bytes": 6977,
+      "sha256": "835d269267caf5fdfa3b594202e62a3e3528040f712c57b4a3b276529f329174",
+      "git_blob_sha1": "7ea108f3c1e390a6e9c9f5e5fc6fb5bb9b5631b7",
+      "unchanged_from_base": false
+    }
+  ],
+  "manifest_self_excluded": true
+}

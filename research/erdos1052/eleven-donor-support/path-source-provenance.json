@@ -1,0 +1,17 @@
+{
+  "source_sha256": "a9a2980a39a69329c0d10058b22d19dab86208b34761598b15e3c0a0a9b32573",
+  "source_bytes": 9483,
+  "complete_path_induction_matches_source_after_parameterization": true,
+  "upstream_namespace": "Proof40320H1",
+  "upstream_lemma": "path_bound_w3",
+  "upstream_credit": "DPS0340",
+  "upstream_local_source": "round13/1052-scout/existing-e11-path-proof.lean",
+  "upstream_source_sha256": "7965599baa1de93a24cfe4db5bc9db91268c474deeda15e11a8cd3195889a3ad",
+  "compiled": true,
+  "initial_draft_sha256": "8650e3ba84faedc753b66310d8b904ecceb17886ac1e0768c16289d5639e945f",
+  "validation_receipt": "path-verification.json",
+  "strict_check_elapsed_seconds": 5.833,
+  "standard_axiom_reports": 8,
+  "diagnostics": [],
+  "repair": "The natural-product cast bridge casts each complete Nat product before expanding casts; generic path induction unchanged."
+}

@@ -1,0 +1,124 @@
+{
+  "all_match": true,
+  "cases": [
+    {
+      "case": "no5",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "no_donor",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor_ge127",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor_59",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor_79",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor_89",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor_109",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor29_missing_11",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor29_missing_23",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor29_missing_31",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor29_missing_43",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor29_missing_47",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "donor29_missing_61",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "seeded_missing_71",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "seeded_missing_127",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "seeded_missing_283",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    },
+    {
+      "case": "seeded_missing_367",
+      "mandatory_roots_match": true,
+      "optional_roots_match": true,
+      "exact_cap_matches": true,
+      "input_hash_matches": true
+    }
+  ]
+}

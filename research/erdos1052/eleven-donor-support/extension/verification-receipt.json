@@ -1,0 +1,46 @@
+{
+  "verified_utc": "2026-11-29T04:54:25.583492+00:00",
+  "elapsed_seconds": 0.355,
+  "original_verifier_exit_code": 0,
+  "independent_primality_and_factorization": "Elementary trial division of each prime and successor; no SymPy used in the independent pass.",
+  "counterexample_verified": true,
+  "support_count": 15,
+  "b": 43,
+  "ternary_budget": 7,
+  "counterexample_abundance": "19237055439568896/12005227568661053",
+  "unitary_limit_C": "6561/4096",
+  "source_restore_F": "11778/11777",
+  "limiting_residual_threshold_T": "25756299/16080896",
+  "finite_exponent_residual_lower": "T * 2^a/(2^a+1), not T",
+  "bound_direction": "A residual upper bound U implies a restored upper bound F*U. An exact source-stripped balance implies the residual lower bound T*2^a/(2^a+1).",
+  "sufficient_gap": "U < T implies (T-U)*2^a <= U, hence a uniform upper bound on a.",
+  "omission_results": [
+    {
+      "omitted": 463,
+      "residual_upper": "955702230227807738250242349571816134735685532252736513158047289966415839232/596270183615838153688353546040276050107762982163330889306962490081787109375",
+      "restored_upper": "74544773957769003583518903266601658509383471515713448026327688617380435460096/46505125512872357191971786170306828093504136694950648234225809574127197265625",
+      "above_limiting_threshold": true
+    },
+    {
+      "omitted": 487,
+      "residual_upper": "43349701500024268571915302157369464879554767045381227014389520622682112/27037256788993673510112892889079418592116599761997349560260772705078125",
+      "restored_upper": "3381276717001892948609393568274818260605271829539735707122382608569204736/2108726974860784721381453904335684190459319174814852885901927947998046875",
+      "above_limiting_threshold": true
+    },
+    {
+      "omitted": 733,
+      "residual_upper": "693595224000388297150644834517911438072876272726099632230232329962913792/432483310115344109087711419915419956817200276361196301877498626708984375",
+      "restored_upper": "54100427472030287177750297092397092169684349272635771313958121737107275776/33730834061115281938582631737376826698252765925204032100737094879150390625",
+      "above_limiting_threshold": true
+    }
+  ],
+  "canonical_source": {
+    "path": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3.lean",
+    "sha256": "a1c5e0c9695e99e35688b10121df454c084626530b58b36b87e01ecb6ca1933d",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.lean"
+  },
+  "scope": "The finite support is not a unitary-perfect example. Failure of these computed omission estimates does not establish failure of all sharper estimates.",
+  "lean_compiler_executed": false,
+  "report_sha256": "bc0959099ccaab91a7f5239370d56ad6582978a9c309a3ac1b843c3ee4a918ca",
+  "audit_script_sha256": "3b5207179662e15acb69bb32bab15cf0f24c8445e09af4393caa3ea2e8f64a2b"
+}

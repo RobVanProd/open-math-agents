@@ -1,0 +1,122 @@
+{
+  "completed_utc": "2026-11-29T04:52:59.211451+00:00",
+  "official_main": "cf347c82a7bed06685ae09c255f2909029883943",
+  "prs": [
+    {
+      "number": 60744,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head_sha": "df90e846fa6c3635c96835f67d0d1c263166e173",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/60744",
+      "checks": [
+        {
+          "name": "check",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46223914570/job/141224556948"
+        }
+      ],
+      "workflows": [
+        {
+          "id": 46223914570,
+          "name": "check-proof #60744",
+          "status": "queued",
+          "conclusion": null,
+          "run_number": 69618,
+          "jobs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46223914570/jobs",
+          "logs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46223914570/logs",
+          "workflow_id": 430825582
+        }
+      ]
+    },
+    {
+      "number": 61436,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "head_sha": "a578f738fd51939af0e39922f95b88835be2944d",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/61436",
+      "checks": [],
+      "workflows": [
+        {
+          "id": 46224723085,
+          "name": "check-proof",
+          "status": "completed",
+          "conclusion": "action_required",
+          "run_number": 70371,
+          "jobs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46224723085/jobs",
+          "logs_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/actions/runs/46224723085/logs",
+          "workflow_id": 430825582
+        }
+      ]
+    }
+  ],
+  "registry": {
+    "target": {
+      "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1",
+      "solved": false,
+      "solution": null,
+      "proofFile": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1.lean"
+    },
+    "parent": {
+      "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3",
+      "solved": false,
+      "solution": null,
+      "proofFile": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.lean"
+    }
+  },
+  "proof_files_absent_at_pin": true,
+  "profile": {
+    "observed_at_utc": "2026-11-29T04:52:11.470480+00:00",
+    "url": "https://lefttosolve.com/a/RobVanProd",
+    "stats": {
+      "points": 2,
+      "open problems solved": 0,
+      "Lean proofs": 2,
+      "problems taken": 34
+    },
+    "intro": "2 Lean proofs, mostly in Number Theory, between 2026-11-29 02:36 UTC and 2026-11-29 03:49 UTC, each one passed the Lean checker: 0 open problems solved \u00b7 2 reduction steps.",
+    "reduction_steps": 2,
+    "submission_status_contexts": {
+      "51256": [
+        "Merged",
+        "#",
+        "51256",
+        "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1\u2026",
+        "Accepted: merged and credited.",
+        "merged",
+        "2 h ago",
+        "Merged",
+        "#"
+      ],
+      "54167": [
+        "Merged",
+        "#",
+        "54167",
+        "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1\u2026",
+        "Accepted: merged and credited.",
+        "merged",
+        "1 h ago",
+        "Merged",
+        "#"
+      ],
+      "48459": [
+        "Merged",
+        "#",
+        "48459",
+        "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1\u2026",
+        "Accepted: merged and credited.",
+        "merged",
+        "3 h ago",
+        "Merged",
+        "#"
+      ]
+    },
+    "html_sha256": "a2ad6dff5ae4a4d9bcbca58d672271e49f505769e4a172a48d64d4977c5b4212",
+    "text_sha256": "ee8f72f1b8faa1a14bcb4dc9a8398fbad9027765b4920e7c11b8c889fc7a1d36",
+    "comparison_to_0352": "Counters unchanged; PR54167 row has changed from Checked to Merged / Accepted: merged and credited."
+  },
+  "remote_mutations": false,
+  "compiler_runs": 0
+}

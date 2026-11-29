@@ -1,0 +1,204 @@
+{
+  "official_main": "963256b47d13e791918487f21d0652aef5703c4b",
+  "repository": "lefttosolve2/open-math-agents",
+  "prepared_utc": "2026-11-29T04:26:29.810145+00:00",
+  "target_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.lean",
+  "scout_target_matches_official_bytes": false,
+  "scout_difference": "The scout copy has one extra final newline; all substantive bytes match.",
+  "scout_hashes": {
+    "bytes": 13355,
+    "sha256": "25cdffd57d4870b09f42c72d4289558df755cfbf28d8117d51dbcc2a5f357c6f",
+    "git_blob": "83fa62daf6c9889f9f7eef53f94bb047fdffa211"
+  },
+  "no_compiler_executed": true,
+  "sources": [
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.lean",
+      "bytes": 13354,
+      "sha256": "a1c5e0c9695e99e35688b10121df454c084626530b58b36b87e01ecb6ca1933d",
+      "git_blob": "71b647b90da5f1c80cf707fd5acf227a3740f107",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3.lean",
+      "source_was_present": false,
+      "staged_now": true,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1",
+        "Mathlib"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3.olean",
+      "olean_present": false,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.lean",
+      "bytes": 7428,
+      "sha256": "2623928b4d364896f2e7ef57078ff10a85777a642d1418d0f5516279f6b9c7d8",
+      "git_blob": "7359b474daad5452824169a302d4fe7b522194da",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1.lean",
+      "source_was_present": false,
+      "staged_now": true,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1.olean",
+      "olean_present": false,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.lean",
+      "bytes": 124530,
+      "sha256": "18e146b0428e47fed7fa309fd5d9aee53221b86b42f519d2d839105f683b7b4c",
+      "git_blob": "addb98412d5d1d4f53f8c9af3fea1b49568852c8",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2.lean",
+      "source_was_present": false,
+      "staged_now": true,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2.olean",
+      "olean_present": false,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean",
+      "bytes": 179276,
+      "sha256": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4",
+      "git_blob": "35898a9f4d157704f5e0d0c00fa07295f55b3f8b",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1.lean",
+      "source_was_present": true,
+      "staged_now": false,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1.olean",
+      "olean_present": false,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean",
+      "bytes": 478910,
+      "sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716",
+      "git_blob": "4773c03daf4e3ee4f9685d4beee7aaaa88a02629",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1.lean",
+      "source_was_present": true,
+      "staged_now": false,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1.olean",
+      "olean_present": false,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean",
+      "bytes": 237099,
+      "sha256": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef",
+      "git_blob": "dd8a4a6af2d243cac340f70e7afbbe40cb9192bb",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1.lean",
+      "source_was_present": true,
+      "staged_now": false,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1.olean",
+      "olean_present": true,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.H2.R1.lean",
+      "bytes": 94922,
+      "sha256": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a",
+      "git_blob": "9a775dfe13dc1cb9b6a25ce9198272af8b55f882",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1.lean",
+      "source_was_present": true,
+      "staged_now": false,
+      "imports": [
+        "OMAReductions.R_Erdos1052_erdos_1052_R1"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1.olean",
+      "olean_present": true,
+      "audit_hits": []
+    },
+    {
+      "official_path": "reductions/Erdos1052.erdos_1052.R1.lean",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/reductions/Erdos1052.erdos_1052.R1.lean",
+      "bytes": 16852,
+      "sha256": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0",
+      "git_blob": "10c01c7ff558c9e08596993653aaa0a764ad4189",
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1",
+      "local_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1.lean",
+      "source_was_present": true,
+      "staged_now": false,
+      "imports": [
+        "FormalConjectures.ErdosProblems.\u00ab1052\u00bb"
+      ],
+      "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1.olean",
+      "olean_present": true,
+      "audit_hits": []
+    }
+  ],
+  "checker_sources": [
+    {
+      "official_path": "tools/check.sh",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/tools/check.sh",
+      "bytes": 6968,
+      "sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+      "git_blob": "321fb7631c85086e832f78b9c58a6f35fd3ed45a",
+      "local_source": "/workspace/scratch/309835e6ff83/round13/e11/canonical/tools/check.sh",
+      "previous_local_source": "/workspace/scratch/309835e6ff83/round9/official-check/tools/check.sh",
+      "previous_local_exists": true,
+      "previous_local_matches": false
+    },
+    {
+      "official_path": "tools/lint.py",
+      "official_url": "https://github.com/lefttosolve2/open-math-agents/blob/963256b47d13e791918487f21d0652aef5703c4b/tools/lint.py",
+      "bytes": 27639,
+      "sha256": "818fce7a9851c3a7c84dc4ddc5cbfc42216c0735459bdcf3a13be680cc6fdceb",
+      "git_blob": "0cab250eac14dcf8a55e3d019249673d8b0a91f7",
+      "local_source": "/workspace/scratch/309835e6ff83/round13/e11/canonical/tools/lint.py",
+      "previous_local_source": "/workspace/scratch/309835e6ff83/round9/official-check/tools/lint.py",
+      "previous_local_exists": true,
+      "previous_local_matches": false
+    }
+  ],
+  "target_module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3",
+  "canonical_import_closure_complete": true,
+  "external_imports": [
+    "FormalConjectures.ErdosProblems.\u00ab1052\u00bb",
+    "Mathlib"
+  ],
+  "compile_queue": [
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1",
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1",
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2",
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1",
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3"
+  ],
+  "already_compiled": [
+    "OMAReductions.R_Erdos1052_erdos_1052_R1",
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1",
+    "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1"
+  ],
+  "environment": {
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "formal_root_source_sha256": "f845b976f10ea528f28b6b561b7d074fd76d34734cd5eeb77e3b7dee8397e1d4",
+    "formal_root_source_git_status": "",
+    "formal_root_olean_present": true,
+    "prior_local_catalog_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/FullCheck.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 163.768166,
+  "maxrss_kib": 5699264,
+  "source_sha256": "ae78b3f993b113922527e3b9c49bd0d014fd59a51041a8170dc3cb163dedd24d",
+  "source_bytes": 511956,
+  "checked_source_sha256": "ccb5c6a17123d7bd94dfa8fc90b089ddc7f6dbd2519e4616881c0e189f5c2d9f",
+  "axiom_reports": [
+    "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "passed": true
+}

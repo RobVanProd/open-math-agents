@@ -1,0 +1,518 @@
+[
+  {
+    "case": "no5",
+    "rho": "124/125",
+    "mandatory_roots": [],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "848099003871641666568224867628690896339337216/675645928094326109203393571078777313232421875",
+    "abundance_cap": "1808082091458981932890779963431424/1361671853228472173213958740234375",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/no5.json",
+    "input_sha256": "40510f84d4db194ff2c8859ecdbf2fc80f1432bb1188581596fbdc4a73aa725b",
+    "source_file": "finishes/Case_no5.lean",
+    "source_sha256": "4ae5d62c6a3e06f42701b970dd0cac666ca71b77e7e83429d9901c74d817e0c7",
+    "source_bytes": 4256
+  },
+  {
+    "case": "no_donor",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "630985658880501399926759301515746026876466888704/422278705058953818252120981924235820770263671875",
+    "abundance_cap": "43393970195015566389378719122354176/27453061557025648653507232666015625",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/no_donor.json",
+    "input_sha256": "189c8db1d166ba7c0b14be73632507d5aa9b07ba57c0e68e0b21cbf093361aa9",
+    "source_file": "finishes/Case_no_donor.lean",
+    "source_sha256": "3d2a319ae4db5021dfd88f37172fc5e712c8ab86eae76143c7eb3669592258ab",
+    "source_bytes": 4405
+  },
+  {
+    "case": "donor_ge127",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "397825389569578260955352972264729637694500382212096/263924190661846136407575613702647387981414794921875",
+    "abundance_cap": "848133247562819079197047894856528920494/531903067667371942661702632904052734375",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor_ge127.json",
+    "input_sha256": "b277bf0cf72c9bb2533e5eba887c2a036a4ad76db0ee5457dcec8293f967c27f",
+    "source_file": "finishes/Case_donor_ge127.lean",
+    "source_sha256": "7e3db11d74d8f003ca07cc4c3c386db6e054cb0a2848167291f912b813cfb68d",
+    "source_bytes": 4417
+  },
+  {
+    "case": "donor_59",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "49742100545277496549009855255730880741368633931595776/32990523832730767050946951712830923497676849365234375",
+    "abundance_cap": "3420849900659986334724455411383716856944/2144770434142628801055252552032470703125",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor_59.json",
+    "input_sha256": "3469c9c33e2885cf290ed88889aab6f052fe56a96596f8ee26f653ab6efd9608",
+    "source_file": "finishes/Case_donor_59.lean",
+    "source_sha256": "2d889f165e3738dfe315204a50bfaea20eea6b684ee89bbf3733a9960b2808fa",
+    "source_bytes": 4405
+  },
+  {
+    "case": "donor_79",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "84388735376486879992733128014074491156015985808096289126119/55791815611883066594600677490234375000000000000000000000000",
+    "abundance_cap": "84388735376486879992733128014074491156015985808096289126119/52741466308489257812500000000000000000000000000000000000000",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor_79.json",
+    "input_sha256": "6d03a6011e7797b25925d7724fbf8975474edae240bdd7d866c01e3a02669313",
+    "source_file": "finishes/Case_donor_79.lean",
+    "source_sha256": "952d5b331d9fece31257f17bc9b15bfa8ab719075b154d9bf5245f31a4ac726e",
+    "source_bytes": 4405
+  },
+  {
+    "case": "donor_89",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "630985658880501399926759301515746026876466888704/422278705058953818252120981924235820770263671875",
+    "abundance_cap": "43393970195015566389378719122354176/27453061557025648653507232666015625",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor_89.json",
+    "input_sha256": "22978c4c7116c01bf697d83e5505a25c01251c8461da2a9cd9fbc2349f3203db",
+    "source_file": "finishes/Case_donor_89.lean",
+    "source_sha256": "8cd88527335ac283c8182ebf2b34f0bde1499ebd3ebc36f1631a4a686d424dfc",
+    "source_bytes": 4405
+  },
+  {
+    "case": "donor_109",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5,
+      11
+    ],
+    "optional_roots": [
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "77762315996786352722247937049526739450821945065472/52784838132369227281515122740529477596282958984375",
+    "abundance_cap": "172511237502804429032396705978646528/110697828858974389731884002685546875",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor_109.json",
+    "input_sha256": "0b3f80047d4d6cd618b6706fb9ca3d3bc83f5942450eae7458eb22b5c2d3d7e8",
+    "source_file": "finishes/Case_donor_109.lean",
+    "source_sha256": "4d4d9f57e4ba64ac01871f706fedfdc2fdea332e34a4f7be689c026665d9713a",
+    "source_bytes": 4462
+  },
+  {
+    "case": "donor29_missing_11",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "587067619355497516341273726042436230160935026688/422278705058953818252120981924235820770263671875",
+    "abundance_cap": "40373650998612945703801052959260672/27453061557025648653507232666015625",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor29_missing_11.json",
+    "input_sha256": "b96b70fc232c888bb22e99227cdb9db8e8153897771394b74b310ed457946645",
+    "source_file": "finishes/Case_donor29_missing_11.lean",
+    "source_sha256": "a58eadb52e0053d21a2576baa38ae374365c8b026b2a07dafacaf94deab01202",
+    "source_bytes": 4388
+  },
+  {
+    "case": "donor29_missing_23",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "624839697485396923392855689199977021734750519296/422278705058953818252120981924235820770263671875",
+    "abundance_cap": "42971301847731641478737964945997824/27453061557025648653507232666015625",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor29_missing_23.json",
+    "input_sha256": "9e9ca9214bbe6461cddd37284dbbf95eb67b287b1de1857ce037027ce948d20e",
+    "source_file": "finishes/Case_donor29_missing_23.lean",
+    "source_sha256": "a4eb7ccc93df6a0b1932de3aff101d66374ae0362eecc7a7b9093d5adef89aa0",
+    "source_bytes": 4388
+  },
+  {
+    "case": "donor29_missing_31",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "617300640519861172121888609049846354256607576064/422278705058953818252120981924235820770263671875",
+    "abundance_cap": "42452827919431252329383426296406016/27453061557025648653507232666015625",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor29_missing_31.json",
+    "input_sha256": "bd76a3ecb588fa7ac6c3dadd3af2e0ff9fce1ae878827b7c9dca0c3dbe59e8b1",
+    "source_file": "finishes/Case_donor29_missing_31.lean",
+    "source_sha256": "a86b623df299876bb75586c5a0fae9ce6fe692d9347d6325ab8749371afc2c72",
+    "source_bytes": 4445
+  },
+  {
+    "case": "donor29_missing_43",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "35573405966271246043530772383450778078665815199055872/23564659880521976464962108366307802498340606689453125",
+    "abundance_cap": "2446444378742861498226388758050799739968/1531978881530449143610894680023193359375",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor29_missing_43.json",
+    "input_sha256": "32e9a0f1c29c9b8607a23ca66b7bbe790d7885c35b908f96af8b218462766add",
+    "source_file": "finishes/Case_donor29_missing_43.lean",
+    "source_sha256": "550846481730b4936f9f680e86808b4dac0ff0db67688c306ac989604750d1ad",
+    "source_bytes": 4445
+  },
+  {
+    "case": "donor29_missing_47",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "1578360530599161538577465441069925550121228225527197/1051461140377796255052089691162109375000000000000000",
+    "abundance_cap": "1578360530599161538577465441069925550121228225527197/993973788121528320312500000000000000000000000000000",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor29_missing_47.json",
+    "input_sha256": "6fe4dfcbaff73d86ebd3388b2ff5b81a40974ee89a7db25b23600661491b3062",
+    "source_file": "finishes/Case_donor29_missing_47.lean",
+    "source_sha256": "d2e6065d057ab0cdfdcda3e0e56f9dfc7ce341f5858ce21a2642d1378adea558",
+    "source_bytes": 4388
+  },
+  {
+    "case": "donor29_missing_61",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5
+    ],
+    "optional_roots": [
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "249414401574029919177729048117747347473921141779726336/164952619163653835254734758564154617488384246826171875",
+    "abundance_cap": "17152657839028345460110338372816819619584/10723852170713144005276262760162353515625",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/donor29_missing_61.json",
+    "input_sha256": "db9c45a77e60efb5e0e0c3c63e65b5524ccd4c5b5bab70cd43979f1a9cc27b99",
+    "source_file": "finishes/Case_donor29_missing_61.lean",
+    "source_sha256": "19e6a49e5894ed29e39563458b72684a0eb12c19b2d058b767839d4c34cac26e",
+    "source_bytes": 4445
+  },
+  {
+    "case": "seeded_missing_71",
+    "rho": "199/200",
+    "mandatory_roots": [
+      5,
+      11,
+      23,
+      47
+    ],
+    "optional_roots": [
+      191
+    ],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71,
+      191
+    ],
+    "weighted_root_cap": "89580105692545177817598415873450368072834901049633995311/58070181694347411394119262695312500000000000000000000000",
+    "abundance_cap": "2262066758226943203898851439949758038252440621439711/1415821807274326087622284831013530492782592773437500",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/seeded_missing_71.json",
+    "input_sha256": "d41c1269da796b6245cade069c2125864ec110b451c918dbeb24e69c99d5e51f",
+    "source_file": "finishes/Case_seeded_missing_71.lean",
+    "source_sha256": "9cb738b3e448231c4c6e2201957589eacbf401ea51efcc9072c68d02d9e0c86f",
+    "source_bytes": 4543
+  },
+  {
+    "case": "seeded_missing_127",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5,
+      11,
+      23,
+      47,
+      71
+    ],
+    "optional_roots": [],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "12659208089289093100318706210117137711104/8382183835919931880198419094085693359375",
+    "abundance_cap": "24924411088097540283830618010720801/15601173023576848208904266357421875",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/seeded_missing_127.json",
+    "input_sha256": "f4be90532982c624b321032f40a63c040eca22bf9243a9c75a842fd8da3309ba",
+    "source_file": "finishes/Case_seeded_missing_127.lean",
+    "source_sha256": "6fb7ff2cc51b7fd6fc73c97a59692435c58eeed98b9319c40064dbde89964a36",
+    "source_bytes": 4484
+  },
+  {
+    "case": "seeded_missing_283",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5,
+      11,
+      23,
+      47,
+      71
+    ],
+    "optional_roots": [],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "25369779438760514091794804207640530188095047772777/16764367671839863760396838188171386718750000000000",
+    "abundance_cap": "25369779438760514091794804207640530188095047772777/15847796366733551025390625000000000000000000000000",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/seeded_missing_283.json",
+    "input_sha256": "2c90bda536a846b273b4bccc529ad9a5901471e3ef2fb75642b87e7c718f850b",
+    "source_file": "finishes/Case_seeded_missing_283.lean",
+    "source_sha256": "3600d9a0fc19d6aec0b43481012353388827b675efd4c268722e2b5f487e1379",
+    "source_bytes": 4484
+  },
+  {
+    "case": "seeded_missing_367",
+    "rho": "124/125",
+    "mandatory_roots": [
+      5,
+      11,
+      23,
+      47,
+      71
+    ],
+    "optional_roots": [],
+    "default_exceptions": [
+      5,
+      11,
+      23,
+      47,
+      53,
+      71
+    ],
+    "weighted_root_cap": "961768382729057162876112304334372021477951360984704086/635672815925934775460603987085050903260707855224609375",
+    "abundance_cap": "500399782897532342807550626604772123557727034851563/312652540028939256444573402404785156250000000000000",
+    "required_threshold": "1601/1000",
+    "finite_check": "Generation assertions only; Lean checking remains required.",
+    "input_file": "numeric/certificates/seeded_missing_367.json",
+    "input_sha256": "c7ad241632c455de99bb0532a16219c688e0788b35d82d2b8df21dbacaeb1800",
+    "source_file": "finishes/Case_seeded_missing_367.lean",
+    "source_sha256": "4fdf7e04c6e1a15d11ae21b9d961d4e17e398ef4ca64c6a3c797fd33d0e653de",
+    "source_bytes": 4484
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1",
+    "source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1.lean",
+    "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1.olean",
+    "sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716"
+  },
+  {
+    "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1",
+    "source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1.lean",
+    "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1.olean",
+    "sha256": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4"
+  },
+  {
+    "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2",
+    "source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2.lean",
+    "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2.olean",
+    "sha256": "18e146b0428e47fed7fa309fd5d9aee53221b86b42f519d2d839105f683b7b4c"
+  },
+  {
+    "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1",
+    "source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1.lean",
+    "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1.olean",
+    "sha256": "2623928b4d364896f2e7ef57078ff10a85777a642d1418d0f5516279f6b9c7d8"
+  },
+  {
+    "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3",
+    "source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3.lean",
+    "olean": "/workspace/scratch/309835e6ff83/event142_formal_env/.lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3.olean",
+    "sha256": "a1c5e0c9695e99e35688b10121df454c084626530b58b36b87e01ecb6ca1933d"
+  }
+]

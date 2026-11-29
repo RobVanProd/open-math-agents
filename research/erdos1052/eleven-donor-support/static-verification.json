@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "source_sha256": "ae78b3f993b113922527e3b9c49bd0d014fd59a51041a8170dc3cb163dedd24d",
+  "source_bytes": 511956,
+  "command": [
+    "python3",
+    "-I",
+    "tools/lint.py",
+    "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1.lean",
+    "data/catalog.json"
+  ],
+  "stdout": "{\"file\": \"proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1.lean\", \"type\": \"step\", \"problem\": \"Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3.H1\", \"ok\": true, \"kind\": \"open\", \"polarity\": \"proof\", \"theorem\": \"OMA.solution\", \"imports\": \"OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3\", \"errors\": [], \"target\": \"OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3.H1\", \"needsReduction\": \"Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3.R3\"}\n",
+  "stderr": ""
+}

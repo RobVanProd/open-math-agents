@@ -1,0 +1,40 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round13/e11/AssembleCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 8.290649,
+  "maxrss_kib": 6760456,
+  "source_sha256": "37966e72684f4bcb08f0adbe77237f577eca6dac59623d9c3fe2b812fcf0a8f2",
+  "source_bytes": 13840,
+  "checked_source_sha256": "61047c3a12bb2f101394f8914267d53177b1e8a2747c140d98a9f25eebd8c8d4",
+  "source_parts": [
+    {
+      "file": "DivisibilityFacts.lean",
+      "sha256": "979b93a80bba03f6ead4867126f499752dc1e94e3bb15ac3f7bc561cbff475f3"
+    },
+    {
+      "file": "CaseGoal.lean",
+      "sha256": "4ec8c19e6f15066450bb96987c6139da8c9b393d161eea02ad17eb82e3f13c1a"
+    },
+    {
+      "file": "Assemble.lean",
+      "sha256": "37966e72684f4bcb08f0adbe77237f577eca6dac59623d9c3fe2b812fcf0a8f2"
+    }
+  ],
+  "axiom_reports": [
+    "'E11Forest.five_donor_below_127' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'E11Forest.finish_from_cases' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true,
+  "scope": "Exact registered forest conclusion conditional on seventeen explicit numerical cases."
+}

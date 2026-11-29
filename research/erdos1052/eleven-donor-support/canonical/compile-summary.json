@@ -1,0 +1,59 @@
+{
+  "completed_utc": "2026-11-29T04:44:56.485334+00:00",
+  "source_commit": "963256b47d13e791918487f21d0652aef5703c4b",
+  "success": true,
+  "module_count": 5,
+  "elapsed_seconds": 316.025757,
+  "threads": 1,
+  "memory_mb": 8192,
+  "Elab.async": false,
+  "dependency_warning_policy": "Official checker default; original warnings preserved. Final proof must still use strict warningAsError=true independently.",
+  "prior_failed_attempts": [
+    "compile-results.json",
+    "compile-sequential-results.json"
+  ],
+  "no_source_changes": true,
+  "no_placeholders_or_axiom_substitutes": true,
+  "steps": [
+    {
+      "index": 1,
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1",
+      "seconds": 126.564028,
+      "warnings": 1,
+      "source_sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716",
+      "olean_sha256": "8ffcdcc2922204ca298eca9c6cddcc358287f8ba222722af3a62f84e76d78690"
+    },
+    {
+      "index": 2,
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1",
+      "seconds": 46.522023,
+      "warnings": 67,
+      "source_sha256": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4",
+      "olean_sha256": "b377a675b8ca3ac0efaae661c5469bac53637403b8fe6e7d6f3851de8a8fa6f8"
+    },
+    {
+      "index": 3,
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2",
+      "seconds": 47.667959,
+      "warnings": 0,
+      "source_sha256": "18e146b0428e47fed7fa309fd5d9aee53221b86b42f519d2d839105f683b7b4c",
+      "olean_sha256": "1176d97aa726c50c9e289d532f88bc1a21be1f1980101b1e8eade3bbd355fb78"
+    },
+    {
+      "index": 4,
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1",
+      "seconds": 49.642144,
+      "warnings": 0,
+      "source_sha256": "2623928b4d364896f2e7ef57078ff10a85777a642d1418d0f5516279f6b9c7d8",
+      "olean_sha256": "b0a7a96742c5ff75a50a9f1291fd52f5b61f396c168a1d1400a4d731a3623fb1"
+    },
+    {
+      "index": 5,
+      "module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R2_H2_R1_H3_R3",
+      "seconds": 45.485974,
+      "warnings": 0,
+      "source_sha256": "a1c5e0c9695e99e35688b10121df454c084626530b58b36b87e01ecb6ca1933d",
+      "olean_sha256": "31d7b4f6727238f50a0ebff3b44b8011bf0df6ec65c270b6f9345aafb4cc3990"
+    }
+  ]
+}

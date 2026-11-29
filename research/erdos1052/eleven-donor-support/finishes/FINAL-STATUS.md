@@ -1,0 +1,3 @@
+# Final combined verification
+
+The historical verification-summary.json preserves the original component-check hashes and their source-version caveats. The completed ../full-verification.json now verifies the exact combined source, SHA-256 ae78b3f993b113922527e3b9c49bd0d014fd59a51041a8170dc3cb163dedd24d, against the pinned canonical target. All seventeen current linear-checker case bodies and all seventeen completion wrappers are inputs recorded in ../submission-manifest.json. The final check passed with zero diagnostics and only the three standard reported axioms. No earlier receipt has been relabeled as a check of newer source.

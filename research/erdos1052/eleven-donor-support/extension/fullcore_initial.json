@@ -1,0 +1,302 @@
+{
+  "core": [
+    5,
+    11,
+    23,
+    29,
+    31,
+    43,
+    47,
+    61,
+    71,
+    127,
+    283,
+    367
+  ],
+  "spent3": 7,
+  "limit": 100000,
+  "compact": {
+    "upper": "5729894120561805629696335284517725834072720376898129944311/3568204647308448329567909240722656250000000000000000000000",
+    "decimal": 1.6058199254025278,
+    "below_target": false,
+    "rho": "1",
+    "rounding_denominator": 100000000,
+    "override_cutoff": 100000,
+    "root_values": [
+      [
+        5,
+        "155512809/125000000"
+      ],
+      [
+        11,
+        "19189917/17187500"
+      ],
+      [
+        23,
+        "150616929/143750000"
+      ],
+      [
+        31,
+        "12732078/12109375"
+      ],
+      [
+        47,
+        "102282719/100000000"
+      ],
+      [
+        71,
+        "225799569/221875000"
+      ],
+      [
+        127,
+        "50395103/50000000"
+      ],
+      [
+        8191,
+        "20004063/20000000"
+      ]
+    ],
+    "root_tail": "32768/32767",
+    "table": [
+      {
+        "p": 5,
+        "beta": "155512809/125000000",
+        "default": "4/3",
+        "weight": "6/5",
+        "choice": 29,
+        "tail_vertex_lower_bound": 0,
+        "multiplier_rows": 0
+      },
+      {
+        "p": 11,
+        "beta": "19189917/17187500",
+        "default": "8/7",
+        "weight": "12/11",
+        "choice": 43,
+        "tail_vertex_lower_bound": 0,
+        "multiplier_rows": 0
+      },
+      {
+        "p": 23,
+        "beta": "150616929/143750000",
+        "default": "16/15",
+        "weight": "24/23",
+        "choice": 367,
+        "tail_vertex_lower_bound": 0,
+        "multiplier_rows": 0
+      },
+      {
+        "p": 29,
+        "beta": "51837603/50000000",
+        "default": "20/19",
+        "weight": "30/29",
+        "choice": 463,
+        "tail_vertex_lower_bound": 913,
+        "multiplier_rows": 15
+      },
+      {
+        "p": 31,
+        "beta": "12732078/12109375",
+        "default": "16/15",
+        "weight": "32/31",
+        "choice": 61,
+        "tail_vertex_lower_bound": 0,
+        "multiplier_rows": 0
+      },
+      {
+        "p": 43,
+        "beta": "6396639/6250000",
+        "default": "22/21",
+        "weight": "44/43",
+        "choice": 5503,
+        "tail_vertex_lower_bound": 9916,
+        "multiplier_rows": 115
+      },
+      {
+        "p": 47,
+        "beta": "102282719/100000000",
+        "default": "32/31",
+        "weight": "48/47",
+        "choice": 751,
+        "tail_vertex_lower_bound": 1319,
+        "multiplier_rows": 14
+      },
+      {
+        "p": 61,
+        "beta": "6366039/6250000",
+        "default": "31/30",
+        "weight": "62/61",
+        "choice": 487,
+        "tail_vertex_lower_bound": 937,
+        "multiplier_rows": 7
+      },
+      {
+        "p": 71,
+        "beta": "225799569/221875000",
+        "default": "48/47",
+        "weight": "72/71",
+        "choice": 283,
+        "tail_vertex_lower_bound": 0,
+        "multiplier_rows": 0
+      },
+      {
+        "p": 127,
+        "beta": "50395103/50000000",
+        "default": "64/63",
+        "weight": "128/127",
+        "choice": 71881,
+        "tail_vertex_lower_bound": 71879,
+        "multiplier_rows": 282
+      },
+      {
+        "p": 283,
+        "beta": "25088841/25000000",
+        "default": "142/141",
+        "weight": "284/283",
+        "choice": "tail",
+        "tail_vertex_lower_bound": 99999,
+        "multiplier_rows": 176
+      },
+      {
+        "p": 367,
+        "beta": "50205643/50000000",
+        "default": "184/183",
+        "weight": "368/367",
+        "choice": 733,
+        "tail_vertex_lower_bound": 1446,
+        "multiplier_rows": 1
+      },
+      {
+        "p": 463,
+        "beta": "20043873/20000000",
+        "default": "232/231",
+        "weight": "464/463",
+        "choice": 59263,
+        "tail_vertex_lower_bound": 59261,
+        "multiplier_rows": 63
+      },
+      {
+        "p": 487,
+        "beta": "4008551/4000000",
+        "default": "244/243",
+        "weight": "488/487",
+        "choice": 15583,
+        "tail_vertex_lower_bound": 23758,
+        "multiplier_rows": 24
+      },
+      {
+        "p": 733,
+        "beta": "100138429/100000000",
+        "default": "367/366",
+        "weight": "734/733",
+        "choice": "tail",
+        "tail_vertex_lower_bound": 99970,
+        "multiplier_rows": 68
+      },
+      {
+        "p": 751,
+        "beta": "100151829/100000000",
+        "default": "376/375",
+        "weight": "752/751",
+        "choice": 6007,
+        "tail_vertex_lower_bound": 10726,
+        "multiplier_rows": 7
+      },
+      {
+        "p": 5503,
+        "beta": "100020173/100000000",
+        "default": "2752/2751",
+        "weight": "5504/5503",
+        "choice": "tail",
+        "tail_vertex_lower_bound": 99965,
+        "multiplier_rows": 9
+      },
+      {
+        "p": 6007,
+        "beta": "12502331/12500000",
+        "default": "3004/3003",
+        "weight": "6008/6007",
+        "choice": "tail",
+        "tail_vertex_lower_bound": 99980,
+        "multiplier_rows": 8
+      },
+      {
+        "p": 8191,
+        "beta": "20004063/20000000",
+        "default": "4096/4095",
+        "weight": "8192/8191",
+        "choice": 16381,
+        "tail_vertex_lower_bound": 24676,
+        "multiplier_rows": 1
+      },
+      {
+        "p": 15583,
+        "beta": "50004209/50000000",
+        "default": "7792/7791",
+        "weight": "15584/15583",
+        "choice": "tail",
+        "tail_vertex_lower_bound": 99970,
+        "multiplier_rows": 3
+      },
+      {
+        "p": 16381,
+        "beta": "20001621/20000000",
+        "default": "8191/8190",
+        "weight": "16382/16381",
+        "choice": "tail",
+        "tail_vertex_lower_bound": 99989,
+        "multiplier_rows": 3
+      }
+    ],
+    "total_multiplier_rows": 796
+  },
+  "fullroot_cap": "43349701500024268571915302157369464879554767045381227014389520622682112/26995679665719767688094394175083269040876079585519619286060333251953125",
+  "fullroot_decimal": 1.6058014481136222,
+  "fullroot_restored": "3381276717001892948609393568274818260605271829539735707122382608569204736/2105484234590607311673428345695070592678129730322281830012798309326171875",
+  "fullroot_values": [
+    [
+      31,
+      "51201024/48696875"
+    ],
+    [
+      127,
+      "9056/8985"
+    ],
+    [
+      8191,
+      "51201024/51190625"
+    ],
+    [
+      131071,
+      "65536/65535"
+    ],
+    [
+      524287,
+      "262144/262143"
+    ],
+    [
+      2147483647,
+      "1073741824/1073741823"
+    ],
+    [
+      5,
+      "12288/9877"
+    ],
+    [
+      11,
+      "19200384/17196875"
+    ],
+    [
+      23,
+      "2400048/2290625"
+    ],
+    [
+      47,
+      "19200384/18771875"
+    ],
+    [
+      71,
+      "900018/884375"
+    ]
+  ]
+}
