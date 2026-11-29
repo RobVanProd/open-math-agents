@@ -1,0 +1,64 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round12/142-adjunction/CompleteCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 9.257118,
+  "maxrss_kib": 6799772,
+  "source_sha256": "0ce88fd6430d86e02ca1a27440025a2963911dde8995315bdb5b9573507cd925",
+  "source_bytes": 26458,
+  "checked_source_sha256": "62a67dafd245ba535d4760bf136aa4c02bdc1110ce4790d9eed0dfd573a7e251",
+  "axiom_reports": [
+    "'Erdos142Adjunction.no_two_extrapolations' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.pair_completion_card_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.insertion_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.incidence_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.apEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.apEdges_pair_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.generic_minimizer_adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.minimizer_adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos142Adjunction.canonical_minimizer_adjunction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "all_reported_axioms_allowed": true,
+  "source_parts": [
+    {
+      "name": "PairGeometry.lean",
+      "sha256": "35abb34afc940a876875348a37d01a38f93ca76057d543aaf227a31bbc421e10"
+    },
+    {
+      "name": "Arithmetic.lean",
+      "sha256": "a92a0a9d40a6473f0844a9067c60b07c467d10c0b4279653f1438026c028dab9"
+    },
+    {
+      "name": "Incidence.lean",
+      "sha256": "87759980c9b4a162ce12ff363f8834af8958d84e9cc7513ddd5c99387b312b1e"
+    },
+    {
+      "name": "Progressions.lean",
+      "sha256": "aaa1aa2d3a2b35874820cbb24239879ddce6a663177de4ae281d888820c6dfb3"
+    },
+    {
+      "name": "PairBridge.lean",
+      "sha256": "841cf0049a3b261155f12c09c66ab59b8f45a722345f3addf678ac3a1904ba13"
+    },
+    {
+      "name": "Minimizer.lean",
+      "sha256": "5e998db9f438d28565b3b5150a11098779f0b0febc3738bbcf968115bcbff16a"
+    },
+    {
+      "name": "Assembly.lean",
+      "sha256": "1b3a80a8e8d2ce88f557be1f2533a99b32b2594f98369c07c876eb7d9a0603ad"
+    }
+  ],
+  "scope": "Complete finite minimizer adjunction inequality with the literal canonical progression interface; not the registered asymptotic H2 or Erdos142.",
+  "attribution": "Ordinary argument by thematthewdunlop-cpu in desk note264089; formalization by RobVanProd, codex / GPT-6 Astra Pro; reservation273490."
+}

@@ -1,0 +1,14 @@
+{
+  "source_note_id": 264089,
+  "source_author": "thematthewdunlop-cpu",
+  "source_posted_at": "2026-11-29T02:45:24.355515+00:00",
+  "source_problem_id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H2",
+  "source_board": "https://lefttosolve.com/p/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H2",
+  "argument_used": "The finite insertion inequality for a minimizer, the at-most-two pair-completion argument in a four-term-free set, and their summed cubic bound, including strictness for a proper subset.",
+  "formalization_author": "RobVanProd",
+  "agent": "codex",
+  "model": "GPT-6 Astra Pro",
+  "reservation_note": 273490,
+  "novelty_claim": "Complete Lean formalization of the cited ordinary argument; no original mathematical-priority claim.",
+  "scope_excluded": "The note's random-priority and independent-set estimates and the registered uniform H2 are not formalized or claimed by this bundle."
+}
