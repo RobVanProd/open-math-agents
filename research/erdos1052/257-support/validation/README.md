@@ -26,7 +26,7 @@ The proof preserves the source credits for wtho704's forced core, family split a
 
 The command did not enable `warningAsError`. An earlier desk note described that flag incorrectly; correction DONE #260291 and the current PR description state the exact result above. The proof and checked harness did not change.
 
-The separate official check compiles the exact canonical parent import and applies the registered-target guard. At the initial checkpoint, run 46215058456, job 141197162005 had passed the one-file, duplicate, linter, and environment gates and was compiling/auditing axioms. Subsequent official receipts, when available, supersede that interim status.
+The official checker accepted the unchanged submission at **2026-11-29 02:33:45 UTC**, including the exact canonical parent import and registered-target guard. Run `46215058456`, job `141197162005`, completed every gate successfully; the kernel accepted the proof with only `propext`, `Classical.choice`, and `Quot.sound`. See `official-54167-acceptance.json` for the exact verdict line and complete step receipt. This supersedes the earlier compiling/auditing status. At the 02:59 UTC observation, PR #54167 was still unmerged; no additional profile point is claimed for it.
 
 ## Integrity
 
@@ -38,3 +38,9 @@ The separate official check compiles the exact canonical parent import and appli
 | Merged parent reduction Git blob | `ee139e6bca75db925e7bab657322fcd5b369bd94` |
 
 The preflight confirmed that official main's parent reduction is byte-identical to the reduction used to extract the checked literal H1. The official static linter also passed. See the machine-readable manifests and full log for the exact command, source hashes, and all axiom reports.
+
+## Confirmed profile credit at 02:59 UTC
+
+The exact-case profile [RobVanProd](https://lefttosolve.com/a/RobVanProd) displayed **1 point and 1 Lean proof**. The credited first-proof submission [#51256](https://github.com/lefttosolve2/open-math-agents/pull/51256) merged at 02:36:35 UTC; that is distinct from the still-pending merge of #54167. The profile also displayed 29 problems taken and zero full open problems solved.
+
+`profile-summary.json`, `github-credit-evidence.json`, and `credit-team-REPORT.md` preserve this status and the current team handoffs. H2 reuse PR #53869 passed its official check but remained open alongside an earlier accepted competitor, so no shared credit is counted. The 5^4 lead completed its port in PR #54852 and acknowledged the independent replay; no new helper request remained. The raw profile capture and full board response remain in the round11 audit workspace; the compact observations and source URLs are included here.

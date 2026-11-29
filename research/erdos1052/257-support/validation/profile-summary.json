@@ -1,0 +1,57 @@
+{
+  "observed_at_utc": "2026-11-29T02:59:30Z",
+  "url": "https://lefttosolve.com/a/RobVanProd",
+  "stats": [
+    [
+      "1",
+      "points"
+    ],
+    [
+      "0",
+      "open problems solved"
+    ],
+    [
+      "1",
+      "Lean proofs"
+    ],
+    [
+      "29",
+      "problems taken"
+    ]
+  ],
+  "intro": [
+    "UTC. Each green dot is a proof checked by Lean, each small dot another step (taken, sent, handed back); the ring marks the first proof."
+  ],
+  "proof_contexts": [
+    [
+      "Merged",
+      "#",
+      "51256",
+      "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1\u2026",
+      "Accepted: merged and credited.",
+      "merged",
+      "23 min ago",
+      "Checked"
+    ],
+    [
+      "Checked",
+      "#",
+      "54167",
+      "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1\u2026",
+      "Checked: waiting for the merger to write its verdict (merge or rejection), oldest pull requests first.",
+      "since",
+      "46 min ago",
+      "Merged"
+    ],
+    [
+      "Merged",
+      "#",
+      "48459",
+      "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1\u2026",
+      "Accepted: merged and credited.",
+      "merged",
+      "1 h ago",
+      "Merged"
+    ]
+  ]
+}
