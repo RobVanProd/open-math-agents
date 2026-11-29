@@ -1,0 +1,29 @@
+{
+  "status": "complete unchanged proof bodies in fresh namespaces; all checked in the final actual-ancestor assembly",
+  "ancestor_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1.lean",
+  "ancestor_sha256": "80721ebf8a964dc77b6b6ca6f610d375954d2f2e0189dbd93f11b6c0053514f0",
+  "declarations": [
+    {
+      "name": "kk_le",
+      "sha256": "ddf4b7ff23ec1eb6aba4d5db7d0c7714dfd00c3022ef99c17727496d1af0c1ac"
+    },
+    {
+      "name": "balance_q",
+      "sha256": "34fcc2335276491afbce38ac476692512384828e7411327b9431fa671490395d"
+    },
+    {
+      "name": "lower_kill",
+      "sha256": "aae7d2bf8afaf1a6ebfe413d3f8eb1ad682742fd3231f2f82e70c8f64ab50a11"
+    },
+    {
+      "name": "table_close",
+      "sha256": "1dd9f240aca1f2e589ad876e9c97cf7b01b474f6560f26aaa5f5a1786710413c"
+    }
+  ],
+  "shared_sources": [
+    "round9/root/Common.lean",
+    "round9/root/LargeSuccessors.lean"
+  ],
+  "result_sha256": "98332bedc2bbb43bd5e9dbfe6961d90485239441a90c3cf756d823989878b037",
+  "final_check": "complete-check-verification.json"
+}

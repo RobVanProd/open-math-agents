@@ -1,0 +1,38 @@
+{
+  "transformations": [
+    "Move the single unchanged ancestor import to the beginning.",
+    "Remove component #print commands; no declarations or proof bodies change.",
+    "Convert component module docstrings to ordinary comments after concatenation.",
+    "Add component boundary comments.",
+    "The check variant adds only #print axioms commands after complete components."
+  ],
+  "components": [
+    {
+      "file": "DependenciesNext.lean",
+      "sha256": "98332bedc2bbb43bd5e9dbfe6961d90485239441a90c3cf756d823989878b037",
+      "body_sha256": "bb742cff10ff09397f1d328dc7dea233afede015975d18e3817d1cdb08663207"
+    },
+    {
+      "file": "FiniteNext607.lean",
+      "sha256": "f91aec64a6c8280ec3e6b42378807bfa864e5e0cfc323547ff9a123a6f32b367",
+      "body_sha256": "df80a72490f3c954fec26777226fc61e4a689c7cd548a0bf728b4c89a35458d0"
+    },
+    {
+      "file": "TailsNext.lean",
+      "sha256": "df7316723bb19d34439b6be4c40617ace3acfde67934f10c7187b3fccce5e907",
+      "body_sha256": "443dc6f09f1a5978c84aaeeaef23c74f1c2e8f3e18882fb3aae8e5e35080e1fe"
+    },
+    {
+      "file": "CloseNext.lean",
+      "sha256": "91520bb6bc4a7617e1def399e831266adc6fda4f32fbad32106695900c7d87b1",
+      "body_sha256": "87cf860c8050af18e5f8449746c92948ee8ccd8d7745dc14fd8a09588742f9af"
+    },
+    {
+      "file": "WeightsNext.lean",
+      "sha256": "bf5738a123cde2e7ac5fa015e3deb0317bab2f8f9357a66f9002e6bbca587049",
+      "body_sha256": "d36ff1f2772a6d66d278b1d2b6e975c5ac1b27dbc5840b06a7a1cbe381d0352e"
+    }
+  ],
+  "source_sha256": "a41b2ae08147167be975c23068d4cf9a19becc1fa5a73667169da3caca996de9",
+  "check_sha256": "a4548fc7cdeafc4e2516a6da2db66cd0a1e1bf132a592f9bb6cc56530bc37a72"
+}

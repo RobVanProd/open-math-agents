@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "source": "/workspace/scratch/309835e6ff83/round9/next607/Next607SupportCheck.lean",
+  "source_sha256": "a4548fc7cdeafc4e2516a6da2db66cd0a1e1bf132a592f9bb6cc56530bc37a72",
+  "source_sha256_after": "a4548fc7cdeafc4e2516a6da2db66cd0a1e1bf132a592f9bb6cc56530bc37a72",
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "-DwarningAsError=true",
+    "/workspace/scratch/309835e6ff83/round9/next607/Next607SupportCheck.lean"
+  ],
+  "cwd": "/workspace/scratch/309835e6ff83/event142_formal_env",
+  "exit_code": 0,
+  "elapsed_seconds": 98.638,
+  "wall_cap_seconds": 360,
+  "memory_cap_mib": 7168,
+  "lean_num_threads": 1,
+  "warnings_as_errors": true,
+  "timed_out": false,
+  "max_rss_kib": 5211360,
+  "expected_axiom_reports": 11,
+  "axiom_reports_count": 11,
+  "axiom_reports": [
+    "'OMA.Rob257Next607.Shared.successor16447_ge200001' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.table223' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.table3967' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.table607' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.table19423' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.leaf_product_bound_next257' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.close_next257' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.exclude_neither_next607' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.force_7933_or_8191' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.not_both_7933_and_8191' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Next607.exactly_one_7933_8191' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "log": "/workspace/scratch/309835e6ff83/round9/next607/complete-check.log"
+}

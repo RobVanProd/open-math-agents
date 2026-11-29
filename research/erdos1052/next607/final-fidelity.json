@@ -1,0 +1,19 @@
+{
+  "status": "passed static assembly-fidelity and frozen-source preservation audit",
+  "full_source_sha256": "a41b2ae08147167be975c23068d4cf9a19becc1fa5a73667169da3caca996de9",
+  "checked_source_sha256": "a4548fc7cdeafc4e2516a6da2db66cd0a1e1bf132a592f9bb6cc56530bc37a72",
+  "components_match": true,
+  "checked_declarations_match_complete_source": true,
+  "only_check_additions": "11 #print axioms commands and blank lines",
+  "frozen_first_submission_sources": {
+    "round9/h2/SupportSubmission.lean": "225ab353565e94086fe208e6c3600852682a723b62ca0d167608682d495bdad6",
+    "round9/h2/IndependentSupportCheck.lean": "30d6a2b4029d024559335ec8192eb51a0707aa4895f1907980c0f202019417be"
+  },
+  "final_endpoint": "OMA.Rob257Next607.exactly_one_7933_8191",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "official_exact_target_check": "not claimed: this is a new raw support lemma, not a registered parent-target submission"
+}

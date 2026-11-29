@@ -1,0 +1,126 @@
+{
+  "status": "frozen after clean complete Lean check",
+  "purpose": "research support lemma, not an official registered-target proof",
+  "files": [
+    {
+      "path": "Next607Support.lean",
+      "bytes": 70011,
+      "sha256": "a41b2ae08147167be975c23068d4cf9a19becc1fa5a73667169da3caca996de9"
+    },
+    {
+      "path": "Next607SupportCheck.lean",
+      "bytes": 70567,
+      "sha256": "a4548fc7cdeafc4e2516a6da2db66cd0a1e1bf132a592f9bb6cc56530bc37a72"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6592,
+      "sha256": "91cbae303a48ae8851fedc888490549b4d329c4c80624df38a5396092cf65464"
+    },
+    {
+      "path": "complete-check.log",
+      "bytes": 1068,
+      "sha256": "41592746ba7a5590344cedaeaecf8670f162dbd932e9730dd601eefeb8bdf6b5"
+    },
+    {
+      "path": "complete-check-verification.json",
+      "bytes": 2137,
+      "sha256": "93a55b2a9df5b0c7602a25f5959f0b85f9e61a77a395857a483c38f78eb2ee35"
+    },
+    {
+      "path": "assembly-provenance.json",
+      "bytes": 1681,
+      "sha256": "7b6e5fe85bf87f2ec4ef905f54e7255539a1542a06b4e5d84fe5e19585e2afb3"
+    },
+    {
+      "path": "dependencies-provenance.json",
+      "bytes": 1119,
+      "sha256": "9581ca2db015d1992ab560cc8182f922e8d57aee8deaf87f64753277d4c3080d"
+    },
+    {
+      "path": "final-fidelity.json",
+      "bytes": 954,
+      "sha256": "ff2d1fceb4f89e131bc937cc855237c33e5c068a2b0ead73eeb8eafc55a0a641"
+    },
+    {
+      "path": "DependenciesNext.lean",
+      "bytes": 9833,
+      "sha256": "98332bedc2bbb43bd5e9dbfe6961d90485239441a90c3cf756d823989878b037"
+    },
+    {
+      "path": "FiniteNext607.lean",
+      "bytes": 20818,
+      "sha256": "f91aec64a6c8280ec3e6b42378807bfa864e5e0cfc323547ff9a123a6f32b367"
+    },
+    {
+      "path": "TailsNext.lean",
+      "bytes": 23365,
+      "sha256": "df7316723bb19d34439b6be4c40617ace3acfde67934f10c7187b3fccce5e907"
+    },
+    {
+      "path": "CloseNext.lean",
+      "bytes": 2653,
+      "sha256": "91520bb6bc4a7617e1def399e831266adc6fda4f32fbad32106695900c7d87b1"
+    },
+    {
+      "path": "WeightsNext.lean",
+      "bytes": 13185,
+      "sha256": "bf5738a123cde2e7ac5fa015e3deb0317bab2f8f9357a66f9002e6bbca587049"
+    },
+    {
+      "path": "FiniteNext607Probe.lean",
+      "bytes": 21596,
+      "sha256": "716eda91dd28ec500bb5697784c19e9487e738503fc8389b01e334d5dcc7b33e"
+    },
+    {
+      "path": "finite-check.log",
+      "bytes": 3265,
+      "sha256": "736832e43ea36a9919d27fe1d9c814eccfcb49ce048ee290f8bd9b77178efb2c"
+    },
+    {
+      "path": "finite-check-verification.json",
+      "bytes": 4126,
+      "sha256": "b402beb3269882e0021425b8791a256aea05c854883a80604e734596a3d68847"
+    },
+    {
+      "path": "weight-data.json",
+      "bytes": 950,
+      "sha256": "340d800b7b74362ecb0c23befcedb62ce371dd29520617dde1dc83101c42d83f"
+    },
+    {
+      "path": "audit/audit.md",
+      "bytes": 4375,
+      "sha256": "8461608369070cbd8bf90ef3e26013b24cf2cb9e583a17955496be9512a9eff3"
+    },
+    {
+      "path": "audit/verify_arithmetic.py",
+      "bytes": 5573,
+      "sha256": "fb4159f45ae7b16baf9f257841cce19e7dea7886a5ee96683a26c13b4b484eaa"
+    },
+    {
+      "path": "audit/results.json",
+      "bytes": 15071,
+      "sha256": "8e0193110cdc389835b9cbe23af7f9bc10ba417388adc8e30a185ba06c4ada0f"
+    },
+    {
+      "path": "assemble_check.py",
+      "bytes": 2777,
+      "sha256": "f0d7c58dad2c67c18639fcfa21ebc93ca35815f60413b238d4c2f6020bd0fbfa"
+    },
+    {
+      "path": "make_finite.py",
+      "bytes": 4930,
+      "sha256": "7f1285d627a2b8446a9b59e8b5d2bc7fa04cfa964ed7ce6c772f88d2b7ef8927"
+    },
+    {
+      "path": "make_weights.py",
+      "bytes": 9796,
+      "sha256": "bd8e598349baae6cfccb100b61fbc55b8ed3f950eeedacf71eddd196cf5116d4"
+    },
+    {
+      "path": "run_complete_check.py",
+      "bytes": 2403,
+      "sha256": "63de98db93eca7dc5219139c8840de7d8012454e4af1e3e8a4ec3ac7a4819ab0"
+    }
+  ]
+}
