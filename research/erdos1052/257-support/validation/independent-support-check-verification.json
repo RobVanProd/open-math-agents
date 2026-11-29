@@ -1,0 +1,40 @@
+{
+  "scope": "complete mathematical statement using actual ancestor3 and six unchanged proved helper bodies; exact official import guard remains separate",
+  "source": "/workspace/scratch/309835e6ff83/round9/h2/IndependentSupportCheck.lean",
+  "source_sha256": "30d6a2b4029d024559335ec8192eb51a0707aa4895f1907980c0f202019417be",
+  "command": [
+    "/usr/bin/stdbuf",
+    "-oL",
+    "-eL",
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "--profile",
+    "-DmaxErrors=3",
+    "/workspace/scratch/309835e6ff83/round9/h2/IndependentSupportCheck.lean"
+  ],
+  "exit_code": 0,
+  "stop_reason": null,
+  "elapsed_seconds": 386.675,
+  "resource_maxrss_kib": 5172684,
+  "user_cpu_seconds": 183.335398,
+  "system_cpu_seconds": 73.525955,
+  "lean_threads": 1,
+  "lean_allocation_cap_mib": 7168,
+  "wall_cap_seconds": 1800,
+  "axiom_reports": [
+    "'OMA.SupportDebug.Helpers.zleaves_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257H1.low_from_core' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257H1.successor8191_cases' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257H1.leaf_product_bound257' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257H1.close257_tight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Support.Base.forced_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Support.force607' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.Rob257Support.exclude991_without4111' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.SupportDebug.checkedSupport' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "log": "/workspace/scratch/309835e6ff83/round9/h2/independent-support-check.log"
+}

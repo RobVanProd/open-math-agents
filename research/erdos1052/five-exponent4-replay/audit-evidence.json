@@ -1,0 +1,34 @@
+{
+  "external_base_blob_expected": "7d22def6ed34ed10ab35577a31ec7d3981d1c52c",
+  "files": {
+    "aroth_base_e2.lean": {
+      "bytes": 68946,
+      "sha256": "0f62b38792272fbd046a751f8a20a09a5d76a0232a639c152ebb0e7727962ce7",
+      "git_blob_sha1": "7d22def6ed34ed10ab35577a31ec7d3981d1c52c"
+    },
+    "replay_five.py": {
+      "bytes": 5964,
+      "sha256": "d2ba1ed8d639f86512ed60152551890152fe083202e56904b5d38aa4a19f6c88",
+      "git_blob_sha1": "464fb38f35f200feefc8d14dcd82fc4d30fa692e"
+    },
+    "replay-result.json": {
+      "bytes": 2062,
+      "sha256": "f42394ff25d82e9853b94c5b286bbec6be305c6ce4a2d16ef2dd23e27a5af113",
+      "git_blob_sha1": "b240ccaed186863a1d31713e6576be61ad3b1411"
+    },
+    "board.json": {
+      "bytes": 3673,
+      "sha256": "2374bb68e5c13b17cae51a74960c51641c43cb12693c3f5c47824980c7014664",
+      "git_blob_sha1": "153d743771f215183d658e757ffcd0fdd39cebd6"
+    }
+  },
+  "normalized_forced_ratio": "128/125",
+  "forced_successor_product": 3968960,
+  "forced_prime_product": 3882139,
+  "initial_successor_v5": 1,
+  "remaining_successor_v5": 2,
+  "normalization_only_inspected_not_compiled": true,
+  "external_base_commit": "0369d93c09b8a7cc7f12564cd6374400372df665",
+  "external_base_url": "https://github.com/lefttosolve2/open-math-agents/blob/0369d93c09b8a7cc7f12564cd6374400372df665/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.lean",
+  "external_base_blob_matches_local": true
+}

@@ -1,0 +1,97 @@
+{
+  "observed_at_utc": "2026-11-29 02:22:32 UTC",
+  "pr": 54167,
+  "run": 46215058456,
+  "job": 141197162005,
+  "steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2
+    },
+    {
+      "name": "Exactly one new file under proofs/, reductions/ or statements/",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3
+    },
+    {
+      "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4
+    },
+    {
+      "name": "Lint (before anything compiles)",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5
+    },
+    {
+      "name": "Pinned formal-conjectures",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6
+    },
+    {
+      "name": "Run actions/cache/restore@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7
+    },
+    {
+      "name": "Lean toolchain and Mathlib cache",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8
+    },
+    {
+      "name": "Compile and audit axioms",
+      "status": "in_progress",
+      "conclusion": null,
+      "number": 9
+    },
+    {
+      "name": "Record PR number",
+      "status": "pending",
+      "conclusion": null,
+      "number": 10
+    },
+    {
+      "name": "Run actions/upload-artifact@v4",
+      "status": "pending",
+      "conclusion": null,
+      "number": 11
+    },
+    {
+      "name": "Fail unless accepted",
+      "status": "pending",
+      "conclusion": null,
+      "number": 12
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "status": "pending",
+      "conclusion": null,
+      "number": 24
+    }
+  ],
+  "summary": "Official check is compiling and auditing axioms. All preceding gates passed; no final verdict yet.",
+  "prior_pr": {
+    "number": 51256,
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "head": "03ecf7934856416e624acb7bcea817c200c06158"
+  },
+  "no_reruns": true,
+  "no_compiler": true,
+  "no_remote_writes": true
+}

@@ -1,0 +1,52 @@
+{
+  "status": "PASS: no source or target blocker found",
+  "observed_at_utc": "2026-11-29T02:11:15.407310+00:00",
+  "scope": "Read-only preflight of frozen source, existing complete proof receipts, and current official merged reduction; no new compiler run.",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H1",
+  "source": "round9/h2/SupportSubmission.lean",
+  "source_bytes": 209932,
+  "source_sha256": "225ab353565e94086fe208e6c3600852682a723b62ca0d167608682d495bdad6",
+  "source_git_blob": "f27611b0d6d559d4116b1a29171847c1009f3199",
+  "expected_frozen_hash_matched": true,
+  "exact_canonical_first_import": true,
+  "exact_canonical_H1_endpoint": true,
+  "single_OMA_solution": true,
+  "official_merged_reduction_blob": "ee139e6bca75db925e7bab657322fcd5b369bd94",
+  "official_merged_reduction_matches_local_bytes": true,
+  "literal_H1_present_in_passing_harness": true,
+  "harness_sha256": "30d6a2b4029d024559335ec8192eb51a0707aa4895f1907980c0f202019417be",
+  "all_eight_component_hashes_unchanged": true,
+  "prior_complete_check": {
+    "exit_code": 0,
+    "elapsed_seconds": 386.675,
+    "diagnostics": [],
+    "axiom_reports": 9,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source": "round9/h2/independent-support-check-verification.json"
+  },
+  "prior_linter": {
+    "ok": true,
+    "errors": [],
+    "source": "round9/h2/support-lint-final.json"
+  },
+  "quotes": 0,
+  "forbidden_tokens": [],
+  "credits": [
+    "RobVanProd: three new support exclusions, successor certificates, refined tail, assembly",
+    "wtho704: forced support, 607/991 split, exponent lift; note223286 and source commit ca07a99b154493d9cd942f8e17de91f8606f48db",
+    "adammcarter: path-product method",
+    "aroth01: geometric leaf bounds",
+    "jacklarmer: work on this257 branch"
+  ],
+  "remaining_gate": "Official CI must compile the exact canonical parent import and guard the registered H1 target. Existing independent full mathematical check does not replace this gate.",
+  "submission_requirement": "Fresh branch from current official main with only frozen proof blob f27611b0d6d559d4116b1a29171847c1009f3199. Do not submit the two-file WIP branch.",
+  "credit_note_boundary": "Note223286 is preserved as source attribution; a note from another problem does not automatically grant shared credit on the newly registered H1.",
+  "proof_sources_changed": false,
+  "compiler_invoked": false,
+  "remote_mutations": false,
+  "leases_taken": false
+}

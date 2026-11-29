@@ -1,0 +1,34 @@
+{
+  "status": "complete mathematical statement passed; separate official exact-import guard pending",
+  "output": "/workspace/scratch/309835e6ff83/round9/h2/IndependentSupportCheck.lean",
+  "sha256": "30d6a2b4029d024559335ec8192eb51a0707aa4895f1907980c0f202019417be",
+  "h1_definition_sha256": "2bea934ab9573e037b0a989241c8fc18f69b46ae8fbbb62915932e7f61fb527b",
+  "copied_helpers_source": "/workspace/scratch/309835e6ff83/event142_formal_env/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1.lean",
+  "copied_helpers": [
+    {
+      "name": "kk_le",
+      "sha256": "ddf4b7ff23ec1eb6aba4d5db7d0c7714dfd00c3022ef99c17727496d1af0c1ac"
+    },
+    {
+      "name": "balance_q",
+      "sha256": "34fcc2335276491afbce38ac476692512384828e7411327b9431fa671490395d"
+    },
+    {
+      "name": "lower_kill",
+      "sha256": "aae7d2bf8afaf1a6ebfe413d3f8eb1ad682742fd3231f2f82e70c8f64ab50a11"
+    },
+    {
+      "name": "table_close",
+      "sha256": "1dd9f240aca1f2e589ad876e9c97cf7b01b474f6560f26aaa5f5a1786710413c"
+    },
+    {
+      "name": "fiber_split",
+      "sha256": "ec6b0ade5ed026f9fb42dab029fcd0bbeeb958f2ca50d593284f988c3a72b7ec"
+    },
+    {
+      "name": "zleaves_two",
+      "sha256": "23d2da7b75da6069a3ddcce2de4431dffa7d3c113d8553b0ae8000d12908018d"
+    }
+  ],
+  "verification": "independent-support-check-verification.json"
+}

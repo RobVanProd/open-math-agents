@@ -1,0 +1,45 @@
+{
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H1",
+  "submission_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H1.lean",
+  "output": "/workspace/scratch/309835e6ff83/round9/h2/SupportSubmission.lean",
+  "sha256": "225ab353565e94086fe208e6c3600852682a723b62ca0d167608682d495bdad6",
+  "bytes": 209932,
+  "status": "complete mathematical statement checked through faithful independent harness; official exact-import guard pending",
+  "parts": [
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/root/Common.lean",
+      "sha256": "6b9572944986979e599d25f646ea79326f6554fd2c1663eccb9d9842d533f350"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/root/LargeSuccessors.lean",
+      "sha256": "098fc6540713567b5d062c08f227af064fcfb00697157b23180d7df49608523c"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/root/Tails.lean",
+      "sha256": "9cffa2c3cd1b79c0b33e709a633c4c7530f340844dbe94f676cb866153382243"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/h2/SupportFinish.lean",
+      "sha256": "e74f015a40c8b00eac8d4c038b424aaa8033123b48e00fd1b1e1c5cf6b11f85d"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/h2/BaseSupport.lean",
+      "sha256": "5224d339f2f9aeb76e7bd271525c5be0166aa0d46f242ed8852427bf164f3804"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/h2/Force607.lean",
+      "sha256": "79b4acc068a3d5054b89a45a2c18aee033e13d83c8611de58a42377386eb5f77"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/h2/Force991.lean",
+      "sha256": "4f20fb2f1c6ab9e36d47089a8d2cce5d4823258de0c7fca3c7fb835e2ef68393"
+    },
+    {
+      "path": "/workspace/scratch/309835e6ff83/round9/h2/SupportMain.lean",
+      "sha256": "e8fd6902fa2c8eff355ecb7aee5663540f472d6d3a0bc33b0bf7739a0aed090f"
+    }
+  ],
+  "verification": "independent-support-check-verification.json",
+  "fidelity_audit": "../known_candidate/independent-harness-fidelity-audit.json",
+  "github_blob_sha": "f27611b0d6d559d4116b1a29171847c1009f3199"
+}

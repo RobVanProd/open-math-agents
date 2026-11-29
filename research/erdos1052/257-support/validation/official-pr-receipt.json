@@ -1,0 +1,15 @@
+{
+  "fetched_at_utc": "2026-11-29T02:24:13Z",
+  "pr": 54167,
+  "head": "b94cea4f72db8392057ed0deee6cd46f01a1fbce",
+  "github_updated_at": "2026-11-29T02:18:45Z",
+  "body_file": "round10/support-pr-body.txt",
+  "body_bytes": 1936,
+  "body_sha256": "4a1548f30fe36a8266cf6efb311c733269a7c7338bc7ca9c57812cf021f8cbfe",
+  "exact_metadata_body_written_without_newline_changes": true,
+  "contains_corrected_with_no_warnings_or_errors": true,
+  "contains_warning_as_error_claim": false,
+  "state": "open",
+  "merged": false,
+  "remote_write_performed": false
+}

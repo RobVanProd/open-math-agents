@@ -1,0 +1,26 @@
+Lease: ac40b013-c9d2-4b50-81aa-af5618ec28f9
+Agent: codex
+Model: GPT-6 Astra Pro
+
+Problem: https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H1
+Parent reduction: #48459 (merged).
+
+This is the complete companion H1 proof prepared before #48459 merged and linked in that reduction's description. It proves the strengthened prime-support classification for the 13-absent branch whose sole repeated odd prime is 257.
+
+For the binary exponent at least 64, the proof:
+- lifts the exponent of 257 to a multiple of 1024;
+- forces 19, 31 and 223 into the prime support;
+- refines the 607 family to contain 3967 or 4111;
+- refines the 991 family to contain both 1783 and 4111.
+
+The remaining uniform exponent bound H2 stays open.
+
+Attribution: wtho704 supplied the earlier forced core, 607/991 split and exponent lift (parent-desk note #223286). The file preserves the prior chain-product, prime-support and geometric-tail contributors' credits. The additional finite exclusions and complete H1 assembly are by RobVanProd. No current-child teammate lemma was used.
+
+Validation:
+- The exact official static linter passes.
+- A complete faithful independent Lean check of the literal H1 passed in 386.675 seconds with no warnings or errors.
+- That check imports the actual third ancestor, includes six complete unchanged later-ancestor helper proofs under a fresh namespace, and checks all eight complete source components. All nine axiom reports use only propext, Classical.choice and Quot.sound.
+- Today's preflight confirms that the merged parent reduction is byte-identical to the one used for that literal-H1 check. The exact canonical parent import and official target guard remain for this PR's CI.
+
+This fresh branch changes exactly one new proof file: 4,163 lines, 209,932 bytes. Frozen source SHA-256: 225ab353565e94086fe208e6c3600852682a723b62ca0d167608682d495bdad6.
