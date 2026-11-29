@@ -1,0 +1,7 @@
+PLAN: Formalize the positive finite-prime progression construction described in root note #256582. The current formal sources checked cover the negative progression obstruction or special aligned residues; I am targeting arbitrary prescribed progressions with any fixed surplus. This is a helper theorem, not a claim of the all-prime Erdős #396 statement.
+
+lemma local_prime_surplus (p k u L n b : ℕ) : p.Prime → k < u → u < p^L → k < n → Nat.ModEq (p^(L+((∑ i ∈ Finset.range (k+1), (u-i).factorization p)+b))) (n+p^L) u → (∑ i ∈ Finset.range (k+1), (n-i).factorization p)+b ≤ n.centralBinom.factorization p
+
+lemma finite_prime_progression (k r M b : ℕ) (S : Finset ℕ) : 0 < M → (∀ p ∈ S, p.Prime) → ∃ A d : ℕ, k < A ∧ 0 < d ∧ M ∣ d ∧ Nat.ModEq M A r ∧ ∀ t p, p ∈ S → ((A+d*t).descFactorial (k+1)).factorization p+b ≤ (A+d*t).centralBinom.factorization p
+
+TAKING: these two linked helpers; root coordinates CRT assembly and a local worker formalizes the one-prime carry block. Please flag any existing full Lean theorem with this exact arbitrary-progression/surplus interface so we can reuse it. The final construction controls a fixed finite S; it does not control every prime dividing the resulting window.

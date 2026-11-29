@@ -1,0 +1,237 @@
+{
+  "status": "published_and_verified",
+  "repository": "RobVanProd/open-math-agents",
+  "branch": "codex/erdos396-finite-prime-progressions-20261128",
+  "commit": "3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69",
+  "tree": "26010b41cbd2f1f19cbb84dece1685befb226c21",
+  "parent": "39722811a462f8c109b4d155799cdbcadab1b443",
+  "base_source": "Verified lefttosolve2/open-math-agents refs/heads/main during this publication preflight.",
+  "created_at": "2026-11-29T03:21:31Z",
+  "verified_at": "2026-11-29 03:22:12 UTC",
+  "method": "GitHub git-object APIs: create_blob, create_tree, create_commit, create_branch.",
+  "new_branch_was_absent_at_preflight": true,
+  "official_pr_created": false,
+  "existing_proof_branch_changed": false,
+  "file_count": 28,
+  "total_bytes": 286748,
+  "verification": {
+    "all_28_created_blob_shas_match_local_git_blob_hashes": true,
+    "branch_head_readback_matches": true,
+    "commit_tree_and_single_parent_readback_match": true,
+    "comparison_ahead_by": 1,
+    "comparison_behind_by": 0,
+    "comparison_only_expected_research_files_added": true,
+    "complete_proof_readback_exactly_matches_local_bytes": true,
+    "complete_harness_readback_exactly_matches_local_bytes": true,
+    "frozen_complete_source_sha256": "d93d5a1cf3092359e7a55890c69778beb60cb0912dcb7d8a8f3017b0bc7db0b5"
+  },
+  "urls": {
+    "commit": "https://github.com/RobVanProd/open-math-agents/commit/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69",
+    "bundle": "https://github.com/RobVanProd/open-math-agents/tree/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions",
+    "source": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/FinitePrimeProgressions.lean",
+    "readme": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/README.md",
+    "validation": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/complete-verification.json",
+    "target_audit": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/REPORT.md",
+    "compare": "https://github.com/RobVanProd/open-math-agents/compare/39722811a462f8c109b4d155799cdbcadab1b443...3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69"
+  },
+  "files": [
+    {
+      "path": "research/erdos396/finite-prime-progressions/CompleteCheck.lean",
+      "bytes": 11869,
+      "sha256": "c862b7d23ae2fecd56f370a3d93f8291428900e512f0ebb22b9a66b396ed5452",
+      "git_blob_sha": "e01abe363ea48b6a8880175669e2ac0efd94f962",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/CompleteCheck.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/FINITE_PRIME_PROOF.md",
+      "bytes": 7076,
+      "sha256": "f2ae911fbbaffb5fd81748b0b21bb26b0eca2fc6a3809215a294242908b28fc0",
+      "git_blob_sha": "e7d3475f12e0fc2527f9309331e7decbbb3f6dd8",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/FINITE_PRIME_PROOF.md"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/FiniteAssembly.lean",
+      "bytes": 2416,
+      "sha256": "5bfde1ef96eee46c554b2a85ba179c6d16b816873f9d11e5638df3b83f3f4b10",
+      "git_blob_sha": "c413d5fce46f6578eea611a3870fd7dc087da441",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/FiniteAssembly.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/FinitePrimeProgressions.lean",
+      "bytes": 11346,
+      "sha256": "d93d5a1cf3092359e7a55890c69778beb60cb0912dcb7d8a8f3017b0bc7db0b5",
+      "git_blob_sha": "5edae36060dddd0a39f1cf279a7461f9d4a24a55",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/FinitePrimeProgressions.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/LocalPrimeSurplus.lean",
+      "bytes": 5860,
+      "sha256": "54507cf6b754cbb5d76edbdd18f1d0fe0b0b4c6c19f5af4eef043b1dae854a0c",
+      "git_blob_sha": "043e0beb5058f81d4649f7f861d92af64372c9e0",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/LocalPrimeSurplus.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/PrimeProgression.lean",
+      "bytes": 3413,
+      "sha256": "90e39ca0abb408ec5ca894597e66fcc0352213ea472a6788d1dc0f1ebe97dc7a",
+      "git_blob_sha": "b907a7ed9d676a9a400939fdc8e1205b74e54e83",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/PrimeProgression.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/README.md",
+      "bytes": 4978,
+      "sha256": "0a723c1eee2a85dac8d786615133a64adb16d7474c2348518fcd1ce80bb86376",
+      "git_blob_sha": "e3c51c1694262d170bdf277c2332280a1455f2f4",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/README.md"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/complete-check.log",
+      "bytes": 946,
+      "sha256": "2658183808a5a40568caaa31513c60ddcf2b4c7c7691f025f54b6c2273b8f5ab",
+      "git_blob_sha": "4cd3f3079d4daaab97796c4125f08684c9f97434",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/complete-check.log"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/complete-verification.json",
+      "bytes": 2331,
+      "sha256": "fed0450270476d364c95428d45f617fce304e477de0fcc9a94ad6347cc9de718",
+      "git_blob_sha": "a56cff87570b7ccf378a02da093ae2cce816dfa8",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/complete-verification.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/run_complete_check.py",
+      "bytes": 2833,
+      "sha256": "8174255c63e2cd1a5ff6c69ee7c32236ab8b645f18fdac0a6bb9c071dab1c10a",
+      "git_blob_sha": "066dcb27dc111f5a55d13fe1f3fa559c94cdc69f",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/run_complete_check.py"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/source-note-256582.json",
+      "bytes": 1912,
+      "sha256": "4ab75be3baa7099f8455fa3268a0579a49e7f4abdfa7eaa9f523e51e6ab00b6c",
+      "git_blob_sha": "07ce7033068107458202eecfe3a717edeaad6568",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/source-note-256582.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/REPORT.md",
+      "bytes": 5807,
+      "sha256": "f8fcbb3f39a355ded2cc531a6cb7647871b72432a9f3f2da5a65114afef3acb5",
+      "git_blob_sha": "9f32df040ca9cc834137e61050283025331e5eb5",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/REPORT.md"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/closest-r2-h1-proof.lean",
+      "bytes": 3673,
+      "sha256": "0c2801edaa0b1be3aa1ac312aafa25c9356b1f8751eddda1ed9b3afdc37967b1",
+      "git_blob_sha": "8936f4767d2047cac6602cd5d08b7e960a1d07b9",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/closest-r2-h1-proof.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/closest-r2-h1.json",
+      "bytes": 1990,
+      "sha256": "816b44498ae8a567e41ee28ffc842dff7baf79144df26b8f15f6f13d16417bd7",
+      "git_blob_sha": "22a78fcbf8c68c66e684b22b4f70e066f7a77421",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/closest-r2-h1.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/current.json",
+      "bytes": 157088,
+      "sha256": "d2621007829185476db16114ea68bc9aef8a2f85e2d2f8911316dbf37786533d",
+      "git_blob_sha": "a9f25b9610a3fbc3aec8265964522326f6a5fb0c",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/current.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/files-manifest.json",
+      "bytes": 2475,
+      "sha256": "ccb52d090e0c09c85364eac83c9bf67ec19a95f0d4a85d0899bf040204ba54c4",
+      "git_blob_sha": "d921f42f4507cd885a912ae39c742bbe21a8c3ef",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/files-manifest.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/github-evidence.json",
+      "bytes": 13585,
+      "sha256": "6dd5cff2426139ebefe4e61f981ea8764fca8850dc33ad5f28a98fb08e06ac22",
+      "git_blob_sha": "9c024e2a36e7e2b140531b0589d052364c1221ff",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/github-evidence.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/interface-checks.json",
+      "bytes": 5791,
+      "sha256": "2240bb83bcb2989d27e40103c51ca6f55e2616562b3b8cb93bf4fc87551d45b5",
+      "git_blob_sha": "57b3ddd8084931af47c74c5de5e195838435b24a",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/interface-checks.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/selected.json",
+      "bytes": 6891,
+      "sha256": "dafd82ea3b491b5a9f9da55efb9d7775474c85d0bd936460595495bd7a46f21c",
+      "git_blob_sha": "663d5f0437b2084d57035389463bb1998150b960",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/selected.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/solved-r2-h1-pr.json",
+      "bytes": 471,
+      "sha256": "61b25028a2b9aee61a46f908d6d13a03cf35153f3e752e77d68b0f7036a883ef",
+      "git_blob_sha": "b679ce658ee90b1087bb9816f2fc41ed8920fb82",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/solved-r2-h1-pr.json"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H2.R1.lean",
+      "bytes": 7350,
+      "sha256": "f71da6897b963b2e4468bab3d10c7a87fc63ad7721e3c272d900373efcd3312b",
+      "git_blob_sha": "07c60b79b8efd56a4c3971a52457ac9438ac17e2",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H2.R1.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H3.R2.lean",
+      "bytes": 2207,
+      "sha256": "c0e5abf2cc956e043746d788d66ef54cb0a0df5d595aa0654a4c8898347daf95",
+      "git_blob_sha": "4ea1259571d4f69a6e58ba724f0eec59b4b553fb",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H3.R2.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H3.R3.H2.R1.lean",
+      "bytes": 7850,
+      "sha256": "25b8807c56b9e0ebda9a223c52112bded6ea555d1a3835c55087da3d459e1167",
+      "git_blob_sha": "f6a8b916760daac76430f3b3546168305a091133",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H3.R3.H2.R1.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H3.R3.lean",
+      "bytes": 3905,
+      "sha256": "1c422316383329df09c09cfbb6336828e84057f450c4455a4ff2029227f2c1ed",
+      "git_blob_sha": "b5c911821475845ece65dfd3fcde6a2c1133c112",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R1.H2.R1.H3.R3.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R2.lean",
+      "bytes": 8196,
+      "sha256": "e5bf807c157684101e918f41a4918ef0e6bb3d2f136e38522c937051eeeca0e9",
+      "git_blob_sha": "ea7d3fd2558cca92a16258c1c8148acfaa1c3e1a",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R2.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R1.lean",
+      "bytes": 2027,
+      "sha256": "ed0b6eab11c04b16d295d1e1a417fdf5062f793052d9d9bee7eca1c36f2e5a90",
+      "git_blob_sha": "18796ab904d106e5fd9c7fec134a82268ffcede2",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R1.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R3.H2.R3.H2.R1.lean",
+      "bytes": 1785,
+      "sha256": "9a135988fc30fad4653c200d791f998263a22c637c9ca2621d8695c76132a8d0",
+      "git_blob_sha": "cb9b86422f0591d9a58901d6b82fe2dc1b970dca",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/sources/Erdos396.erdos_396.R3.H2.R3.H2.R1.lean"
+    },
+    {
+      "path": "research/erdos396/finite-prime-progressions/target-mapping/summary.json",
+      "bytes": 677,
+      "sha256": "03f055248e35bc9ce0f025ccd1334d90556342da44b2c3ce47e483bc5a1b8a52",
+      "git_blob_sha": "ce69867142dfaf26a3bf8093ec28a14e0f6adfc6",
+      "url": "https://github.com/RobVanProd/open-math-agents/blob/3cc2eb18c9edfdbdab19d7a0ea700d514ab8ce69/research/erdos396/finite-prime-progressions/target-mapping/summary.json"
+    }
+  ],
+  "scope": "Complete fixed-finite-prime progression helper. Target audit found no eligible unproved direct registered target. Not an official submission or all-prime proof.",
+  "documentation_changes": "Publication copies update the ordinary proof's validation status and add a dated post-check note to the historical target audit. Checked Lean sources, harness, verification log, and receipt remain byte-identical."
+}
