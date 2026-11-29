@@ -1,0 +1,30 @@
+[
+  {
+    "file": "three7-reduction.lean",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R3.H3.R1.lean",
+    "bytes": 7483,
+    "sha256": "76845dcb6560d173e5cf516501d5522ff649f8e3b23ca82d359b3edb75a735ac",
+    "git_blob": "7a53f97929ddc3afc2857ee7b0e33b488e26109e"
+  },
+  {
+    "file": "three7-parent.lean",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R3.lean",
+    "bytes": 2586,
+    "sha256": "886d5abee52a53435a494950913402044f6d30e9fd2fb8519bcfd3e5038fa51a",
+    "git_blob": "12afd6f1bd5e2eaf5d1ba8ef46ae48c88a486434"
+  },
+  {
+    "file": "base-facts.lean",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean",
+    "bytes": 237099,
+    "sha256": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef",
+    "git_blob": "dd8a4a6af2d243cac340f70e7afbbe40cb9192bb"
+  },
+  {
+    "file": "core7-source.lean",
+    "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H1.R1.H1.R1.lean",
+    "bytes": 26807,
+    "sha256": "f1bb1b75e941620a28116f3648d62af94e6861a1a73dbb2c6faa6f6750d6e634",
+    "git_blob": "cdbb9d45241cb6e7f8d98e3f187154c0739857d2"
+  }
+]

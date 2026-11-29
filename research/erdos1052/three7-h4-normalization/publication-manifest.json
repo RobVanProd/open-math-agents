@@ -1,0 +1,89 @@
+{
+  "created_at": "2026-11-29T03:12:31.149446+00:00",
+  "scope": "Independently checked normalization and residual valuation helper; H4 remains open; no priority claim.",
+  "repository": "RobVanProd/open-math-agents",
+  "branch": "codex/erdos1052-support-and-five-audit-20261128",
+  "base_commit": "159660c5c2e41067d81aaf048e2a8c81cc256137",
+  "prefix": "research/erdos1052/three7-h4-normalization/",
+  "files": [
+    {
+      "path": "NormalizedResidual.lean",
+      "bytes": 8187,
+      "sha256": "ff2a5b0be7bcde64fbc0c5b630bd1902a7ccd0851c77d8b497667e921d3a6b5e",
+      "git_blob_sha1": "1f30c22a50a35e6df335afdfc5f5a34bf84975ca"
+    },
+    {
+      "path": "CheckNormalizedResidual.lean",
+      "bytes": 8453,
+      "sha256": "d06d797145dcae5e91834b9b727c24569a2acdd1fec80cc82298ae1ad3088b90",
+      "git_blob_sha1": "177e212addab583bd89e931424a86809814a1c7a"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 1662,
+      "sha256": "6c6178d333ff30af07b8238c6b43b61bacfaef076152933cffc3f81261c37a39",
+      "git_blob_sha1": "00c248fb105a17b2eec8f62508f19f4e54ad65b4"
+    },
+    {
+      "path": "check.log",
+      "bytes": 501,
+      "sha256": "1301905e154c33d9e570b0ebc83a30707858e4f0d2a12e7b60da2b7a39085483",
+      "git_blob_sha1": "aa546e522fa95a82118fe6c58e57d8c329a8676c"
+    },
+    {
+      "path": "run_check.py",
+      "bytes": 2439,
+      "sha256": "28bf8ed0b682f11cd9ec90b9b6356400fc6f9b353d007dc1abb867c8a04d4ff6",
+      "git_blob_sha1": "9dd53edbb30fb78842b21d966f7d065645b0c149"
+    },
+    {
+      "path": "NormalizedCore.lean",
+      "bytes": 4649,
+      "sha256": "f961c955812310d5bd6a11f4073684d56fef5fca64259e1291bd0916239a762a",
+      "git_blob_sha1": "887d4b9637fa1cab6db315d5221c390479c0af81"
+    },
+    {
+      "path": "SumTwo.lean",
+      "bytes": 1916,
+      "sha256": "60a2f8ba800e727b7e9d26581e4785a849168f7d441b584603959449a0aae936",
+      "git_blob_sha1": "e73fb06d0970f25df61f4c51e7067b16e6f1db43"
+    },
+    {
+      "path": "Assembly.lean",
+      "bytes": 1634,
+      "sha256": "b6508858c6453f04891341c0daaa7d9bdcead8758f0e2ac045fa287728623f09",
+      "git_blob_sha1": "76703419cbb57f35ed46041f2359dabc33e81b59"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4287,
+      "sha256": "ae523c21c1b30f28cbbea0169ac5002311df360e949d605e36b007ed584baaf6",
+      "git_blob_sha1": "61d403948e1aef884dc493c05f8ba6387f9844c3"
+    },
+    {
+      "path": "canonical/three7-reduction.lean",
+      "bytes": 7483,
+      "sha256": "76845dcb6560d173e5cf516501d5522ff649f8e3b23ca82d359b3edb75a735ac",
+      "git_blob_sha1": "7a53f97929ddc3afc2857ee7b0e33b488e26109e"
+    },
+    {
+      "path": "canonical/three7-parent.lean",
+      "bytes": 2586,
+      "sha256": "886d5abee52a53435a494950913402044f6d30e9fd2fb8519bcfd3e5038fa51a",
+      "git_blob_sha1": "12afd6f1bd5e2eaf5d1ba8ef46ae48c88a486434"
+    },
+    {
+      "path": "canonical/source-manifest.json",
+      "bytes": 1407,
+      "sha256": "f648215b678f14521b57a23c22fa9bd6c9e3705fdb3915cb6711921750f1568a",
+      "git_blob_sha1": "c2778cb53feeb9aff72ac8b01daf83b854f83564"
+    },
+    {
+      "path": "team-status-267312.json",
+      "bytes": 629,
+      "sha256": "b565ebc3861974db14759c44726774fac3a43cb8bfa012aa4d85654d0c25b374",
+      "git_blob_sha1": "e8eb41a5848214e1fffbd6d4dae7f31f4b8a26f2"
+    }
+  ],
+  "manifest_self_hash_omitted": true
+}

@@ -1,0 +1,6 @@
+{
+  "id": 267312,
+  "handle": "jonathanbertholet",
+  "at": "2026-11-29T03:04:21.970663+00:00",
+  "note": "DONE: I completed and kernel-checked the normalization helper while the desk note #267114 was arriving. The fixed product cancels by 1386759609081, leaving (2^a+1)*2^18*prod(q+1) = 2^(a+1)*150345*prod(q), with open primes [5,13] and all residual primes at least 17. The mod-3 calculation gives remaining valuation sum 2, encoded by [2] or [1,1]. The initial Realizes proof has checked locally in Lean 4.33.1. Thanks @RobVanProd for the independent check. The remaining work is the kernel replay of both residual states."
+}

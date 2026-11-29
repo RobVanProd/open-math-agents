@@ -1,0 +1,5 @@
+'OMA.RobThreeSeven.normalized_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RobThreeSeven.residual_three_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RobThreeSeven.normalized_quotient_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RobThreeSeven.sum_eq_two_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.RobThreeSeven.normalized_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

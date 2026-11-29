@@ -1,0 +1,41 @@
+{
+  "command": [
+    "/workspace/scratch/309835e6ff83/lean-home/bin/lake",
+    "env",
+    "lean",
+    "--threads=1",
+    "--memory=7168",
+    "/workspace/scratch/309835e6ff83/round11/three7/CheckNormalizedResidual.lean"
+  ],
+  "exit_code": 0,
+  "stopped": null,
+  "elapsed_seconds": 10.153,
+  "maxrss_kib": 6399300,
+  "source_sha256": "ff2a5b0be7bcde64fbc0c5b630bd1902a7ccd0851c77d8b497667e921d3a6b5e",
+  "source_bytes": 8187,
+  "checked_source_sha256": "d06d797145dcae5e91834b9b727c24569a2acdd1fec80cc82298ae1ad3088b90",
+  "axiom_reports": [
+    "'OMA.RobThreeSeven.normalized_balance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.RobThreeSeven.residual_three_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.RobThreeSeven.normalized_quotient_balance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.RobThreeSeven.sum_eq_two_cases' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OMA.RobThreeSeven.normalized_residual' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "diagnostics": [],
+  "all_expected_axioms_reported": true,
+  "source_parts": [
+    {
+      "name": "NormalizedCore.lean",
+      "sha256": "f961c955812310d5bd6a11f4073684d56fef5fca64259e1291bd0916239a762a"
+    },
+    {
+      "name": "SumTwo.lean",
+      "sha256": "60a2f8ba800e727b7e9d26581e4785a849168f7d441b584603959449a0aae936"
+    },
+    {
+      "name": "Assembly.lean",
+      "sha256": "b6508858c6453f04891341c0daaa7d9bdcead8758f0e2ac045fa287728623f09"
+    }
+  ],
+  "scope": "Complete standalone helper under exactly stated raw H4 balance hypotheses; not a proof of H4."
+}
