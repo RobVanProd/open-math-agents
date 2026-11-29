@@ -1,0 +1,35 @@
+{
+  "observed_at": "2026-11-29T01:24:28Z",
+  "profile_url": "https://lefttosolve.com/a/RobVanProd",
+  "public_profile_last_read": "2026-11-29T01:16:00Z",
+  "points": 0,
+  "lean_proofs": 0,
+  "problems_taken": 27,
+  "lowercase_profile_problems_taken": 0,
+  "pull_requests": [
+    {
+      "number": 51256,
+      "kind": "first proof of registered step",
+      "lease_points": 1,
+      "official_check": "accepted",
+      "accepted_at": "2026-11-29T01:11:11.0849494Z",
+      "state": "open",
+      "merged": false,
+      "author": "RobVanProd"
+    },
+    {
+      "number": 48459,
+      "kind": "reduction",
+      "official_check": "accepted",
+      "accepted_at": "2026-11-29T00:19:48.9401068Z",
+      "state": "open",
+      "merged": false,
+      "author": "RobVanProd"
+    }
+  ],
+  "merge_queue": "Both exact successful run/head pairs found in public merger snapshot 11af2cf99521f181512e75164c9cd9b053d92bcd; no specific fault or hold observed",
+  "new_H2_support": "Checked complete package shared as DONE251295 with existing lead; no competing PR",
+  "next607_support": "Checked exactly-one support lemma shared as DONE247900",
+  "pending_api_asOf": "2026-11-29T01:09:05.675Z",
+  "pending_api_warning": "51256 checking label predates official successful verdict"
+}

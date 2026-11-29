@@ -1,0 +1,24 @@
+{
+  "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2",
+  "lease": "564e514e-4d36-461d-8dd5-9ab291a6c16f",
+  "role": "checker",
+  "lead": "catyeo18",
+  "notes": [
+    249917,
+    250145,
+    251295
+  ],
+  "done_note": 251295,
+  "published_commit": "fe8501cccfba02d7ac43eb9ca62edf09062db849",
+  "published_source_git_blob": "fe97cecfb025e1e3a3464dac1414b957103193c8",
+  "published_source_sha256": "6bb170ae10ae46b1d8778be6ced56696007d6e773181f807c38b15d028249b37",
+  "source_verified": true,
+  "lease_state": "released",
+  "release_reason": "other; complete checked handoff to existing lead",
+  "release_response": {
+    "ok": true
+  },
+  "competing_official_pr_opened": false,
+  "official_H2_import_check": "pending",
+  "profile_credit_claimed": false
+}
